@@ -16,6 +16,11 @@ Research for secure hypervisor
 Survey paper
 * Gábor Pék, Levente Buttyán, and Boldizsár Bencsáth, [A Survey of Security Issues in Hardware Virtualization] (http://www.hit.bme.hu/~buttyan/publications/PekBB13acmcsur.pdf), ACM Computing Surveys Volume 45 Issue 3, June 2013
 
+Nested VM
+* Turtles [OSDI'10] [Paper](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Ben-Yehuda.pdf)
+* CloudVisor [SOSP'11] [Paper](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/15-zhang.pdf)
+* Xen-Blacket [EuroSys'12] [Paper](http://xcloud.cs.cornell.edu/pubs/xen_blanket.pdf), [HP](http://xcloud.cs.cornell.edu/)
+
 Good materials to understand hypervisor
 * [Understanding Full Virtualization, Paravirtualization, and Hardware Assist] (http://www.vmware.com/files/pdf/VMware_paravirtualization.pdf), VMware Technical Paper, Nov. 11,2007
-* 
+* [Dr. Yeh-Ching Chung's Lecture](http://www.cs.nthu.edu.tw/~ychung/syllabus/Virtualization.htm)
