@@ -1,1 +1,17 @@
-Here is Kuni's Wiki
+Here is Kuni's Memo
+
+Attacks which uses Intel VT/AMD SVM
+* Bluepill [BlackHat'06] [Slide](http://www.blackhat.com/presentations/bh-usa-06/BH-US-06-Rutkowska.pdf)
+* Subvert [IEEE S&P'06] [Paper] (http://vxheaven.org/lib/pdf/SubVirt%3A%20Implementing%20malware%20with%20virtual%20machines.pdf)
+* Vitriol [BlackHat USA'06] [Slide] (https://www.blackhat.com/presentations/bh-usa-06/BH-US-06-Zovi.pdf), [BlackHat USA'07] [Slide](http://matasano.com/research/bh-usa-07-ptacek_goldsmith_and_lawson.pdf)
+
+Research for secure hypervisor
+* Nohype [ISCA'10] [Paper] (https://www.cs.princeton.edu/~jrex/papers/isca10.pdf)
+* NOVA [EuroSys'10]  [Paper] (http://www.hypervisor.de/eurosys2010.pdf), [HP&Code] (http://www.hypervisor.de/)
+* Hypersafe [IEEE S&P'10] [Paper] (http://www.csc.ncsu.edu/faculty/jiang/pubs/OAKLAND10.pdf)
+* HyperSentry [CCS'10] [Paper] (http://www.cs.ncsu.edu/faculty/jiang/pubs/CCS10.pdf)
+* Shype [IBM Research Report'05] [Paper](http://domino.watson.ibm.com/library/cyberdig.nsf/3addb4b88e7a231f85256b3600727773/265c8e3a6f95ca8d85256fa1005cbf0f)
+* TrustVisor [IEEE S&P'10] [Paper] (http://users.ece.cmu.edu/~jmmccune/papers/MLQZDGP2010.pdf), [Code as a part of XMHF:eXtensible Modular Hypervisor Framework] (http://xmhf.sourceforge.net/doc/xmhf/)
+
+Survey paper
+* Gábor Pék, Levente Buttyán, and Boldizsár Bencsáth, [A Survey of Security Issues in Hardware Virtualization] (http://www.hit.bme.hu/~buttyan/publications/PekBB13acmcsur.pdf), ACM Computing Surveys Volume 45 Issue 3, June 2013
