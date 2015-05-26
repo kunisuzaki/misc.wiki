@@ -15,3 +15,7 @@ Research for secure hypervisor
 
 Survey paper
 * Gábor Pék, Levente Buttyán, and Boldizsár Bencsáth, [A Survey of Security Issues in Hardware Virtualization] (http://www.hit.bme.hu/~buttyan/publications/PekBB13acmcsur.pdf), ACM Computing Surveys Volume 45 Issue 3, June 2013
+
+Good materials to understand hypervisor
+* [Understanding Full Virtualization, Paravirtualization, and Hardware Assist] (http://www.vmware.com/files/pdf/VMware_paravirtualization.pdf), VMware Technical Paper, Nov. 11,2007
+* 
