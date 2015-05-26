@@ -1,8 +1,8 @@
 Here is Kuni's Memo
 
-Attacks which uses Intel VT/AMD SVM
-* Bluepill [BlackHat'06] [Slide](http://www.blackhat.com/presentations/bh-usa-06/BH-US-06-Rutkowska.pdf)
+Attacks which use hardware virtualization (Intel VT/AMD SVM)
 * Subvert [IEEE S&P'06] [Paper] (http://vxheaven.org/lib/pdf/SubVirt%3A%20Implementing%20malware%20with%20virtual%20machines.pdf)
+* Bluepill [BlackHat'06] [Slide](http://www.blackhat.com/presentations/bh-usa-06/BH-US-06-Rutkowska.pdf)
 * Vitriol [BlackHat USA'06] [Slide] (https://www.blackhat.com/presentations/bh-usa-06/BH-US-06-Zovi.pdf), [BlackHat USA'07] [Slide](http://matasano.com/research/bh-usa-07-ptacek_goldsmith_and_lawson.pdf)
 
 Research for secure hypervisor
