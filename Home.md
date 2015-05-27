@@ -20,6 +20,7 @@ Nested VM
 * Turtles [OSDI'10] [Paper](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Ben-Yehuda.pdf)
 * CloudVisor [SOSP'11] [Paper](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/15-zhang.pdf)
 * Xen-Blacket [EuroSys'12] [Paper](http://xcloud.cs.cornell.edu/pubs/xen_blanket.pdf), [HP](http://xcloud.cs.cornell.edu/)
+* Sam Verboven, Ruben Van den Bossche, Olivier Berghmans, Kurt Vanmechelen, and Jan BroeckhoveEvaluating [Nested Virtualization Support](https://www.researchgate.net/profile/Ruben_Van_den_Bossche/publication/235953591_Evaluating_nested_virtualization_support/links/00b49516015f6ae460000000.pdf), Parallel and Distributed Computing and Networks / 720: Software Engineering (PDCN,SE Feb.2011)
 * Ph.D Thesis of University of Antwerp, Olivier Berghmans, [Nesting Virtual Machines in Virtualization Test Frameworks]
 (http://www2.math.technion.ac.il/~nyh/nested/Thesis_OlivierBerghmans_FinalVersion.pdf), May 2010.
 * [Historic Paper]  H.C.Lauer, and D.Wyeth, A recursive virtual machine architecture,  ACM SIGARCH-SIGOPS Workshop on Virtual Computer Systems, pp.113–116, 1973. ([Technical Report](http://eprint.ncl.ac.uk/pub_details2.aspx?pub_id=160020))
