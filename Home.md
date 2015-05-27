@@ -20,6 +20,8 @@ Nested VM
 * Turtles [OSDI'10] [Paper](https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Ben-Yehuda.pdf)
 * CloudVisor [SOSP'11] [Paper](http://sigops.org/sosp/sosp11/current/2011-Cascais/printable/15-zhang.pdf)
 * Xen-Blacket [EuroSys'12] [Paper](http://xcloud.cs.cornell.edu/pubs/xen_blanket.pdf), [HP](http://xcloud.cs.cornell.edu/)
+* [Historic Paper]  H.C.Lauer, and D.Wyeth, A recursive virtual machine architecture,  ACM SIGARCH-SIGOPS Workshop on Virtual Computer Systems, pp.113–116, 1973.
+* [Historic Paper] B.Gerald and H.Nai-Ting, Hardware Architecture for Recursive Virtual Machines, Technical Report of University of Wisconsin-Madison Department of Computer Sciences, Feb.1975. [Paper](http://minds.wisconsin.edu/handle/1793/57926)
 
 Good materials to understand hypervisor
 * [Understanding Full Virtualization, Paravirtualization, and Hardware Assist] (http://www.vmware.com/files/pdf/VMware_paravirtualization.pdf), VMware Technical Paper, Nov. 11,2007
