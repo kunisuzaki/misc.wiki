@@ -13,7 +13,7 @@
 
 ### AMD SEV
 
-###Arm CCA (Confidential Computing Architecure)
+### Arm CCA (Confidential Computing Architecure)
 
 ### AWS Nitro
 * [CRYPTOGRAPHIC ATTESTATION](https://nitro-enclaves.workshop.aws/en/my-first-enclave/cryptographic-attestation.html)
