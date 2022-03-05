@@ -35,7 +35,7 @@
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
 * [Veraison](https://github.com/veraison/veraison)
 
-### Key Research Persion
+### Key Research Person
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
 * [Prof. Ahmad-Reza Sadeghi (TU Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
 * [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
