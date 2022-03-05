@@ -32,4 +32,4 @@
 
 ### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
-* Veraison(https://github.com/veraison/veraison)
+* [Veraison](https://github.com/veraison/veraison)
