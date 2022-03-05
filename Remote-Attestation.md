@@ -1,5 +1,6 @@
 Survey paper
 
+* An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22] (https://systex22.github.io/papers/systex22-final79.pdf)
 Intel SGX
 
 AWS Nitro
