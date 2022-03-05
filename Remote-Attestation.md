@@ -1,5 +1,6 @@
 ### Survey paper
 * [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf)
+* [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf)
 * [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf)
 
@@ -35,5 +36,7 @@
 * [Veraison](https://github.com/veraison/veraison)
 
 ### Key Research Persion
-* [N. Asokan(Aalto University)](https://asokan.org/asokan/research/)
-* 
+* [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
+* [Prof. Ahmad-Reza Sadeghi (TU Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
+* [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
+* [Prof. (UC,Irvine)](https://www.ics.uci.edu/~gts/)
