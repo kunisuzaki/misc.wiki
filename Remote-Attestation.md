@@ -1,8 +1,10 @@
 ### Survey paper
-
 * [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf)
 * [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf)
+
+### Tutorial
+* [Remote Attestation ---Building trust in things you can’t see--- [Asia CCS'17]](https://asokan.org/asokan/research/AsiaCCS-Attestation_Tutorial_v7.pdf)
 
 ### TPM (Trusted Platform Module)
 * [tpm2-software community, Remote Attestation](https://tpm2-software.github.io/tpm2-tss/getting-started/2019/12/18/Remote-Attestation.html) Good explanation.
@@ -30,4 +32,4 @@
 
 ### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
-* 
+* Veraison(https://github.com/veraison/veraison)
