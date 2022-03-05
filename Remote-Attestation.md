@@ -4,8 +4,16 @@
 * [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf)
 
+### TPM (Trusted Platform Module)
+* [tpm2-software community, Remote Attestation](https://tpm2-software.github.io/tpm2-tss/getting-started/2019/12/18/Remote-Attestation.html) Good explanation.
+* [TCG Trusted Attestation Protocol (TAP) Information Model for TPM Families 1.2 and 2.0 and DICE Family 1.0](https://trustedcomputinggroup.org/wp-content/uploads/TNC_TAP_Information_Model_v1.00_r0.29A_publicreview.pdf)
+
 ### Intel SGX
 * [SGX101 Attestaion](https://sgx101.gitbook.io/sgx101/sgx-bootstrap/attestation) Good expanation of Intel SGX Remote Attestation (Keys, Platform Provisioning, Remote Attestation Process)
+
+### AMD SEV
+
+###Arm CCA (Confidential Computing Architecure)
 
 ### AWS Nitro
 * [CRYPTOGRAPHIC ATTESTATION](https://nitro-enclaves.workshop.aws/en/my-first-enclave/cryptographic-attestation.html)
@@ -16,3 +24,6 @@
 * [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
 * [Direct Anonymous Attestation for the Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-daa/)
+
+###CCC(Confidential Computing Consortium)
+* [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
