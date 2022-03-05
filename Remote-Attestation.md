@@ -1,4 +1,5 @@
 ### Survey paper
+* [Principles of remote attestation[International Journal of Information Security 2011]](https://link.springer.com/content/pdf/10.1007/s10207-011-0124-7.pdf)
 * [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf)
 * [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf)
 * [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
@@ -48,4 +49,3 @@
 * [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
 * [Prof. Ahmad-Reza Sadeghi (Technische Universität Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
 * [Prof. Gene Tsudik (UC,Irvine)](https://www.ics.uci.edu/~gts/)
-
