@@ -10,6 +10,9 @@
 
 ### Intel SGX
 * [SGX101 Attestaion](https://sgx101.gitbook.io/sgx101/sgx-bootstrap/attestation) Good expanation of Intel SGX Remote Attestation (Keys, Platform Provisioning, Remote Attestation Process)
+* [Intel SGX Remote Attestation is not sufficient [BlackHat'17]](https://www.blackhat.com/us-17/briefings/schedule/#intel-sgx-remote-attestation-is-not-sufficient-7235) Paper(https://eprint.iacr.org/2017/736.pdf)
+* DCAP
+* OPERA
 
 ### AMD SEV
 
@@ -25,5 +28,6 @@
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
 * [Direct Anonymous Attestation for the Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-daa/)
 
-###CCC(Confidential Computing Consortium)
+### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
+* 
