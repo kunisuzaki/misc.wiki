@@ -16,7 +16,7 @@
 * [SGX101 Attestaion](https://sgx101.gitbook.io/sgx101/sgx-bootstrap/attestation) Good expanation of Intel SGX Remote Attestation (Keys, Platform Provisioning, Remote Attestation Process)
 * [Intel SGX Remote Attestation is not sufficient [BlackHat'17]](https://www.blackhat.com/us-17/briefings/schedule/#intel-sgx-remote-attestation-is-not-sufficient-7235) Paper(https://eprint.iacr.org/2017/736.pdf)
 * DCAP
-* [Opera: Open remote attestation for intel's secure enclaves (CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354220)
+* [Opera: Open remote attestation for intel's secure enclaves [CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354220)
 
 ### AMD SEV
 * [Insecure until proven updated: analyzing AMD SEV's remote attestation[CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354216?casa_token=_vzI-oSroM8AAAAA:rA4Z50bxvlaHwotkJ8ysKct0DGhi2_lEY_2jqvg7Gy3IQAlYj0Gx20TC4p0KY2Em7uuAtpXiy_l0rQE)
@@ -34,7 +34,7 @@
 * [Advancing remote attestation via computer-aided formal verification of designs and synthesis of executables: opinion [WiSec'19]](https://dl.acm.org/doi/pdf/10.1145/3317549.3323403)
 * [Formal foundations for intel SGX data center attestation primitives[ICFEM'20]](https://www.researchgate.net/publication/343826554_Formal_Foundations_for_Intel_SGX_Data_Center_Attestation_Primitives)
 * [Demystifying attestation in intel trust domain extensions via formal verification[IEEE Access'21]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9448036)
-* [Towards formalization of enhanced privacy ID (epid)-based remote attestation in intel SGX (DSD'20]](https://csdl-downloads.ieeecomputer.org/proceedings/dsd/2020/9535/00/09217791.pdf?Expires=1646520872&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2RzZC8yMDIwLzk1MzUvMDAvMDkyMTc3OTEucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNjQ2NTIwODcyfX19XX0_&Signature=imsJDEgNwq1WD8o6hGJPoCaipmTTRlIS6gHBx3d14hr2O9xsHeB5~GeosFSHWBnEQX3lpa17Ea-EfT0dS6cd6NZK8DBDd6Utb1kaQ4-Am~U-qNql3vAS8l6nQwLgejHInVE9w73rJ6Ai0fsKfcofuSF9am-UmuqCr3LEQzkCnox8unmeJ5ZZrwFEcaxJMyAuZWpf-EclUFNI-shjSqLhapVTfLIjQv-qz7pJDUDS64-hoWjwPxXZjnGbPOEdtY1TmvGv7m9BlsuPio0uqziB62Km39lGiZmgJ8VIN3TGM8hQ0QklCsuEvVyVQ-u6ghiOsqkyrMRBZsQWCXTU4DV4PQ__&Key-Pair-Id=K12PMWTCQBDMDT)
+* [Towards formalization of enhanced privacy ID (epid)-based remote attestation in intel SGX [DSD'20]](https://csdl-downloads.ieeecomputer.org/proceedings/dsd/2020/9535/00/09217791.pdf?Expires=1646520872&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2RzZC8yMDIwLzk1MzUvMDAvMDkyMTc3OTEucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNjQ2NTIwODcyfX19XX0_&Signature=imsJDEgNwq1WD8o6hGJPoCaipmTTRlIS6gHBx3d14hr2O9xsHeB5~GeosFSHWBnEQX3lpa17Ea-EfT0dS6cd6NZK8DBDd6Utb1kaQ4-Am~U-qNql3vAS8l6nQwLgejHInVE9w73rJ6Ai0fsKfcofuSF9am-UmuqCr3LEQzkCnox8unmeJ5ZZrwFEcaxJMyAuZWpf-EclUFNI-shjSqLhapVTfLIjQv-qz7pJDUDS64-hoWjwPxXZjnGbPOEdtY1TmvGv7m9BlsuPio0uqziB62Km39lGiZmgJ8VIN3TGM8hQ0QklCsuEvVyVQ-u6ghiOsqkyrMRBZsQWCXTU4DV4PQ__&Key-Pair-Id=K12PMWTCQBDMDT)
 
 ### IETF RATS (Remote ATtestation procedureS)
 * [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
@@ -45,8 +45,9 @@
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
 * [Veraison](https://github.com/veraison/veraison)
 
-### Key Research Person (alphabetical order)
+### Key Research Person 
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
+* [Dr. Jan Camenisch (DFINITY)](https://jan.camenisch.org/) for DAA
 * [Prof. Christof Fetzer (Technische Universität Dresden)](https://www.ics.uci.edu/~gts/)
 * [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
 * [Prof. Ahmad-Reza Sadeghi (Technische Universität Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
