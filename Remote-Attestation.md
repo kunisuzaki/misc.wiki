@@ -26,6 +26,9 @@
 
 ### DAA (Direct Anonymous Attestaion)
 
+
+### Formal Verificaton
+
 ### IETF RATS (Remote ATtestation procedureS)
 * [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
@@ -37,6 +40,7 @@
 
 ### Key Research Person
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
-* [Prof. Ahmad-Reza Sadeghi (TU Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
+* [Prof. Ahmad-Reza Sadeghi (Technische Universität Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
 * [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
-* [Prof. (UC,Irvine)](https://www.ics.uci.edu/~gts/)
+* [Prof. Gene Tsudik　(UC,Irvine)](https://www.ics.uci.edu/~gts/)
+* [Prof. Christof Fetzer (Technische Universität Dresden)](https://www.ics.uci.edu/~gts/)
