@@ -10,4 +10,9 @@
 ### AWS Nitro
 * [CRYPTOGRAPHIC ATTESTATION](https://nitro-enclaves.workshop.aws/en/my-first-enclave/cryptographic-attestation.html)
 
-### [IETF RATS (Remote ATtestation procedureS)](https://datatracker.ietf.org/wg/rats/)
+### DAA (Direct Anonymous Attestaion)
+
+### IETF RATS (Remote ATtestation procedureS)
+* [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
+* [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
+* [Direct Anonymous Attestation for the Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-daa/)
