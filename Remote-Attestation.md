@@ -30,6 +30,9 @@
 ### Formal Verification
 * [VRASED: A Verified Hardware/Software Co-Design for Remote Attestation [USENIX Sec'19]](https://www.usenix.org/conference/usenixsecurity19/presentation/de-oliveira-nunes)
 * [Advancing remote attestation via computer-aided formal verification of designs and synthesis of executables: opinion [WiSec'19]](https://dl.acm.org/doi/pdf/10.1145/3317549.3323403)
+* [Formal foundations for intel SGX data center attestation primitives[ICFEM'20]](https://www.researchgate.net/publication/343826554_Formal_Foundations_for_Intel_SGX_Data_Center_Attestation_Primitives)
+* [Demystifying attestation in intel trust domain extensions via formal verification[IEEE Access'21]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9448036)
+
 ### IETF RATS (Remote ATtestation procedureS)
 * [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
