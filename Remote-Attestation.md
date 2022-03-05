@@ -33,3 +33,7 @@
 ### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
 * [Veraison](https://github.com/veraison/veraison)
+
+### Key Research Persion
+* [N. Asokan(Aalto University)](https://asokan.org/asokan/research/)
+* 
