@@ -27,8 +27,9 @@
 ### DAA (Direct Anonymous Attestaion)
 
 
-### Formal Verificaton
-
+### Formal Verification
+* [VRASED: A Verified Hardware/Software Co-Design for Remote Attestation [USENIX Sec'19]](https://www.usenix.org/conference/usenixsecurity19/presentation/de-oliveira-nunes)
+* [Advancing remote attestation via computer-aided formal verification of designs and synthesis of executables: opinion [WiSec'19]](https://dl.acm.org/doi/pdf/10.1145/3317549.3323403)
 ### IETF RATS (Remote ATtestation procedureS)
 * [Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-architecture/)
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
@@ -38,9 +39,10 @@
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
 * [Veraison](https://github.com/veraison/veraison)
 
-### Key Research Person
+### Key Research Person (alphabetical order)
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
-* [Prof. Ahmad-Reza Sadeghi (Technische Universität Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
-* [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
-* [Prof. Gene Tsudik　(UC,Irvine)](https://www.ics.uci.edu/~gts/)
 * [Prof. Christof Fetzer (Technische Universität Dresden)](https://www.ics.uci.edu/~gts/)
+* [Prof. Thomas Hardjono (MIT)](https://hardjono.mit.edu/)
+* [Prof. Ahmad-Reza Sadeghi (Technische Universität Darmstadt)](https://www.informatik.tu-darmstadt.de/systemsecurity/people_sys/people_details_sys_45184.en.jsp)
+* [Prof. Gene Tsudik (UC,Irvine)](https://www.ics.uci.edu/~gts/)
+
