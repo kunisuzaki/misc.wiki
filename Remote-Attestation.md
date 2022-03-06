@@ -8,9 +8,16 @@
 ### Tutorial
 * [Remote Attestation ---Building trust in things you can’t see--- [Asia CCS'17]](https://asokan.org/asokan/research/AsiaCCS-Attestation_Tutorial_v7.pdf)
 
+### Imprtant paper
+* [Towards an Attestation Architecture for Vlockchain Networks [WWW'21]](https://arxiv.org/pdf/2005.04293.pdf) shows 2 types of attestation flows: passport flow and background flow.
+
 ### TPM (Trusted Platform Module)
 * [tpm2-software community, Remote Attestation](https://tpm2-software.github.io/tpm2-tss/getting-started/2019/12/18/Remote-Attestation.html) Good explanation.
 * [TCG Trusted Attestation Protocol (TAP) Information Model for TPM Families 1.2 and 2.0 and DICE Family 1.0](https://trustedcomputinggroup.org/wp-content/uploads/TNC_TAP_Information_Model_v1.00_r0.29A_publicreview.pdf)
+
+### FIDO (Fast IDentity Online)
+* (Article) [FIDO TechNotes: The Truth about Attestation](https://fidoalliance.org/fido-technotes-the-truth-about-attestation/)
+* [FIDO ECDAA Algorithm](https://fidoalliance.org/specs/fido-uaf-v1.2-rd-20171128/fido-ecdaa-algorithm-v1.2-rd-20171128.html)
 
 ### Intel SGX
 * [SGX101 Attestaion](https://sgx101.gitbook.io/sgx101/sgx-bootstrap/attestation) Good expanation of Intel SGX Remote Attestation (Keys, Platform Provisioning, Remote Attestation Process)
@@ -27,7 +34,8 @@
 * [CRYPTOGRAPHIC ATTESTATION](https://nitro-enclaves.workshop.aws/en/my-first-enclave/cryptographic-attestation.html)
 
 ### DAA (Direct Anonymous Attestaion)
-
+* [Enhanced Privacy ID from Bilinear Pairing [ePrint'09]](https://eprint.iacr.org/2009/095)
+* [A Symbolic Analysis of ECC-based Direct Anonymous Attestation[ EuroS&P'19]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8806715)
 
 ### Formal Verification
 * [VRASED: A Verified Hardware/Software Co-Design for Remote Attestation [USENIX Sec'19]](https://www.usenix.org/conference/usenixsecurity19/presentation/de-oliveira-nunes)
@@ -41,10 +49,15 @@
 * [The Entity Attestation Token (EAT)](https://datatracker.ietf.org/doc/draft-ietf-rats-eat/)
 * [Direct Anonymous Attestation for the Remote Attestation Procedures Architecture](https://datatracker.ietf.org/doc/draft-ietf-rats-daa/)
 
+### Application
+* Androd
+    * [Attestation](https://source.android.com/security/keystore/attestation) 
+        * [Key Attestation](https://source.android.com/security/keystore/attestation#key-attestation) from  Android 7.1
+        * [ID Attestation](https://source.android.com/security/keystore/attestation#id-attestation) from Android 8.0
+
 ### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
-* [Veraison](https://github.com/veraison/veraison)
-
+* [Veraison](https://github.com/veraison/veraison) Open souce software
 ### Key Research Person 
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
 * [Dr. Jan Camenisch (DFINITY)](https://jan.camenisch.org/) for DAA
