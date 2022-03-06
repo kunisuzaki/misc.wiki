@@ -1,8 +1,9 @@
 ## SBOM: Software Bill of Materials
 
 ### Specification
-* Software Package Data Exchange(SPDX), [ISO standard](https://www.iso.org/standard/81870.html), supported by Linux Foundation
+* Software Package Data Exchange(SPDX), [ISO/IEC 5962:2021 Information technology — SPDX® Specification V2.2.1](https://www.iso.org/standard/81870.html), supported by Linux Foundation
 * [CycloneDX](https://cyclonedx.org/) supported by OWASP
+* SWID: Software Identification Tags[ISO/IEC 19770-2:2015 Information technology — IT asset management — Part 2: Software identification tag](https://www.iso.org/standard/65666.html)
 
 ### Tools
 * [bom](https://github.com/kubernetes-sigs/bom)
