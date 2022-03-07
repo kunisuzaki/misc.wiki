@@ -10,7 +10,21 @@ Paper
 Privacy, ICISSP'21]](https://hal.telecom-paris.fr/hal-03084250v3/document)
 
 ### Intel ME(Management Engine)/CSME(Converged Security and Management Engine)
+Hardware
+* Intel Quark x86-based (32bit)
+
+Paper
 
 ### AMD PSP(Platform Security Processor)
+Hardware
+* Arm Cortex-A5 (32bit)
+
+Paper
 
 ### Apple Secure Enclave
+
+### Google Titan / Open Titan
+
+### Microsoft Pluton
+
+### AWS Nitro Security Chip
