@@ -24,6 +24,11 @@ Hardware
 Paper
 
 ### Apple Secure Enclave
+Hardware
+* ARMv7a “Kingfisher” core 
+
+Paper
+* [Demystifying the secure enclave processor[BlackHat'16]](https://papers.put.as/papers/ios/2016/us-16-Mandt-Demystifying-The-Secure-Enclave-Processor.pdf)
 
 ### Google Titan / [Open Titan](https://docs.opentitan.org/)
 Hardware
@@ -37,5 +42,7 @@ Paper
 * [A Vendor-Agnostic Root of Trust for Measurement [2017, Google]](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/70427606dc6c91dd80b9a021216286864da05603.pdf)　This paper shows the Titan is set between boot-firmware flash chip and Intel PCH(Platform Controller Hub).
 
 ### Microsoft Pluton
+Hardware
+* Mediatek MT3620 (Arm Cortex-A7)
 
 ### AWS Nitro Security Chip
