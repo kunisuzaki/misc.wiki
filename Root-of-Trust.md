@@ -34,7 +34,7 @@ Hardware
 Paper
 * [A Side Journey To Titan[USENIX Sec'21]](https://www.usenix.org/system/files/sec21-roche.pdf)
 * [Reversing and Fuzzing the Google Titan M Chip [ROOT'21]](https://dl.acm.org/doi/pdf/10.1145/3503921.3503922)
-* [A Vendor-Agnostic Root of Trust for Measurement [2017, Google]](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/70427606dc6c91dd80b9a021216286864da05603.pdf)
+* [A Vendor-Agnostic Root of Trust for Measurement [2017, Google]](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/70427606dc6c91dd80b9a021216286864da05603.pdf)　This paper shows the Titan is set between boot-firmware flash chip and Intel PCH(Platform Controller Hub).
 
 ### Microsoft Pluton
 
