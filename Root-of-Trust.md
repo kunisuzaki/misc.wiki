@@ -15,6 +15,8 @@ Hardware
 
 Paper
 
+[On-Die Certificate Authority (ODCA)](https://software.intel.com/sites/manageability/AMT_Implementation_and_Reference_Guide/default.htm?turl=WordDocuments%2FODCA.htm)
+
 ### AMD PSP(Platform Security Processor)
 Hardware
 * Arm Cortex-A5 (32bit)
@@ -23,7 +25,16 @@ Paper
 
 ### Apple Secure Enclave
 
-### Google Titan / Open Titan
+### Google Titan / [Open Titan](https://docs.opentitan.org/)
+Hardware
+* Titan for Google server [Article: Google reveals details about Titan, its server security chip](https://www.datacenterdynamics.com/en/news/google-reveals-details-about-titan-its-server-security-chip/)
+* Ibex RISC-V32 Core for Open Titan
+* RISC-V Core for Titan M2 used by Pixel 6
+
+Paper
+* [A Side Journey To Titan[USENIX Sec'21]](https://www.usenix.org/system/files/sec21-roche.pdf)
+* [Reversing and Fuzzing the Google Titan M Chip [ROOT'21]](https://dl.acm.org/doi/pdf/10.1145/3503921.3503922)
+* [A Vendor-Agnostic Root of Trust for Measurement [2017, Google]](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/70427606dc6c91dd80b9a021216286864da05603.pdf)
 
 ### Microsoft Pluton
 
