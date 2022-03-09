@@ -1,4 +1,5 @@
 ### Intel SGX
+Process level TEE which runs on user mode (Ring 3)
 
 Runtime
 * [Intel SDK](https://software.intel.com/en-us/sgx/sdk)
@@ -13,8 +14,11 @@ Runtime
 * [TeaClave (Apache)](https://teaclave.incubator.apache.org/)
 
 #### AMD SEV
+VM level TEE
 
 ### Arm TrustZone
+One Secure World
+
 Trsuted OS
 * [OP-TEE](https://www.op-tee.org/)
 
