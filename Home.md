@@ -1,4 +1,4 @@
-### [TEE: Trusted Execution Environment]()
+### [TEE: Trusted Execution Environment](https://github.com/kunisuzaki/misc/wiki/TEE)
 ### [Remote Attestation](https://github.com/kunisuzaki/misc/wiki/Remote-Attestation)
 ### [OTA: Over The Air]()
 ### [Root of Trust](https://github.com/kunisuzaki/misc/wiki/Root-of-Trust)
