@@ -1,17 +1,21 @@
 ### Intel SGX
 
 Runtime
-* Intel SDK
-* Open Enclave (Microsoft)
-* Gramine (formerly Graphene)
+* [Intel SDK](https://software.intel.com/en-us/sgx/sdk)
+* [Open Enclave (Microsoft)](https://openenclave.io/)
+* [Gramine](https://gramineproject.io/) (formerly Graphene)
 * [Fortanix’s Enclave Development Platform (EDP)](https://edp.fortanix.com/)
-* Enarx
-* SGX-LKL (Linux Kernel Library)
+* [Enarx](https://enarx.dev/)
+* [SGX-LKL (Linux Kernel Library)](https://github.com/lsds/sgx-lkl)
 * [SCONE](https://scontain.com/)
 * [OpenSGX (Georgia Tech)](https://github.com/sslab-gatech/opensgx)
+* [Asylo (Google)](https://asylo.dev/)
+* [TeaClave (Apache)](https://teaclave.incubator.apache.org/)
 
 #### AMD SEV
 
-#### Arm TrustZone
+### Arm TrustZone
+Trsuted OS
+* [OP-TEE](https://www.op-tee.org/)
 
 ### RISC-V Keystone
