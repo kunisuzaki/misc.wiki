@@ -1,4 +1,5 @@
 ### Survey paper
+Survey for hardware-based attestation, sostware-based attestation, hybrid attestation.
 * [Principles of remote attestation[International Journal of Information Security 2011]](https://link.springer.com/content/pdf/10.1007/s10207-011-0124-7.pdf)
 * [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf)
 * [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf)
