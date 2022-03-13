@@ -3,6 +3,7 @@
 ### [OTA: Over The Air](https://github.com/kunisuzaki/misc/wiki/OTA)
 ### [Root of Trust](https://github.com/kunisuzaki/misc/wiki/Root-of-Trust)
 ### [Secure Boot/Trusted Boot/Measured Boot/Verified Boot/Attested Boot/Authenticated Boot](https://github.com/kunisuzaki/misc/wiki/boot)
+### [MISC]
 ### [Trusted Computing/Secure Computing/Confidential Computing]
 ### [SBOM: Software Bill of Materials](https://github.com/kunisuzaki/misc/wiki/SBOM)
 ### [OLD](https://github.com/kunisuzaki/misc/wiki/OLD)
