@@ -5,7 +5,7 @@
 | SE: Secure Element |  | Android smartphones | 
 | Intel ME/CSME | Intel Quark x86-based (32bit) | Intel CPU (chipset) | MINIX |
 | AMD PSP | Arm Cortex-A5 (32bit) | AMD CPU (main die) | 
-| Open Titan | Ibex (RV32IMC/EMC) M/U Mode |  | Tock OS |
+| [Open Titan](https://opentitan.org/) | Ibex (RV32IMC/EMC) M/U Mode |  | [Tock OS](https://github.com/google/tock-on-titan) |
 | Rambus RISC-V CryptoManager | Custom (RV32IMC) M/S/U Mode |  | Zephyr |
 | Silex Insight eSecure | Andes N22 (RV32IMAC/EMAC) M or M/U mode |  | 
 | Microsoft Pluton | Mediatek MT3620 (Arm Cortex-A7) |  | 
