@@ -1,3 +1,17 @@
+## Summary
+
+| RoT Tech | Hardware | Included device (CPU) | OS |
+| --- | --- |  --- |   --- |
+| SE: Secure Element |  | Android smartphones | 
+| Intel ME/CSME | Intel Quark x86-based (32bit) | Intel CPU (chipset) | MINIX |
+| AMD PSP | Arm Cortex-A5 (32bit) | AMD CPU (main die) | 
+| Open Titan | Ibex RISC-V32 |  | 
+| Microsoft Pluton | Mediatek MT3620 (Arm Cortex-A7) |  | 
+| Apple Secure Enclave | ARMv7a “Kingfisher” core | iPhone, iPad, Mac, Apple TV, Apple Watch | SEPOS (L4 Micro Kernel) |
+
+
+
+## Technology 
 ### SE: Secure Element, defined by [GlobalPlatform](https://globalplatform.org/)
 Specification
 * [GlobalPlatform's Specification Library](https://globalplatform.org/specs-library/)
@@ -46,3 +60,4 @@ Hardware
 * Mediatek MT3620 (Arm Cortex-A7)
 
 ### AWS Nitro Security Chip
+
