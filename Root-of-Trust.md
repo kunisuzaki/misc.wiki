@@ -5,7 +5,9 @@
 | SE: Secure Element |  | Android smartphones | 
 | Intel ME/CSME | Intel Quark x86-based (32bit) | Intel CPU (chipset) | MINIX |
 | AMD PSP | Arm Cortex-A5 (32bit) | AMD CPU (main die) | 
-| Open Titan | Ibex RISC-V32 |  | 
+| Open Titan | Ibex (RV32IMC/EMC) M/U Mode |  | Tock OS |
+| Rambus RISC-V CryptoManager | Custom (RV32IMC) M/S/U Mode |  | Zephyr |
+| Silex Insight eSecure | Andes N22 (RV32IMAC/EMAC) M or M/U mode |  | 
 | Microsoft Pluton | Mediatek MT3620 (Arm Cortex-A7) |  | 
 | Apple Secure Enclave | ARMv7a “Kingfisher” core | iPhone, iPad, Mac, Apple TV, Apple Watch | SEPOS (L4 Micro Kernel) |
 
