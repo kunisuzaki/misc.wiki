@@ -11,6 +11,7 @@
 
 * [Frequently Asked Questions for Secure Boot (by Intel)](https://www.intel.com/content/www/us/en/support/articles/000006942/boards-and-kits/desktop-boards.html)
 * [wolfboot](https://github.com/wolfSSL/wolfBoot) which supports Arm TrustZone 
+* [(Obsolete) RISC-V Secure Boot defined by SiFive](https://web.archive.org/web/20201014000910/https://github.com/sifive/secure-bootloader-sifive)
 
 ### Trusted Boot
 * TPM(Trusted Platform Module) based which requires TCG-BIOS and CRTM (Core Root of Trust Measurement)
