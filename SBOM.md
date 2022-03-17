@@ -8,3 +8,7 @@
 ### Tools
 * [bom](https://github.com/kubernetes-sigs/bom)
 * [tools for CycloneDX](https://cyclonedx.org/tool-center/)
+
+### Reltaed Research
+* Software Aging
+* Software Rejuvenation
