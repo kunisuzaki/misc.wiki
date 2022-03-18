@@ -8,6 +8,7 @@
 ### Tools
 * [bom](https://github.com/kubernetes-sigs/bom)
 * [tools for CycloneDX](https://cyclonedx.org/tool-center/)
+* [SPIFFE(Secure Production Identity Framework For Everyone)](https://spiffe.io/docs/latest/spiffe-about/overview/)
 
 ### Reltaed Research
 * Software Aging
