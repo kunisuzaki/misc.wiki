@@ -13,3 +13,4 @@
 ### Reltaed Research
 * Software Aging
 * Software Rejuvenation
+* SCAP(Security Content Automation Protocol) & OVAL（Open Vulnerability and Assessment Language)
