@@ -1,5 +1,7 @@
 ## SBOM: Software Bill of Materials
 
+[Executive Order 14028 of May 12, 2021](https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity)
+
 ### Specification
 * SPDX: Software Package Data Exchange, [ISO/IEC 5962:2021 Information technology — SPDX® Specification V2.2.1](https://www.iso.org/standard/81870.html), supported by Linux Foundation
 * [CycloneDX](https://cyclonedx.org/), supported by OWASP
@@ -9,6 +11,9 @@
 * [bom](https://github.com/kubernetes-sigs/bom)
 * [tools for CycloneDX](https://cyclonedx.org/tool-center/)
 * [SPIFFE(Secure Production Identity Framework For Everyone)](https://spiffe.io/docs/latest/spiffe-about/overview/)
+* [Google's SLSA: Supply chain Levels for Software Artifacts](https://slsa.dev/)
+* [In-toto](https://in-toto.io/)
+
 
 ### Reltaed Research
 * Software Aging
