@@ -60,6 +60,9 @@
 ### CCC(Confidential Computing Consortium)
 * [Tech: Attestation](https://lists.confidentialcomputing.io/g/attestation/)
 * [Veraison](https://github.com/veraison/veraison) Open souce software
+* [Gramine](https://gramine.readthedocs.io/en/v1.1/attestation.html) Open souce software
+* [Veracruz](https://veracruz-project.com) Open souce software
+
 ### Key Research Person 
 * [Prof. N. Asokan (Aalto University)](https://asokan.org/asokan/research/)
 * [Dr. Jan Camenisch (DFINITY)](https://jan.camenisch.org/) for DAA
