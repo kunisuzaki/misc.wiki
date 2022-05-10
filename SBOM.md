@@ -8,6 +8,7 @@
 * SWID: Software Identification Tags, [ISO/IEC 19770-2:2015 Information technology — IT asset management — Part 2: Software identification tag](https://www.iso.org/standard/65666.html)
 
 ### Tools
+* [SigStore](https://www.sigstore.dev/)
 * [bom](https://github.com/kubernetes-sigs/bom)
 * [tools for CycloneDX](https://cyclonedx.org/tool-center/)
 * [SPIFFE(Secure Production Identity Framework For Everyone)](https://spiffe.io/docs/latest/spiffe-about/overview/)
