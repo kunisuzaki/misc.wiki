@@ -14,7 +14,7 @@
 * [SPIFFE(Secure Production Identity Framework For Everyone)](https://spiffe.io/docs/latest/spiffe-about/overview/)
 * [Google's SLSA: Supply chain Levels for Software Artifacts](https://slsa.dev/)
 * [In-toto](https://in-toto.io/)
-
+* [syft](https://github.com/anchore/syft)
 
 ### Reltaed Research
 * Software Aging
