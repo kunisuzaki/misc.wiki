@@ -26,6 +26,7 @@
 * [Intel SGX Remote Attestation is not sufficient [BlackHat'17]](https://www.blackhat.com/us-17/briefings/schedule/#intel-sgx-remote-attestation-is-not-sufficient-7235) Paper(https://eprint.iacr.org/2017/736.pdf)
 * DCAP
 * [Opera: Open remote attestation for intel's secure enclaves [CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354220)
+* [AMI TreE](https://www.ami.com/attestation/)
 
 ### AMD SEV
 * [Insecure until proven updated: analyzing AMD SEV's remote attestation[CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354216?casa_token=_vzI-oSroM8AAAAA:rA4Z50bxvlaHwotkJ8ysKct0DGhi2_lEY_2jqvg7Gy3IQAlYj0Gx20TC4p0KY2Em7uuAtpXiy_l0rQE)
