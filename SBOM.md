@@ -1,7 +1,7 @@
 ## SBOM: Software Bill of Materials
 
-[Executive Order 14028 of May 12, 2021](https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity)
-[SBOM Case Studies in Japanese companies(In Japanese)](https://www.meti.go.jp/press/2022/05/20220510001/20220510001-1-2.pdf)
+* [Executive Order 14028 of May 12, 2021](https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity)
+* [SBOM Case Studies in Japanese companies (Written by Japanese)](https://www.meti.go.jp/press/2022/05/20220510001/20220510001-1-2.pdf)
 
 ### Specification
 * SPDX: Software Package Data Exchange, [ISO/IEC 5962:2021 Information technology — SPDX® Specification V2.2.1](https://www.iso.org/standard/81870.html), supported by Linux Foundation
