@@ -32,3 +32,6 @@ Trsuted OS
 * Keystone
 * [SiFive Shield/World Guard](https://www.sifive.com/technology/shield-soc-security)
 
+### Key Research Person 
+* [Prof. Haibo Chen (Shanghai Jiao Tong University)](https://ipads.se.sjtu.edu.cn/pub/members/haibo_chen) vTZ[USENIX Sec'17], TEEv[VEE'19], TwinVisor[SOSP'21]
+* [Prof. Zhiqiang Lin (The Ohio State University)](https://web.cse.ohio-state.edu/~lin.3021/) SGXElide[CGO'18], vSGX[IEEE S&P'21]
