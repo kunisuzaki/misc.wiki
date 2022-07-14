@@ -16,7 +16,7 @@
 * [Google's SLSA: Supply chain Levels for Software Artifacts](https://slsa.dev/)
 * [In-toto](https://in-toto.io/)
 * [syft](https://github.com/anchore/syft)
-* [Microsoft’s salus](https://github.com/microsoft/sbom-tool)
+* [Microsoft’s salus](https://github.com/microsoft/sbom-tool) based on SPDX
 
 
 ### Reltaed Research
