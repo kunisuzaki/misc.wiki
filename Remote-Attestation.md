@@ -3,7 +3,9 @@
 * [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf) Survey for hardware-based attestation, sostware-based attestation, and hybrid attestation.
 * [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf) Survey for  singular attestation and swarm Attestation.
 * [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
+* [Attestation Mechanisms for Trusted Execution Environments Demystified [arXiv22]](https://arxiv.org/pdf/2206.03780.pdf)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf) Survey for attestations of Intel SGX, Arm TrustZone, AMD SEV, RISC-V.
+* [Towards Interoperable Enclave Attestation: Learnings from Decades of Academic Work [FRUCT'22]](https://arxiv.org/pdf/2206.03780.pdf)
 
 ### Tutorial
 * [Remote Attestation ---Building trust in things you can’t see--- [Asia CCS'17]](https://asokan.org/asokan/research/AsiaCCS-Attestation_Tutorial_v7.pdf)
