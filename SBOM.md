@@ -17,6 +17,7 @@
 * [In-toto](https://in-toto.io/)
 * [syft](https://github.com/anchore/syft)
 * [Microsoft’s salus](https://github.com/microsoft/sbom-tool) based on SPDX
+* [bomber](https://github.com/devops-kung-fu/bomber) an application that scans SBoMs for security vulnerabilities
 
 
 ### Reltaed Research
