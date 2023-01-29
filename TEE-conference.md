@@ -1,14 +1,47 @@
-# Academic
+# Academic Coference
 * Hardware and Architectural Support for Security and Privacy (HASP) 
 https://www.haspworkshop.org/
 
-* Workshop on System Software for Trusted Execution (SysTEX)
+* 5th Workshop on System Software for Trusted Execution (SysTEX)
 https://systex22.github.io/
 
-
-# Community
+# Community Coference
 * FOSDEM2023 Confidential Computing devroom 2023/Feb/4,5
 https://fosdem.org/2023/schedule/track/confidential_computing/
 
 * OC3: Open Confidential Computing Conference 
 https://www.oc3.dev/
+
+# Past Academic Coference
+* HASP 2022 https://www.haspworkshop.org/2022/index.html
+* HASP 2021 https://www.haspworkshop.org/2021/program.html
+* HASP 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
+* HASP 2019 https://caslab.csl.yale.edu/workshops/hasp2019/program.html
+* HASP 2018 https://caslab.csl.yale.edu/workshops/hasp2018/program.html
+* HASP 2017 https://caslab.csl.yale.edu/workshops/hasp2017/program.html
+* HASP 2016 https://caslab.csl.yale.edu/workshops/hasp2016/program.html
+* HASP 2015 https://caslab.csl.yale.edu/workshops/hasp2015/program.html
+* HASP 2014 https://sites.google.com/site/haspworkshop2014/workshop-program
+* HASP 2013 https://sites.google.com/site/haspworkshop2013/workshop-program
+* HASP 2012 https://sites.google.com/site/haspworkshop2012/workshop-program
+
+* 4th Workshop on System Software for Trusted Execution (SysTEX 2019) with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
+* 3rd Workshop on System Software for Trusted Execution (SysTEX 2018) with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
+* 2nd Workshop on System Software for Trusted Execution (SysTEX 2017) with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
+* 1st Workshop on System Software for Trusted Execution (SysTEX 2016) with Middleware https://dl.acm.org/doi/proceedings/10.1145/3007788
+
+# Past Community Coference
+* FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5
+https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
+
+* FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6
+https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
+
+* OPEN-SOURCE ENCLAVES WORKSHOP　2019
+https://keystone-enclave.org/open-source-enclaves-workshop/
+
+* OPEN-SOURCE ENCLAVES WORKSHOP　2018
+https://keystone-enclave.org/workshop-website-2018/
+
+
+
