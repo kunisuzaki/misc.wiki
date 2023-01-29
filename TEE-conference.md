@@ -29,7 +29,7 @@ https://www.oc3.dev/
 * 4th SysTEX 2019 with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
 * 3rd SysTEX 2018 with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
 * 2nd SysTEX 2017 with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
-* 1st SysTEX 2016 with Middleware https://dl.acm.org/doi/proceedings/10.1145/3007788
+* 1st SysTEX 2016 with Middleware16 https://dl.acm.org/doi/proceedings/10.1145/3007788
 
 # Past Community Coference
 * FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5 https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
