@@ -1,8 +1,8 @@
 # Academic Coference
-* Hardware and Architectural Support for Security and Privacy (HASP) 
+* Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2022
 https://www.haspworkshop.org/
 
-* 5th Workshop on System Software for Trusted Execution (SysTEX)
+* 5th Workshop on System Software for Trusted Execution (SysTEX) with ASPLOS 2022
 https://systex22.github.io/
 
 # Community Coference
@@ -13,35 +13,31 @@ https://fosdem.org/2023/schedule/track/confidential_computing/
 https://www.oc3.dev/
 
 # Past Academic Coference
-* HASP 2022 https://www.haspworkshop.org/2022/index.html
-* HASP 2021 https://www.haspworkshop.org/2021/program.html
-* HASP 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
-* HASP 2019 https://caslab.csl.yale.edu/workshops/hasp2019/program.html
-* HASP 2018 https://caslab.csl.yale.edu/workshops/hasp2018/program.html
-* HASP 2017 https://caslab.csl.yale.edu/workshops/hasp2017/program.html
-* HASP 2016 https://caslab.csl.yale.edu/workshops/hasp2016/program.html
-* HASP 2015 https://caslab.csl.yale.edu/workshops/hasp2015/program.html
-* HASP 2014 https://sites.google.com/site/haspworkshop2014/workshop-program
-* HASP 2013 https://sites.google.com/site/haspworkshop2013/workshop-program
-* HASP 2012 https://sites.google.com/site/haspworkshop2012/workshop-program
+* HASP 2022 with MICRO 2022 https://www.haspworkshop.org/2022/index.html
+* HASP 2021 with MICRO 2021 https://www.haspworkshop.org/2021/program.html
+* HASP 2020 with MICRO 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
+* HASP 2019 with ISCA 2019 https://caslab.csl.yale.edu/workshops/hasp2019/program.html
+* HASP 2018 with ISCA 2018 https://caslab.csl.yale.edu/workshops/hasp2018/program.html
+* HASP 2017 with ISCA 2017 https://caslab.csl.yale.edu/workshops/hasp2017/program.html
+* HASP 2016 with ISCA 2016 https://caslab.csl.yale.edu/workshops/hasp2016/program.html
+* HASP 2015 with ISCA 2015 https://caslab.csl.yale.edu/workshops/hasp2015/program.html
+* HASP 2014 with ISCA 2014 https://sites.google.com/site/haspworkshop2014/workshop-program
+* HASP 2013 with ISCA 2013 https://sites.google.com/site/haspworkshop2013/workshop-program
+* HASP 2012 with MICRO 2012 https://sites.google.com/site/haspworkshop2012/workshop-program
+<br>
 
-* 4th Workshop on System Software for Trusted Execution (SysTEX 2019) with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
-* 3rd Workshop on System Software for Trusted Execution (SysTEX 2018) with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
-* 2nd Workshop on System Software for Trusted Execution (SysTEX 2017) with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
-* 1st Workshop on System Software for Trusted Execution (SysTEX 2016) with Middleware https://dl.acm.org/doi/proceedings/10.1145/3007788
+* 4th SysTEX 2019 with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
+* 3rd SysTEX 2018 with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
+* 2nd SysTEX 2017 with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
+* 1st SysTEX 2016 with Middleware https://dl.acm.org/doi/proceedings/10.1145/3007788
 
 # Past Community Coference
-* FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5
-https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
+* FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5 https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
+* FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6 https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
+<br>
 
-* FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6
-https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
-
-* OPEN-SOURCE ENCLAVES WORKSHOP　2019
-https://keystone-enclave.org/open-source-enclaves-workshop/
-
-* OPEN-SOURCE ENCLAVES WORKSHOP　2018
-https://keystone-enclave.org/workshop-website-2018/
+* OPEN-SOURCE ENCLAVES WORKSHOP　2019 https://keystone-enclave.org/open-source-enclaves-workshop/
+* OPEN-SOURCE ENCLAVES WORKSHOP　2018 https://keystone-enclave.org/workshop-website-2018/
 
 
 
