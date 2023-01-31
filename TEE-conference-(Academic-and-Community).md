@@ -1,4 +1,7 @@
 # Academic Coference
+* IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2022
+https://seed22.engr.uconn.edu/
+
 * Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2022
 https://www.haspworkshop.org/
 
@@ -13,6 +16,10 @@ https://fosdem.org/2023/schedule/track/confidential_computing/
 https://www.oc3.dev/
 
 # Past Academic Coference
+* SEED 2022 https://seed22.engr.uconn.edu/
+* SEED 2021 https://www.seed-symposium.org/2021/program.html
+<br>
+
 * HASP 2022 with MICRO 2022 https://www.haspworkshop.org/2022/index.html
 * HASP 2021 with MICRO 2021 https://www.haspworkshop.org/2021/program.html
 * HASP 2020 with MICRO 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
