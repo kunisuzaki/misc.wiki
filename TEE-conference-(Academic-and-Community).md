@@ -9,7 +9,7 @@ https://www.haspworkshop.org/
     - [**(Call For Paper until 2023/Feb/21)**](https://systex.cs.fau.de/systex23/cfp.html)
 
 # Community Coference
-- FOSDEM2023 Confidential Computing devroom **(COMMING 2023/Feb/4,5)**
+- FOSDEM2023 Confidential Computing devroom **(2023/Feb/4,5)**
 https://fosdem.org/2023/schedule/track/confidential_computing/
 
 - OC3: Open Confidential Computing Conference **(COMMING 2023/March/15)**
