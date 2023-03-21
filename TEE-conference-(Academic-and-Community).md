@@ -14,7 +14,7 @@ https://confidentialcomputingsummit.com/
 - FOSDEM2023 Confidential Computing devroom (2023/Feb/4,5)
 https://fosdem.org/2023/schedule/track/confidential_computing/
 
-- OC3: Open Confidential Computing Conference **(COMMING 2023/March/15)**
+- OC3: Open Confidential Computing Conference (2023/March/15)
 https://www.oc3.dev/
 
 # Past Academic Coference
