@@ -32,6 +32,7 @@ Trsuted OS
 ### RISC-V
 * Keystone
 * [SiFive Shield/World Guard](https://www.sifive.com/technology/shield-soc-security)
+* [AP-TEE](https://lists.riscv.org/g/tech-ap-tee) Application Platform - Trusted Execution Environment by Task Group of RISC-V International
 
 ### Key Research Person 
 * [Prof. Haibo Chen (Shanghai Jiao Tong University)](https://ipads.se.sjtu.edu.cn/pub/members/haibo_chen) vTZ[USENIX Sec'17], TEEv[VEE'19], TwinVisor[SOSP'21]
