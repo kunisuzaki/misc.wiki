@@ -46,8 +46,12 @@ https://www.oc3.dev/
 * FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6 https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
 <br>
 
-* OPEN-SOURCE ENCLAVES WORKSHOP　2019 https://keystone-enclave.org/open-source-enclaves-workshop/
-* OPEN-SOURCE ENCLAVES WORKSHOP　2018 https://keystone-enclave.org/workshop-website-2018/
+* OPEN-SOURCE ENCLAVES WORKSHOP 2019 https://keystone-enclave.org/open-source-enclaves-workshop/
+* OPEN-SOURCE ENCLAVES WORKSHOP 2018 https://keystone-enclave.org/workshop-website-2018/
+<br>
+
+* OC3: Open Confidential Computing Conference 2022 https://2022.oc3.dev/
+* OC3: Open Confidential Computing Conference 2021 https://2021.oc3.dev/
 
 
 
