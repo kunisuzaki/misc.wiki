@@ -15,6 +15,7 @@ Runtime
 * [OpenSGX (Georgia Tech)](https://github.com/sslab-gatech/opensgx)
 * [Asylo (Google)](https://asylo.dev/)
 * [TeaClave (Apache)](https://teaclave.incubator.apache.org/)
+* [EGO (Edgeless System)](https://www.edgeless.systems/products/ego/) Framework for SGX apps in Go
 
 ### AMD SEV
 VM level TEE
