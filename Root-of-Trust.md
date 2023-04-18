@@ -12,7 +12,6 @@
 | Apple Secure Enclave | ARMv7a “Kingfisher” core | iPhone, iPad, Mac, Apple TV, Apple Watch | SEPOS (L4 Micro Kernel) |
 
 
-
 ## Technology 
 ### SE: Secure Element, defined by [GlobalPlatform](https://globalplatform.org/)
 Specification
@@ -20,10 +19,24 @@ Specification
 * [Secure Element Protection Profile v1.0 | GPC_SPE_174](https://globalplatform.org/specs-library/secure-element-protection-profile/)
 
 Paper
+* [Performance Analysis of Secure Elements for IoT 2021](https://www.mdpi.com/2624-831X/3/1/1)
 * [Security on IoT Devices with Secure Elements [Embedded World'19]](https://digitalcollection.zhaw.ch/bitstream/11475/16297/1/Security_on_IoT_Devices_with_Secure_Elements.pdf)
 * [Securing the IoT:introducing an evaluation platform for secure elements [2019]](https://digitalcollection.zhaw.ch/bitstream/11475/18794/3/2019_Zimmerli_Securing%20the%20IoT.pdf)
 * [Implementing Secure Applications thanks to an Integrated Secure Element[7th International Conference on Information Systems Security and
 Privacy, ICISSP'21]](https://hal.telecom-paris.fr/hal-03084250v3/document)
+
+[Secure Element Products](#SE-Product)
+
+| Vendor | Name | Board | Misc |
+| --- | --- |  --- |   --- |
+| Infineon | Optiga Trust X  |  |  
+| Infineon | Optiga Trust M  | [Trust M Evaluation Kit](https://www.mouser.jp/new/infineon/infineon-optiga-trust-m-evaluation-kit/) |  
+| NXP | EdgeLock SE050 |  [AtmarkTechno Armadillo](https://armadillo.atmark-techno.com/) CPU: NXP i.MX 8M Plus Arm Cortex-A53(1.6GHz)| | 
+| NXP |  A71CH (old)|  |  |
+| Microchip | ATECC608A | [M5Stack Core2 for AWS](https://yomon.hatenablog.com/entry/2021/07/24/aws_iot_edukit_cmd) CPU: Xtensa Dual Core | |
+| STMicro|  STSAFE-A110 |  | 
+| STMicro|  ST33K1M5C | Ledger Nano S-Plus| |
+| STMicro| ST54K | Google Pixel 7| |
 
 ### Intel ME(Management Engine)/CSME(Converged Security and Management Engine)
 Hardware
