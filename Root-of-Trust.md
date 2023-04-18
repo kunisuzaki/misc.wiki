@@ -48,7 +48,7 @@ Privacy, ICISSP'21]](https://hal.telecom-paris.fr/hal-03084250v3/document)
 | Broadcom | |  |  |
 | Infineon | SLB 9670VQ2.0 |  |  |
 | Microchip | |  |  |
-| NationZ | | Z32H330TC-SQN-725 |  |
+| NationZ | Z32H330TC-SQN-725 | |  |
 | Nuvoton | NPCT750AADYX |  |  |
 | STmicro | |  |  |
 
