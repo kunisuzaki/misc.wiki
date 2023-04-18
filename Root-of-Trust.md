@@ -38,6 +38,21 @@ Privacy, ICISSP'21]](https://hal.telecom-paris.fr/hal-03084250v3/document)
 | STMicro|  ST33K1M5C | Ledger Nano S-Plus| |
 | STMicro| ST54K | Google Pixel 7| |
 
+### TPM Trusted Platform Module, defined by [TCG: Trusted Computing Group](https://trustedcomputinggroup.org/)
+
+[TPM Products](#TPM-Product)
+
+| Vendor | Name | Board | Misc |
+| --- | --- |  --- |   --- |
+| Atmel | |  |  |
+| Broadcom | |  |  |
+| Infineon | SLB 9670VQ2.0 |  |  |
+| Microchip | |  |  |
+| NationZ | | Z32H330TC-SQN-725 |  |
+| Nuvoton | NPCT750AADYX |  |  |
+| STmicro | |  |  |
+
+
 ### Intel ME(Management Engine)/CSME(Converged Security and Management Engine)
 Hardware
 * Intel Quark x86-based (32bit)
