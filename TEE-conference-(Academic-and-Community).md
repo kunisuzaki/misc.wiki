@@ -5,10 +5,10 @@ https://seed22.engr.uconn.edu/
 -  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2023
 https://www.haspworkshop.org/
 
-- 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 **(COMMING 2023/May/8)** https://systex.cs.fau.de/systex23/index.html
+- 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) https://systex.cs.fau.de/systex23/index.html
  
 # Community Coference
-- Confidential Computing Summit **(2023/June/9)** **CALL** **FOR** **PRESENTATION** **now**
+- Confidential Computing Summit **(COMMING 2023/June/9)** 
 https://confidentialcomputingsummit.com/
 
 - FOSDEM2023 Confidential Computing devroom (2023/Feb/4,5)
