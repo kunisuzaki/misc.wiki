@@ -8,6 +8,15 @@
 * [CycloneDX](https://cyclonedx.org/), supported by OWASP
 * SWID: Software Identification Tags, [ISO/IEC 19770-2:2015 Information technology — IT asset management — Part 2: Software identification tag](https://www.iso.org/standard/65666.html)
 
+### SBOM Type defined by CISA (Cybersecurity and Infrastructure Security Agency, USA)
+[Types of Software Bill of Materials (SBOM) Publish DateApril 21, 2023](https://cisa.gov/resources-tools/resources/types-software-bill-materials-sbom)
+* Design
+* Source
+* Build
+* Analyzed
+* Deployed
+* Runtime
+
 ### Tools
 * [SigStore](https://www.sigstore.dev/)
 * [bom](https://github.com/kubernetes-sigs/bom)
