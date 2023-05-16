@@ -6,8 +6,8 @@
 ### [Secure Boot/Trusted Boot/Measured Boot/Verified Boot/Attested Boot/Authenticated Boot](https://github.com/kunisuzaki/misc/wiki/boot)
 ### [MISC](https://github.com/kunisuzaki/misc/wiki/MISC)
 ### [Zero Trust](https://github.com/kunisuzaki/misc/wiki/Zero-Trust)
-### [Trusted Computing/Secure Computing/Confidential Computing]
+### [Trusted Computing/Secure Computing/Confidential Computing]()
 ### [SBOM: Software Bill of Materials](https://github.com/kunisuzaki/misc/wiki/SBOM)
-### [Security for Game](https://github.com/kunisuzaki/misc/wiki/SBOM)
+### [Security for Game](https://github.com/kunisuzaki/misc/wiki/GameSecurity)
 ### [OLD](https://github.com/kunisuzaki/misc/wiki/OLD)
 
