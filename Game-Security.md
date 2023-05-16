@@ -10,6 +10,9 @@
 
 * [Investigating The Security and Digital Forensics of Video Games and Gaming Systems A study of PC games and PS4 console [ICNC Workshop 2016]](https://ieeexplore.ieee.org/abstract/document/7440557)
 
+* [A Survey on Cloud Gaming: Future of Computer Games [IEEE Access 2016]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7536162)
+
+* [Cloud Gaming: Understanding the Support From Advanced Virtualization and Hardware [IEEE IEEE Transactions on Circuits and Systems for Video Technology2015]](https://ieeexplore.ieee.org/document/7137668)
 * [Survey and Research Direction on Online Game Security [WASA2012]](https://dl.acm.org/doi/pdf/10.1145/2425296.2425300)
 
 
