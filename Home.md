@@ -8,5 +8,6 @@
 ### [Zero Trust](https://github.com/kunisuzaki/misc/wiki/Zero-Trust)
 ### [Trusted Computing/Secure Computing/Confidential Computing]
 ### [SBOM: Software Bill of Materials](https://github.com/kunisuzaki/misc/wiki/SBOM)
+### [Security for Game](https://github.com/kunisuzaki/misc/wiki/SBOM)
 ### [OLD](https://github.com/kunisuzaki/misc/wiki/OLD)
 
