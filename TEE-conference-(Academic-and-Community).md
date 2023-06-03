@@ -1,4 +1,9 @@
 # Academic Coference
+
+
+-  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2023/May/1-4)
+http://www.hostsymposium.org/host2023/index2023.php
+
 -  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2022
 https://seed22.engr.uconn.edu/
 
