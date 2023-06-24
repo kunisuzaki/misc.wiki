@@ -66,4 +66,21 @@ Broadcast authentication
 これから発表される。2ページだが興味あり。
 * [Understanding fault-tolerance vulnerabilities in advanced SoC FPGAs for critical applications [Microelectronics Reliability Volume 146, July 2023]](https://sciencedirect.com/science/article/pii/S0026271423001105)
 PDF版で見るとFig. 2.にSoC FPGAの脆弱性が色分けしていて興味深いです。
-* 
+* [MicroProfiler: Principled Side-Channel Mitigation through Microarchitectural Profiling [2023]](https://mici.hu/papers/bognar23microprofiler.pdf)
+まず、マイクロアーキテクチャのプロファイリングって一般的になるの？
+DMAベースのサイドチャネル攻撃が検出できるようだが。
+
+#### 2023/05/20
+* [Trust TEE?: Exploring the Impact of Trusted Execution Environments on Smart Home Privacy Norms [PET23]]([https://petsymposium.org/popets/2023/popets-2023-0067.pdf)
+* [Core slicing: closing the gap between leaky confidential VMs and bare-metal cloud [OSDI23]](https://usenix.org/conference/osdi23/presentation/zhou-ziqiao)confidential VMとベアメタルクラウドのギャップを埋める話は興味深い。
+今回のOSDIも色々面白そうな発表が詰まっている。
+* [Flexible remote attestation of pre-SNP SEV VMs using SGX enclaves [arXiv23]](https://arxiv.org/pdf/2305.09351.pdf)
+タイトルだけではAMD SEVとIntel SGXがごっちゃにできるように読める。
+* [CheriBSD Ports and Packages 
+Pure-capability third-party software for Arm Morello and CHERI-RISC-V CheriBSD [FreeBSD Journal March/April 2023]](
+https://freebsdfoundation.org/wp-content/uploads/2023/05/CheriBSD_ports.pdf)
+* [Proteus: An Extensible RISC-V Core for Hardware Extensions [RISC-V Summit Europe, Barcelona, 5-9th June 2023]](https://mici.hu/papers/bognar23proteus.pdf)CHERIにも対応。[Github](https://github.com/proteus-core/proteus)
+* [Design of Secure Silo with SGX [EuroSys 203 Popster]](https://2023.eurosys.org/docs/posters/eurosys23posters-final14.pdf) [Github](https://github.com/Noxy3301/enclaveSilo)
+* [Microarchitectural Side-channel Threats, Weaknesses and Mitigations: A Systematic Mapping Study [IEEE Access 23]](https://ieeexplore.ieee.org/document/10123915?denied=)マイクロアーキテクチャのサイドチャネル脆弱性調査。
+* [Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts [arXiv23]](https://arxiv.org/pdf/2305.06979.pdf)
+オープンソースプロセッサのRTLからサイドチャネルの脆弱性を調べるツールLeaVeの提案。3つのプロセッサで検証。面白そうだが、理解できるか？
