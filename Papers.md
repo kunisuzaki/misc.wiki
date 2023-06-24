@@ -41,3 +41,29 @@ Intel SGX, AMD SNP-SEVでのロールバックプロテクション
 * [TEESec: Pre-Silicon Vulnerability Discovery for Trusted Execution Environment [ISCA23]](https://moeinghaniyoun.github.io/files/TEESec.pdf)
 ,[Github](https://github.com/MoeinGhaniyoun/TEESec), 
 [RISC-V Boom with TEESec](https://github.com/MoeinGhaniyoun/BOOMv3-TEESec/tree/bca5582a385837c7dc55f15fb0377e71d1008bb0)
+* [A Survey of Security Concerns and Countermeasures in Modern Micro-architectures with Transient Execution [arXiv23]](https://arxiv.org/pdf/2305.16251.pdf)
+マイクロアーキの脆弱性について。
+図2のCacheへの攻撃の図が分かりやすい。
+Prime+Probe, 
+Flush+Reload, 
+Evict+Time
+* [EC: Embedded Systems Compartmentalization via Intra-Kernel Isolation [IEEE SP 23]](https://computer.org/csdl/proceedings-article/sp/2023/933600c990/1Nrc0irhBLy) Arm cortex-M TrustZoneは使っていない！
+* [Cache Side-channel Attacks and Defenses of the Sliding Window Algorithm in TEEs [2023]](
+https://kouzili.github.io/paper/Sliding_Window.pdf)
+* [Privacy-preserving Attestation for Virtualized Network Infrastructures, Cryptology ePrint Archive [2023]](
+[https://eprint.iacr.org/2023/735.pdf)
+
+privacy preserving TPM-based deep-attestation solution
+* [PROVE: Provable remote attestation for public verifiability [Journal of Information Security and Applications, 2023]](https://sciencedirect.com/science/article/pii/S2214212623000327)
+Related workがよい。
+Swarm attestation, 
+Publicly verifiable attestation, 
+Self-attestation, 
+Broadcast authentication
+
+#### 2023/05/27
+* [Vitamin-V: Virtual Environment and Tool-boxing for Trustworthy Development of RISC-V based Cloud Services [RISC-V Summit Europe, Barcelona, 5-9th June 2023]](https://arxiv.org/pdf/2305.10982.pdf)
+これから発表される。2ページだが興味あり。
+* [Understanding fault-tolerance vulnerabilities in advanced SoC FPGAs for critical applications [Microelectronics Reliability Volume 146, July 2023]](https://sciencedirect.com/science/article/pii/S0026271423001105)
+PDF版で見るとFig. 2.にSoC FPGAの脆弱性が色分けしていて興味深いです。
+* 
