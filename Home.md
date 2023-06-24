@@ -9,5 +9,6 @@
 ### [Trusted Computing/Secure Computing/Confidential Computing]()
 ### [SBOM: Software Bill of Materials](https://github.com/kunisuzaki/misc/wiki/SBOM)
 ### [Security for Game](https://github.com/kunisuzaki/misc/wiki/Game-Security)
+### [Certification for Security](https://github.com/kunisuzaki/misc/wiki/Game-Security)
 ### [OLD](https://github.com/kunisuzaki/misc/wiki/OLD)
 
