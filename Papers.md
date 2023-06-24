@@ -1,0 +1,17 @@
+#### 2023/06/24
+* [virtCCA: Virtualized Arm Confidential Compute Architecture with TrustZone [arXiv23]](https://arxiv.org/pdf/2306.11011.pdf) Armの2つのTEEであるCCAとTrustZoneに関する論文
+* [Simulation-based evaluation of bit-interaction side-channel leakage on RISC-V: extended version [Journal of Cryptographic Engineering  2023]](https://link.springer.com/article/10.1007/s13389-023-00319-z) 電通大の菅原先生によるRISC-Vサイドチャネル攻撃論文。キャリー伝播によって引き起こされるビット相互作用の漏れ
+* [SECURING UEFI: AN UNDERPINNING TECHNOLOGY FOR COMPUTING [CMU SEI 2023]](https://apps.dtic.mil/sti/trecms/pdf/AD1202697.pdf) UEFIのセキュリティについて。
+* [ISA-Grid: Architecture of Fine-grained Privilege Control for Instructions and Registers [ISA23]](https://dl.acm.org/doi/abs/10.1145/3579371.3589050)
+命令とレジスタに対するきめ細かい特権制御のアーキテクチャである ISA-Grid の提案
+* [All Your PC Are Belong to Us: Exploiting Non-control-Transfer Instruction BTB Updates for Dynamic PC Extraction [ISCA23]](https://dl.acm.org/doi/abs/10.1145/3579371.3589100) BTB: Branch Target Bufferを活用した攻撃
+* [Minimizing a Smartphone's TCB for Security-Critical Programs with Exclusively-Used, Physically-Isolated, Statically-Partitioned Hardware [MobiSys23]](https://dl.acm.org/doi/pdf/10.1145/3581791.3596864) OctopOSのソースコード
+* [A Verified Confidential Computing as a Service Framework for Privacy Preservation [USENIX Sec 23]](https://hiroki-chen.github.io/papers/PoBF_USENIX_SEC_2023.pdf) 
+* [AEX-Notify: Thwarting Precise Single-Stepping Attacks through Interrupt Awareness for Intel SGX Enclaves [USENIX Security 2023]](https://gts3.org/assets/papers/2023/constable:aex-notify.pdf) SGX内でシングルステップを行うSGX-Step[SysTex17]を活用した攻撃。
+* [CROWBAR: Natively Fuzzing Trusted Applications Using ARM CoreSight [Journal of Hardware and Systems Security  2023]](https://link.springer.com/article/10.1007/s41635-023-00133-3) オンチップ・デバッグ機能CoreSightを使うのに興味あり。 [CoreSightの解説](http://www.kumikomi.net/archives/2011/10/co36debu.php)
+* [Design and implementation of secure boot architecture on RISC-V using FPGA [Microprocessors and Microsystems 2023]](https://www.sciencedirect.com/science/article/abs/pii/S0141933123001321)
+* [A Survey on Thwarting Memory Corruption in RISC-V [ACM Computing Survey 2023]](https://dl.acm.org/doi/pdf/10.1145/3604906) RISC-V メモリ破壊攻撃サーベイ
+
+#### 2023/06/18
+* [Enabling Virtualization on RISC-V Microcontrollers [Poster, RISC-V Europe 2023]](https://riscv-europe.org/media/proceedings/posters/2023-06-06-Stefano-MERCOGLIANO-abstract.pdf)MMU無しのCPUでの仮想化には興味あり
+* [PWRLEAK: Exploiting Power Reporting Interface for Side-Channel Attacks on AMD SEV [DIMVA23]](https://link.springer.com/chapter/10.1007/978-3-031-35504-2_3) AMD Secure Encrypted Virtualization (SEV) で保護された VM に対する電力サイドチャネル攻撃。Intel Integrated Performance Primitives (Intel IPP)を使う
