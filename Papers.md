@@ -152,6 +152,12 @@ https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/projects/reports/pr
 * [Always Contribute Back: A Qualitative Study on Security Challenges of the Open Source Supply Chain [IEEE S&P23]]()
 これもIEEE S&P23。オープンソースサプライチェーン関係
 
+#### 2023/04/29
 * [TEEzz: Fuzzing Trusted Applications on COTS Android Devices [IEEE S&P2023]](https://hexhive.epfl.ch/publications/files/23Oakland.pdf)
 Arm TrustZoneのTrusted Applicationに対するFuzzing論文。ターゲットのSeucre OSはQualcomのSQEEとHuaweiのTrustedCore (TC)
 ソースはまだのよう。(https://github.com/HexHive/teezz-fuzzer)
+* [Romeo: SGX-Based Software Anti-piracy Framework [International Conference on Security and Privacy in New Computing Environments (SPNCE 2022)]](https://link.springer.com/chapter/10.1007/978-3-031-30623-5_10)
+* [General overview of Intel SGX [2023]]
+(https://sys.cs.fau.de/extern/lehre/ws22/akss/material/intel-sgx.pdf)
+* [How To Bind A TPM's Attestation Keys With Its Endorsement Key [The Computer Journal, 2023]](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxad037/7130967)今なぜTPMのEKによるAttestation KeyのBindについての論文が出るのだろう。昔からあるのでは？
+* 
