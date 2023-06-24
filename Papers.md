@@ -160,4 +160,77 @@ Arm TrustZoneのTrusted Applicationに対するFuzzing論文。ターゲット�
 * [General overview of Intel SGX [2023]]
 (https://sys.cs.fau.de/extern/lehre/ws22/akss/material/intel-sgx.pdf)
 * [How To Bind A TPM's Attestation Keys With Its Endorsement Key [The Computer Journal, 2023]](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxad037/7130967)今なぜTPMのEKによるAttestation KeyのBindについての論文が出るのだろう。昔からあるのでは？
-* 
+* [Towards End-to-End Verified TEEs via Verified Interface Conformance and Certified Compilers [IEEE 36th Computer Security Foundations Symposium (CSF)2023]](https://computer.org/csdl/proceedings-article/csf/2023/219200a315/1Mv21HGpwEo)CMUによるEnd-to-End Verified TEE
+* [A survey on the (in)security of Trusted Execution Environments [Computers & Security March 2023](https://sciencedirect.com/science/article/pii/S0167404823000901)TEEのサーベイ論文　35ページ
+* [pi_RA: A pi-calculus for Verifying Protocols that Use Remote Attestation [IEEE 36th Computer Security Foundations Symposium (CSF)2023]](https://computer.org/csdl/proceedings-article/csf/2023/219200a284/1Mv21FWPylW) KU LeuvenのRemote Attestationプロトコル検証
+* [Security Verification of the OpenTitan Hardware Root of Trust [IEEE S&P Journal 2023]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10106105)
+GooglでOpenTitanをリードするDominic Rizzoさんも著者。
+
+#### 2023/04/23
+* [MicroScope: Enabling Microarchitectural Replay Attacks [ISCA 19]](https://ieeexplore.ieee.org/document/8980361)
+SGXに対するマイクロアーキテクチャのリプレイ攻撃
+
+* [Processor Verification using Symbolic Execution: A RISC-V Case-Study[IEEE DATE 23]](https://agra.informatik.uni-bremen.de/doc/konf/2023_DATE_NB.pdf)
+* [Enhancing System Security and Privacy with Trusted Hardware Components [UC Irvine Electronic Theses and Dissertations 2023]](https://escholarship.org/content/qt5jn4k4m1/qt5jn4k4m1.pdf)
+* [CoVE: Towards Confidential Computing on RISC-V Platforms [arXiv23]](https://arxiv.org/ftp/arxiv/papers/2304/2304.06167.pdf)
+Rivos Inc.によるVM型TEEのRISC-V CoVE。
+論文にもあるがRISC-V International で議論されている
+AP-TEE (Application Processor -TEE)のGithub
+* [Remote Attestation Assurance Arguments for Trusted Execution Environments [SaT-CPS '23]](https://dl.acm.org/doi/abs/10.1145/3579988.3585056)
+気になる論文
+* [Investigating TrustZone: A Comprehensive Analysis,　2023](https://hindawi.com/journals/scn/2023/7369634/)
+Demystifying Arm TrustZone: A Comprehensive Survey [ACM C Survey 2019]
+と
+SoK: Understanding the Prevailing Security Vulnerabilities in TrustZone-assisted TEE Systems [IEEE SP20]
+の参照がないね
+* [CustomProcessingUnit: Reverse Engineering and Customization of Intel Microcode[WT23]](https://publications.cispa.saarland/3911/1/cpu_woot23.pdf)
+Intelのマイクロコードアップデートアルゴリズムの説明がよい。
+
+#### 2023/04/15
+* [Trusted Execution Environments for Telecoms: Strengths, Weaknesses, Opportunities, and Threats [IEEE Journal S&P 23]](https://ieeexplore.ieee.org/abstract/document/10098483)
+* [A Verification Methodology for the Arm® Confidential Computing Architecture [OOPSLA 23]](https://dl.acm.org/doi/pdf/10.1145/3586040)
+こちらもArm CCAに関する論文。TEEに対する形式検証は認識しているがとてもそこまで追いつけない。
+* [ARI: Attestation of Real-time Mission Execution Integrity [USENIX Sec23]](https://usenix.org/conference/usenixsecurity23/presentation/wangjinwen)
+IoTのためのReal-time Mission Execution Integrity (RMEI)policy-based attestationが気になる
+* [A Security RISC: Microarchitectural Attacks on Hardware RISC-V CPUs [IEEE S&P 23]](https://publications.cispa.saarland/3924/)
+市販されている２つのRISC-V CPU に対するマイクロアーキテクチャ攻撃。
+Cache+Time, 
+ Flush+Fault (Flush+Reload),
+CycleDrift
+が想定。
+* [SHELTER: Extending Arm CCA with Isolation in User Space [USENIX Sec 23]](https://usenix.org/conference/usenixsecurity23/presentation/zhangyiming)
+今年リリースされるArm CCA: Confidential Compute Architectureに対する拡張論文。研究スピードがすごく早い。
+* Arm CCA: Confidential Compute Architectureに関してはArm＋コロンビア大学Nieh先生らから
+[Design and Verification of the Arm Confidential　Compute Architecture [OSDI22]](https://usenix.org/system/files/osdi22-li.pdf)
+が出ている。VMとしてはKVMの想定が書かれている。
+* [TSC-VEE: A TrustZone-Based Smart Contract Virtual Execution Environment [IEEE Transactions on Parallel and Distributed Systems 2023]](https://ieeexplore.ieee.org/abstract/document/10094016)
+
+#### 2023/04/08
+* [HyPFuzz: Formal-Assisted Processor Fuzzing [USENIX Sec 23]](https://arxiv.org/pdf/2304.02485.pdf)
+これはTheHuzz: Instruction Fuzzing of Processors Using Golden-Reference Models for Finding Software-Exploitable Vulnerabilities [USENIX Sec 22]
+の続編？
+* [Scalable Attestation of Virtualized Execution Environments in Hybrid- and Multi-Cloud [arXiv23]](https://arxiv.org/pdf/2304.00382.pdf)
+この論文の図13でCRTM (Core Root of Trust for Measurement)がどこにあるのかは非常に参考になる。
+
+#### 2023/04/01
+* [A Review of the Keystone Trusted Execution Framework](https://sys.cs.fau.de/extern/lehre/ws22/akss/material/keystone.pdf)
+* [ARM Confidential Compute Architecture A New Model of Trusted Execution Environment On The ARM　Architecture]
+(https://sys.cs.fau.de/extern/lehre/ws22/akss/material/arm-cca.pdf)
+* [General overview of AMD SEV-SNP and Intel TDX](https://sys.cs.fau.de/extern/lehre/ws22/akss/material/amd-sev-intel-tdx.pdf)
+VM型TEEを提供するAMD SEV-SNPとIntel TDXの比較
+* [Intel TDX Demystified: A Top-Down Approach [arXiv23]](https://arxiv.org/pdf/2303.15540.pdf)
+The authors are IBM Research!
+* [On Line Secure Elements: Deploying High Security Keystores and Personal HSMs [ICNC23]](https://ieeexplore.ieee.org/abstract/document/10074066)
+オンラインSE(セキュアエレメント)
+* [Plutus: Bandwidth-Efficient Memory Security for GPUs [HPCA23]](https://ieeexplore.ieee.org/abstract/document/10071100)
+SGX-Style Parallelizable Merkle Treeが気になる
+* [Designing Secure and Privacy-Preserving Information Systems for Industry Benchmarking [CAiSE '23]](https://github.com/COMSYS/industry-benchmarking)
+TEEとしてSCONE,
+FHE(Fully Homomorphic Encryption)としては Microsoft SEAL
+をベンチマークしている
+* [A Survey of Trusted Computing Solutions Using FPGAs[IEEE Access23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10080920)
+FPGAで実装されるTrusted Computingサーベイ。
+XilinxのAdaptive Compute Acceleration Platform (ACAP)
+クラウドサービスでは
+ Amazon AWS F1
+IBMの cloudFPGAs
