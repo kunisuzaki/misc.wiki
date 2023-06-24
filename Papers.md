@@ -148,3 +148,10 @@ ARM Morello上に実装の部分に惹かれる。[ARMによるMorelloの紹介]
 UCBerkeleyでもSecureCellの論文あり。
 [SecureCell: An Architecture for Computing with Private Data on the Cloud](
 https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/projects/reports/project4_report_ver2.pdf)
+* [SoK: Taxonomy of Attacks on Open-Source Software Supply Chains [IEEE S&P23]](https://computer.org/csdl/proceedings-article/sp/2023/933600a167/1He7XSTyRKE)オープンソースサプライチェーンに対する攻撃の分類
+* [Always Contribute Back: A Qualitative Study on Security Challenges of the Open Source Supply Chain [IEEE S&P23]]()
+これもIEEE S&P23。オープンソースサプライチェーン関係
+
+* [TEEzz: Fuzzing Trusted Applications on COTS Android Devices [IEEE S&P2023]](https://hexhive.epfl.ch/publications/files/23Oakland.pdf)
+Arm TrustZoneのTrusted Applicationに対するFuzzing論文。ターゲットのSeucre OSはQualcomのSQEEとHuaweiのTrustedCore (TC)
+ソースはまだのよう。(https://github.com/HexHive/teezz-fuzzer)
