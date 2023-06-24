@@ -92,3 +92,23 @@ https://freebsdfoundation.org/wp-content/uploads/2023/05/CheriBSD_ports.pdf)
 arXiv
 https://arxiv.org/pdf/2201.09652.pdf
 github https://github.com/IPADS-DuVisor
+* [Security Analysis of MultiZone TEEs [Master thesis CMU 2023][(https://proquest.com/openview/5afdc405b368156fd0ebbb43e085269a)
+RISC-VのMultiZoneかと思ったが、ArmのCortex-M用らしい。HexFiveのArm用MultiZone https://hex-five.com/multizone-security-tee-arm-cortex-m/
+* [Investigating and Mitigating Contention on Low-End Multi-Core Microcontrollers](https://dl.acm.org/doi/abs/10.1145/3576914.3587513)
+マルチコア・マイクロコントローラでの競合(contention)問題の提示と解決アーキテクチャの提案。
+
+#### 2023/05/19
+* [Empowering The Industry with Open System Firmware – AMD openSIL](https://community.amd.com/t5/business/empowering-the-industry-with-open-system-firmware-amd-opensil/ba-p/599644)
+AMD openSIL is a set of three statically linked libraries,
+xSIM (x86 Silicon Initialization Libraries),
+xPRF (x86 Platform Reference Library),
+xUSL (x86 Utilities & Services Library)
+
+#### 2023/05/15
+* [Hidden Potential Within Video Game Consoles [IEEE Micro2021]](https://ieeexplore.ieee.org/abstract/document/9340369)
+* [Methodically Defeating Nintendo Switch Security [arXiv2019]](https://arxiv.org/pdf/1905.07643.pdf)
+ゲーム機では仮想化は当たり前ですね。学ぶところが沢山ある。
+* [AMD's Xbox, PlayStation Work Led To A Big Security Feature In EPYC
+AUGUST 28, 2019](https://crn.com/news/components-peripherals/amd-s-xbox-playstation-work-led-to-a-big-security-feature-in-epyc)
+も興味深い。
+ゲーム機のanti-piracy featureがAMDのSME(Secure Memory Encryption)になり、ひいてはEPYCのSEV(Secure Encrypted Virtualization)になる
