@@ -20,4 +20,9 @@
 
 #### 2023/06/11
 * [T3E: A Practical Solution to Trusted Time in Secure Enclaves[Network and System Security (NSS'23)]](https://lirias.kuleuven.be/4086710?limo=0)Enclave内で信頼できる時間には興味あり
+* [Attestation methods for the IoT: Application on the case of exotic IoT protocols [Master of Science 2023]](https://repository.ihu.edu.gr/xmlui/bitstream/handle/11544/30276/DissertationGeorgiosFatsis.pdf)
+比較が面白い
+Device Identifier Composition Engine (DICE)
+Trusted execution environment (TEE) 
+Trusted Platform Module (TPM)
 
