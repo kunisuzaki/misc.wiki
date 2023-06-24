@@ -38,3 +38,6 @@ TEEのベンチマーク
 * [Nimble: Rollback Protection for Confidential Cloud Services (extended version) [OSDI'23]](https://eprint.iacr.org/2023/761.pdf)OSDI23で発表されるNimbleの拡大版がIACR ePrintに出ている。
 Intel SGX, AMD SNP-SEVでのロールバックプロテクション
 * [Fast IDentity Online with Anonymous Credentials (FIDO-AC) [arXiv23]](https://arxiv.org/pdf/2305.16758.pdf)FIDOのAnonymous Credentials
+* [TEESec: Pre-Silicon Vulnerability Discovery for Trusted Execution Environment [ISCA23]](https://moeinghaniyoun.github.io/files/TEESec.pdf)
+,[Github](https://github.com/MoeinGhaniyoun/TEESec), 
+[RISC-V Boom with TEESec](https://github.com/MoeinGhaniyoun/BOOMv3-TEESec/tree/bca5582a385837c7dc55f15fb0377e71d1008bb0)
