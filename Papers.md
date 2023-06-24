@@ -124,3 +124,27 @@ GPU 仮想化
 1.API Forwarding　(Migration可能だがPoor Performance) vCUDA、rCUDA 2. Direct Pass-Through　(IOMMU) Migrationできない。GPUvm
 3.SRIOV (Special Hardware) Migrationできない。NVIDIA Grid
 4.Mediated Pass-Through (Device Mediatorを経由。Migration可能)　 Intel GVT-g
+
+#### 2023/05/06
+* [SGXFault: An Efficient Page Fault Handling Mechanism for SGX Enclaves [IEEE Transactions on Dependable and Secure Computing 2023]](https://www.computer.org/csdl/journal/tq/5555/01/10114641/1MQvwfW2Uc8)
+* [faulTPM: Exposing AMD fTPMs' Deepest Secrets[arXiv23]]
+(https://arxiv.org/pdf/2304.14717.pdf)
+
+AMDのCPUが提供するfTPMの解析。これは興味深い。
+因みにIntelではPlatform Trust Technology (PTT)
+。参考
+[Full Disclosure: AMD-PSP: fTPM Remote Code Execution via crafted EK certificate.](https://seclists.org/fulldisclosure/)
+* [SGX Switchless Calls Made Configless [arXiv23]](https://arxiv.org/pdf/2305.00763.pdf)
+SGX Switchless CallsはSGXのEnclave間を呼び出しを高速にするが、設定が間違いやすい。
+提案するZC-SWITCHLESS (zero-config switchless)では自動にworker threadsなどを決める
+* CHERI-TrEE: Flexible enclaves on capability machines [IEEE EuroS&P 2023]
+http://pure-oai.bham.ac.uk/ws/portalfiles/portal/192263870/eurosp2023_final72.pdf
+ARM Morello上に実装の部分に惹かれる。[ARMによるMorelloの紹介](https://www.arm.com/ja/architecture/cpu/morello)
+* [CyFence: Securing Cyber-physical Controllers Via Trusted Execution Environment [IEEE Transactions on Emerging Topics in Computing 2023]](https://ieeexplore.ieee.org/abstract/document/10110361)
+
+#### 2023/05/02
+* [SecureCells: A Secure Compartmentalized Architecture [IEEE S&P23]](https://nebelwelt.net/files/23Oakland2.pdf)
+これちらはEPFLの論文だが、
+UCBerkeleyでもSecureCellの論文あり。
+[SecureCell: An Architecture for Computing with Private Data on the Cloud](
+https://people.eecs.berkeley.edu/~kubitron/courses/cs252-S12/projects/reports/project4_report_ver2.pdf)
