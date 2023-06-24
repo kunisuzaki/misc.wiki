@@ -25,4 +25,16 @@
 Device Identifier Composition Engine (DICE)
 Trusted execution environment (TEE) 
 Trusted Platform Module (TPM)
+* [Platform Attestation in Consumer Devices [ FRUCT 2023]](https://ieeexplore.ieee.org/abstract/document/10142995)
+device health attestation (DHA)に興味あり
+例は
+Windows DHA, Samsung Knox DHA, Android Play Integrity, Huawei SysIntegrity, and Apple's App integrity and Device Check
+* [TeeBench: Seamless Benchmarking in Trusted Execution Environments [SIGMOD/PODS '23]](https://dl.acm.org/doi/abs/10.1145/3555041.3589726)
+TEEのベンチマーク
+* [PumpChannel: An Efficient and Secure Communication Channel for Trusted Execution Environment on ARM-FPGA Embedded SoC [IEEE DATE 2023]](https://ieeexplore.ieee.org/abstract/document/10137170)
+* [Secure Firmware Update: Challenges and Solutions, [MDPI Cryptography  Volume 7  Issue 2  2023]](https://www.mdpi.com/2410-387X/7/2/30)
 
+#### 2023/06/03
+* [Nimble: Rollback Protection for Confidential Cloud Services (extended version) [OSDI'23]](https://eprint.iacr.org/2023/761.pdf)OSDI23で発表されるNimbleの拡大版がIACR ePrintに出ている。
+Intel SGX, AMD SNP-SEVでのロールバックプロテクション
+* [Fast IDentity Online with Anonymous Credentials (FIDO-AC) [arXiv23]](https://arxiv.org/pdf/2305.16758.pdf)FIDOのAnonymous Credentials
