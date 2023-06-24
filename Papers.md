@@ -84,3 +84,11 @@ https://freebsdfoundation.org/wp-content/uploads/2023/05/CheriBSD_ports.pdf)
 * [Microarchitectural Side-channel Threats, Weaknesses and Mitigations: A Systematic Mapping Study [IEEE Access 23]](https://ieeexplore.ieee.org/document/10123915?denied=)マイクロアーキテクチャのサイドチャネル脆弱性調査。
 * [Specification and Verification of Side-channel Security for Open-source Processors via Leakage Contracts [arXiv23]](https://arxiv.org/pdf/2305.06979.pdf)
 オープンソースプロセッサのRTLからサイドチャネルの脆弱性を調べるツールLeaVeの提案。3つのプロセッサで検証。面白そうだが、理解できるか？
+* [Userspace Bypass: Accelerating Syscall-intensive Applications [OSDI23]](https://usenix.org/presentation/zhou-zhe)
+ユーザスペースバイパスに惹かれた。システムコールが頻繁なアプリをカーネル内に入れてオーバーヘッドを減らす提案
+。Kernel Mode Linuxを連想(http://yl.is.s.u-tokyo.ac.jp/~tosh/kml/)
+* [Security and Performance in the Delegated User-level Virtualization [OSDI2023]](https://usenix.org/conference/osdi23/presentation/chen-jiahao) 
+ユーザスペースハイパーバイザーであるDuVisorの提案。RISC-Vで実装。上海交通大学のHaibo Chen先生。
+arXiv
+https://arxiv.org/pdf/2201.09652.pdf
+github https://github.com/IPADS-DuVisor
