@@ -15,3 +15,9 @@
 #### 2023/06/18
 * [Enabling Virtualization on RISC-V Microcontrollers [Poster, RISC-V Europe 2023]](https://riscv-europe.org/media/proceedings/posters/2023-06-06-Stefano-MERCOGLIANO-abstract.pdf)MMU無しのCPUでの仮想化には興味あり
 * [PWRLEAK: Exploiting Power Reporting Interface for Side-Channel Attacks on AMD SEV [DIMVA23]](https://link.springer.com/chapter/10.1007/978-3-031-35504-2_3) AMD Secure Encrypted Virtualization (SEV) で保護された VM に対する電力サイドチャネル攻撃。Intel Integrated Performance Primitives (Intel IPP)を使う
+* [The Trade-Off Between Performance and Security of Virtualized Trusted Execution Environment on Android [Computer Systems Science and Enginerring 2023]](https://techscience.com/results?key1=trusted%20execution%20model) Androidで仮想化されたTEEの性能のセキュリティのトレードオフは気になる
+* [Towards Modular Trusted Execution Environments [SysTEX ’23]](https://barkhauseninstitut.org/fileadmin/user_upload/Publikationen/2023/202305_Weinhold_SysTEX_Modular_TEEs.pdf) tile-based architectureとdata transfer unit (DTU)を特徴にもつTEE
+
+#### 2023/06/11
+* [T3E: A Practical Solution to Trusted Time in Secure Enclaves[Network and System Security (NSS'23)]](https://lirias.kuleuven.be/4086710?limo=0)Enclave内で信頼できる時間には興味あり
+
