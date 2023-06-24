@@ -112,3 +112,15 @@ xUSL (x86 Utilities & Services Library)
 AUGUST 28, 2019](https://crn.com/news/components-peripherals/amd-s-xbox-playstation-work-led-to-a-big-security-feature-in-epyc)
 も興味深い。
 ゲーム機のanti-piracy featureがAMDのSME(Secure Memory Encryption)になり、ひいてはEPYCのSEV(Secure Encrypted Virtualization)になる
+
+#### 2023/05/13
+* [ベリングキャット ――デジタルハンター、国家の嘘を暴く 2022/3/30](https://chikumashobo.co.jp/product/9784480837226/)ホームページ https://www.bellingcat.com/
+
+* [Safe and Practical GPU Computation in TrustZone [EuroSys23]](https://dl.acm.org/doi/pdf/10.1145/3552326.3567483)ここの提案はGR-T。
+SGXでGPUを有効にする論文は
+Graviton[OSDI 18], 
+HIX: Heterogeneous Isolated Execution for Commodity GPUs[ASPLOS19]
+GPU 仮想化
+1.API Forwarding　(Migration可能だがPoor Performance) vCUDA、rCUDA 2. Direct Pass-Through　(IOMMU) Migrationできない。GPUvm
+3.SRIOV (Special Hardware) Migrationできない。NVIDIA Grid
+4.Mediated Pass-Through (Device Mediatorを経由。Migration可能)　 Intel GVT-g
