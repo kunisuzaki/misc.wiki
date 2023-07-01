@@ -36,8 +36,34 @@ Zynq-7000SoCFPGAでの評価。
 準同型暗号とTEEの融合。この論文はcryptology eprint 2021でもある？
 [https://eprint.iacr.org/2021/1603](https://t.co/xMzuBiGo72)
 
+* Shedding Light on Static Partitioning Hypervisors for Arm-based Mixed-Criticality Systems [Real-Time and Embedded Technology and Applications Symposium (RTAS23)](https://arxiv.org/pdf/2303.11186.pdf)
+ArmのStatic Partitioning Hypervisorに興味あり。
+
+* [Hardware Compute Partitioning on NVIDIA GPUs[RTAS2023]](https://computer.org/csdl/proceedings-article/rtas/2023/217600a054/1OddxScFKbC)
+これはH100のGPU-TEEのことかな？
+Secure MIG（Multi-Instance GPU）を使う。
+
+* [Transparent Management of BFT Systems with TEE [SysTEX '23]](https://ieeexplore.ieee.org/xpl/conhome/10155641/proceeding?isnumber=10155676&sortType=vol-only-seq&pageNumber=2)
+IIJのPierre-LouisAublinさんの論文。
+LinuxのBFTをRISC-V TEEで実装する話
+
+* [SoK: A Systematic Review of TEE Usage for Developing Trusted Applications [arXiv23]](https://arxiv.org/pdf/2306.15025.pdf)
+参考文献が223!
+私のACSAC2020論文も参照されている！
+
+* What virtualization can do for maintenance: the HSM case [SysTex23]
+
+* [GRAMINER: Fuzz Testing Gramine LibOS to Harden the Trusted Computing Base [SysTex23]](https://dl.acm.org/doi/abs/10.1145/3578359.3593036)
+GramineのFuzzing
+
 * [MISO: Legacy-compatible Privacy-preserving Single Sign-on using Trusted Execution Environments [IEEE S&P Europe 23]](https://arxiv.org/pdf/2305.06833.pdf)
 TEEによるシングルサインオンプライバシー保護。
+
+
+
+* [Evaluating hardware isolation for secure software development in Highly Regulated Environments [2023]](http://kth.diva-portal.org/smash/get/diva2:1752833/FULLTEXT01.pdf)
+
+
 #### 2023/06/24
 * [virtCCA: Virtualized Arm Confidential Compute Architecture with TrustZone [arXiv23]](https://arxiv.org/pdf/2306.11011.pdf) Armの2つのTEEであるCCAとTrustZoneに関する論文
 * [Simulation-based evaluation of bit-interaction side-channel leakage on RISC-V: extended version [Journal of Cryptographic Engineering  2023]](https://link.springer.com/article/10.1007/s13389-023-00319-z) 電通大の菅原先生によるRISC-Vサイドチャネル攻撃論文。キャリー伝播によって引き起こされるビット相互作用の漏れ
