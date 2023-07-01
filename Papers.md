@@ -1,3 +1,43 @@
+#### 2023/07/01
+* [A Genetic Algorithm for a Spectre Attack Agnostic to Branch Predictors [CARRV2023]](https://carrv.github.io/2023/papers/CARRV2023_paper_4_Bourgeoisat.pdf)
+Branch Precitionを使うSpectreに対して遺伝的アルゴリズムを使う話は興味深い。
+テストベットはRISC-V Boom。
+このようなテストができるRISC-Vは研究基盤としてよい。
+* [A Survey on Hardware Security: Current Trends and Challenges [IEEE Access23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10159361)
+ハードウェアセキュリティの分類が参考になる。
+Side-channel and covert channel, 
+Hardware Trojan, 
+IP piracy, 
+Counterfeiting, 
+Reverse Engineering, 
+Snooping, 
+DoS, 
+Buffer overflow, 
+Others
+
+* [FORENSICS FROM TRUSTED COMPUTING AND REMOTE ATTESTATION [Master’sThesis 2023]](http://jultika.oulu.fi/files/nbnfioulu-202306152531.pdf)
+TPMのRemote Attestationについて。
+Table2.PCR Usageが参考になる。
+
+* [Metal: An Open Architecture for Developing Processor Features [HotOS'23]](https://dl.acm.org/doi/abs/10.1145/3593856.3595915)
+今更ながらだが[HotOS XIX](https://sigops.org/s/conferences/hotos/2023/program.html)
+のプログラムを眺めるとCPUにまで手を入れる論文が多い。
+
+* [Detecting and Mitigating Cache Side Channel Threats on Intel SGX[26th International Conference on Computer Supported Cooperative Work in Design (CSCWD)]](https://ieeexplore.ieee.org/abstract/document/10152573)
+SGXのasynchronous enclave exits (AEX)を使うらしい。
+よく考えるなー。
+
+* [Combined Internal Attacks on SoC-FPGAs: Breaking AES with Remote Power Analysis and Frequency-based Covert Channels 
+[workshop on the Security of Software/Hardware Interfaces (SLIM)2023]](https://silm-workshop.github.io/2023-papers/silm2023-soc-aes.pdf)
+IEEE S&P Europe併設
+Zynq-7000SoCFPGAでの評価。
+
+* [CHEX-MIX: Combining Homomorphic Encryption with Trusted Execution Environments for Two-party Oblivious Inference in the Cloud [IEEE S&P Europe 23]](https://ieee-security.org/TC/EuroSP2023/program.html)
+準同型暗号とTEEの融合。この論文はcryptology eprint 2021でもある？
+[https://eprint.iacr.org/2021/1603](https://t.co/xMzuBiGo72)
+
+* [MISO: Legacy-compatible Privacy-preserving Single Sign-on using Trusted Execution Environments [IEEE S&P Europe 23]](https://arxiv.org/pdf/2305.06833.pdf)
+TEEによるシングルサインオンプライバシー保護。
 #### 2023/06/24
 * [virtCCA: Virtualized Arm Confidential Compute Architecture with TrustZone [arXiv23]](https://arxiv.org/pdf/2306.11011.pdf) Armの2つのTEEであるCCAとTrustZoneに関する論文
 * [Simulation-based evaluation of bit-interaction side-channel leakage on RISC-V: extended version [Journal of Cryptographic Engineering  2023]](https://link.springer.com/article/10.1007/s13389-023-00319-z) 電通大の菅原先生によるRISC-Vサイドチャネル攻撃論文。キャリー伝播によって引き起こされるビット相互作用の漏れ
@@ -129,7 +169,6 @@ GPU 仮想化
 * [SGXFault: An Efficient Page Fault Handling Mechanism for SGX Enclaves [IEEE Transactions on Dependable and Secure Computing 2023]](https://www.computer.org/csdl/journal/tq/5555/01/10114641/1MQvwfW2Uc8)
 * [faulTPM: Exposing AMD fTPMs' Deepest Secrets[arXiv23]]
 (https://arxiv.org/pdf/2304.14717.pdf)
-
 AMDのCPUが提供するfTPMの解析。これは興味深い。
 因みにIntelではPlatform Trust Technology (PTT)
 。参考
@@ -141,6 +180,32 @@ SGX Switchless CallsはSGXのEnclave間を呼び出しを高速にするが、�
 http://pure-oai.bham.ac.uk/ws/portalfiles/portal/192263870/eurosp2023_final72.pdf
 ARM Morello上に実装の部分に惹かれる。[ARMによるMorelloの紹介](https://www.arm.com/ja/architecture/cpu/morello)
 * [CyFence: Securing Cyber-physical Controllers Via Trusted Execution Environment [IEEE Transactions on Emerging Topics in Computing 2023]](https://ieeexplore.ieee.org/abstract/document/10110361)
+
+* [CHERI-TrEE: Flexible enclaves on capability machines [IEEE S&P Europe 2023]](http://pure-oai.bham.ac.uk/ws/portalfiles/portal/192263870/eurosp2023_final72.pdf)
+capabilityを強化するCHERIとTEE。
+RISC-Vで実装
+
+* [Shedding Light on Static Partitioning Hypervisors for Arm-based Mixed-Criticality Systems [Real-Time and Embedded Technology and Applications Symposium (RTAS23)]](https://arxiv.org/pdf/2303.11186.pdf)
+ArmのStatic Partitioning Hypervisorに興味あり。
+
+* [Hardware Compute Partitioning on NVIDIA GPUs[RTAS2023]](https://www.computer.org/csdl/proceedings-article/rtas/2023/217600a054/1OddxScFKbC)
+これはH100のGPU-TEEのことかな？
+Secure MIG（Multi-Instance GPU）を使う。
+
+* [Transparent Management of BFT Systems with TEE [SysTEX '23]](https://ieeexplore.ieee.org/xpl/conhome/10155641/proceeding?isnumber=10155676&sortType=vol-only-seq&pageNumber=2)
+IIJのPierre-LouisAublinさんの論文。
+LinuxのBFTをRISC-V TEEで実装する話
+
+* [SoK: A Systematic Review of TEE Usage for Developing Trusted Applications [arXiv23]](https://arxiv.org/pdf/2306.15025.pdf)
+参考文献が223!
+私のACSAC2020論文も参照されている！
+
+* What virtualization can do for maintenance: the HSM case [SysTex23]
+
+* [GRAMINER: Fuzz Testing Gramine LibOS to Harden the Trusted Computing Base [SysTex23]](https://dl.acm.org/doi/abs/10.1145/3578359.3593036)
+GramineのFuzzing
+
+* [Evaluating hardware isolation for secure software development in Highly Regulated Environments [2023]](http://kth.diva-portal.org/smash/get/diva2:1752833/FULLTEXT01.pdf)
 
 #### 2023/05/02
 * [SecureCells: A Secure Compartmentalized Architecture [IEEE S&P23]](https://nebelwelt.net/files/23Oakland2.pdf)
