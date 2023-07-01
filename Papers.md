@@ -36,6 +36,13 @@ Zynq-7000SoCFPGAでの評価。
 準同型暗号とTEEの融合。この論文はcryptology eprint 2021でもある？
 [https://eprint.iacr.org/2021/1603](https://t.co/xMzuBiGo72)
 
+* [MISO: Legacy-compatible Privacy-preserving Single Sign-on using Trusted Execution Environments [IEEE S&P Europe 23]](https://arxiv.org/pdf/2305.06833.pdf)
+TEEによるシングルサインオンプライバシー保護。
+
+* [CHERI-TrEE: Flexible enclaves on capability machines [IEEE S&P Europe 2023]](http://pure-oai.bham.ac.uk/ws/portalfiles/portal/192263870/eurosp2023_final72.pdf)
+capabilityを強化するCHERIとTEE。
+RISC-Vで実装
+
 * Shedding Light on Static Partitioning Hypervisors for Arm-based Mixed-Criticality Systems [Real-Time and Embedded Technology and Applications Symposium (RTAS23)](https://arxiv.org/pdf/2303.11186.pdf)
 ArmのStatic Partitioning Hypervisorに興味あり。
 
