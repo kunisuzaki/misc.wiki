@@ -1,4 +1,39 @@
 #### 2023/07/01
+USENIX Sec23でEnclave論文
+
+Reusable Enclaves for Confidential Serverless Computing 
+
+EnigMap: External-Memory Oblivious Map for Secure Enclaves
+
+AEX-Notify: Thwarting Precise Single-Stepping Attacks through Interrupt Awareness for Intel SGX Enclaves
+
+USENIX Sec23　Arm関連セッション
+
+Oops..! I Glitched It Again! How to Multi-Glitch the Glitching-Protections on ARM TrustZone-M
+
+SHELTER: Extending Arm CCA with Isolation in User Space
+
+Hot Pixels: Frequency, Power, and Temperature Attacks on GPUs and Arm SoCs
+
+* [An OP-TEE Energy-Efficient Task Scheduling Approach Based on Mobile Application Characteristics [IASC 2023]](https://cdn.techscience.cn/files/iasc/2023/TSP_IASC-37-2/TSP_IASC_37898/TSP_IASC_37898.pdf)
+OP-TEE上のTA(Trusted Application)のスケジューリングは興味があるが、多くのTAはPassiveだと思うので気になる。
+
+* [Exploiting the DICE specification to ensure strong identity and integrity of IoT devices](https://www.researchgate.net/profile/Enrico-Bravi/publication/371874765_Exploiting_the_DICE_specification_to_ensure_strong_identity_and_integrity_of_IoT_devices/links/649a985cc41fb852dd351463/Exploiting-the-DICE-specification-to-ensure-strong-identity-and-integrity-of-IoT-devices.pdf)
+TPM相当の機能を提供するDevice Identifier Composition Engine (DICE)をRISC-V PMP使って実装する。
+Initial Device Identifier (IDevID)とLocal Device Identifier (LDevID)も使う。
+
+* [TimeClave: Oblivious In-enclave Time series Processing System [arXiv23]](https://arxiv.org/pdf/2306.16652.pdf)
+SGX+ORAMの論文。
+SGX+ORAMについては早稲田の岩田さんも作っていた。
+https://github.com/cBioLab/BiORAM-SGX
+
+* [Secure storage systems for untrusted cloud environments [The University of Edinburgh, Ph.D. Thesis 2023]](https://era.ed.ac.uk/bitstream/handle/1842/40750/BailleuM_2023.pdf)
+SPEICHER[USENIX FAST18],  AVOCADO [USENIX ATC19] 
+TEE-Perf[DSN19] を通したMaurice Bailleu氏の博士論文
+
+* [Hardware Security Training, Hands-on! [Springer, 2023]](https://link.springer.com/book/10.1007/978-3-031-31034-8)
+
+#### 2023/07/01
 * [A Genetic Algorithm for a Spectre Attack Agnostic to Branch Predictors [CARRV2023]](https://carrv.github.io/2023/papers/CARRV2023_paper_4_Bourgeoisat.pdf)
 Branch Precitionを使うSpectreに対して遺伝的アルゴリズムを使う話は興味深い。
 テストベットはRISC-V Boom。
