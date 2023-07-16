@@ -1,4 +1,40 @@
-#### 2023/07/01
+#### 2023/07/16
+* [Arm Morello Programme: Architectural security goals and known limitations [Technical Report, University of Cambridge 2023]](https://cl.cam.ac.uk/techreports/UCAM-CL-TR-982.pdf)
+Arm Morelloプログラムと言うのでタイトルに惹かれたが、これは書きかけ
+
+* [A Survey of Recent Developments in Testability, Safety and Security of RISC-V Processors [IEEE European Test Symposium (ETS23)]](https://ieeexplore.ieee.org/abstract/document/10174099)
+
+* [CHEX-MIX: Combining Homomorphic Encryption with Trusted Execution Environments for Oblivious Inference in the Cloud [Euro S&P23]](https://www.computer.org/csdl/proceedings-article/eurosp/2023/651200a073/1OFtheevk7m)
+準同型暗号とTEEの融合。この論文はcryptology eprint 2021でもある？
+[https://eprint.iacr.org/2021/1603](https://t.co/xMzuBiGo72)
+
+* [DHTee: Decentralized Infrastructure for Heterogeneous TEEs [IEEE International Conference on Blockchain and Cryptocurrency(ICBC23)]](https://ieeexplore.ieee.org/abstract/document/10174906)
+非集中なヘテロなTEE
+
+* [A Key to Embedded System Security: Locking and Unlocking Secrets with a Trusted Platform Module [IEEE European Symposium on Security and Privacy Workshops (EuroS&PW23)]](https://www.computer.org/csdl/proceedings-article/eurospw/2023/272000a329/1OFtfwCiWt2)
+組込みでTPMを使う話。
+
+* [RIO: Return Instruction Obfuscation for Bare-metal IoT Devices [IEEE Access23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10177731)
+Return Oriented Programming (ROP)を防ぐためにReturnを難読化する論文。面白そう。
+Retrun Less Kernelが発表されたのがEuroSys10だから13年前。
+
+* [Towards Runtime Customizable Trusted Execution Environment on FPGA-SoC [arXiv23]](https://arxiv.org/ftp/arxiv/papers/2307/2307.04375.pdf)
+FPGA-SoCとTEEについては大変興味あり。
+
+* [Memory Analysis Based Estimation of Hook Point by Virtual Machine Monitor [[http://ijnc.org](https://t.co/dGaHtcRIyQ), July 2023]](https://jstage.jst.go.jp/article/ijnc/13/2/13_273/_pdf)
+岡山県立大の佐藤先生。
+System Call命令一覧が興味深い。
+Arm swi
+Arm64 svc 
+MIPS syscall
+RISC-V ecall
+x86-32 sysenter
+x86-64 syscall
+
+* [Enabling Realms with the Arm Confidential Compute Architecture [USENIX Login; 2023]](https://usenix.org/sites/default/files/login2023_cca_rev.pdf)
+Arm CCAに関する論文。コロンビア大のJason Nieh先生
+
+#### 2023/07/08
 USENIX Sec23でEnclave論文
 
 Reusable Enclaves for Confidential Serverless Computing 
