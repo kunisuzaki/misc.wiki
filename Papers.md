@@ -1,5 +1,8 @@
 #### 2023/07/18
 
+* [Intel® TDX Module Architecture Specification: TD Migration](https://cdrdv2-public.intel.com/733578/intel-tdx-module-1.5-td-migration-spec-348550002.pdf)
+Intel TDXのMigrtaion仕様
+
 * [SoK: Confidential Quartet - Comparison of Platforms for Virtualization-Based Confidential Computing [IEEE Secure and Private Execution Environment Design (SEED'22)]](https://lucris.lub.lu.se/ws/portalfiles/portal/124058517/SoK_confidential_quartet.pdf)
 Confidential Computingのサーベイ。
 Migrationが参考になった
