@@ -1,3 +1,10 @@
+#### 2023/07/18
+
+* [SoK: Confidential Quartet - Comparison of Platforms for Virtualization-Based Confidential Computing [IEEE Secure and Private Execution Environment Design (SEED'22)]](https://lucris.lub.lu.se/ws/portalfiles/portal/124058517/SoK_confidential_quartet.pdf)
+Confidential Computingのサーベイ。
+Migrationが参考になった
+
+
 #### 2023/07/16
 * [Arm Morello Programme: Architectural security goals and known limitations [Technical Report, University of Cambridge 2023]](https://cl.cam.ac.uk/techreports/UCAM-CL-TR-982.pdf)
 Arm Morelloプログラムと言うのでタイトルに惹かれたが、これは書きかけ
