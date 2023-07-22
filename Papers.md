@@ -1,3 +1,32 @@
+#### 2023/07/22
+* [CGuard: Scalable and Precise Object Bounds Protection for C [(ISSTA ’23]](https://dl.acm.org/doi/abs/10.1145/3597926.3598137)
+SGXBounds [EuroSys '17]は境界外保護を提供するが、32 ビットを超えるアドレス空間をサポートできない。これを克服するCGuardの提案。
+
+* [Trusted Heterogeneous Disaggregated Architectures [APSys ’23]](https://dse.in.tum.de/wp-content/uploads/2023/07/tdos_apsys23_rev1.pdf)
+virtual TEE (vTEE)!!!
+仮想化されたTEEは面白ろそうだけど、実際のハードは
+We plan to implement the hardware components upon FPGA-based SmartNICs
+なのか？
+
+* [Raft: Hardware-assisted Dynamic Information Flow Tracking for Runtime Protection on RISC-V [RAID 23]] (https://cse.sustech.edu.cn/faculty/~zhangfw/paper/raft-raid23.pdf)
+software based DIFT (Dynamic Information Flow Tracking)の代表
+Intel PIN,
+DynamoRIO,
+Dynamic Binary Instrumentation (DBI)
+
+* [Fuzzing SGX Enclaves via Host Program Mutations [EuroSP23]]( https://www.computer.org/csdl/proceedings-article/eurosp/2023/651200a472/1OFthwro2pW)
+昨年のUSENIX Sec22の
+SGXFuzz: Efficiently Synthesizing Nested Structures for SGX Enclave Fuzzing
+との比較が知りたい。
+
+* [Overview of System‐Level Security Technologies based
+on ARM TrustZone [Frontiers in Computing and Intelligent Systems 2023]](https://drpress.org/ojs/index.php/fcis/article/view/10304/10026)
+
+TCG TPMとの関係が書かれているので気になる。
+
+* [You Can Hide but You Can't Verify: On Side-channel Countermeasure Verification](http://essay.utwente.nl/96282/1/brattinga_MA_EEMCS.pdf)
+タイトルが面白い。
+
 #### 2023/07/18
 
 * [Intel® TDX Module Architecture Specification: TD Migration](https://cdrdv2-public.intel.com/733578/intel-tdx-module-1.5-td-migration-spec-348550002.pdf)
