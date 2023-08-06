@@ -11,15 +11,15 @@ TEE内からOSのシステムモニタを行う論文
 * [Open-Source, End-to-End Auditable Tapeout of Hardware Cryptography Module [IEEE International Symposium on Circuits and Systems (ISCAS23)]](https://ieeexplore.ieee.org/abstract/document/10181702)
 暗号化ハードウェアに対する完全に監査可能なチップ設計について。
 
-* [IRIS: An embedded secure boot for IoT devices [Internet of Things, Volume 23](https://www.sciencedirect.com/science/article/pii/S254266052300197X)
+* [IRIS: An embedded secure boot for IoT devices [Internet of Things, Volume 23]](https://www.sciencedirect.com/science/article/pii/S254266052300197X)
 E-LUKSのソースコード(https://github.com/germancq/ELUKS/tree/main/examples/bootloader)
 
-* [ervice Caching and Computation Reuse Strategies at the Edge: A Survey [ACM Computing Surveys, 2023]](https://dl.acm.org/doi/pdf/10.1145/3609504)
+* [Service Caching and Computation Reuse Strategies at the Edge: A Survey [ACM Computing Surveys, 2023]](https://dl.acm.org/doi/pdf/10.1145/3609504)
 USNEIXで発表されたCache攻撃を防ぐ
 AutoLock: Why Cache Attacks on {ARM} Are Harder than You Think
 がないのが気になる
 
-* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
+* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023]](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
 SMMからSecure Key Enclaveを作る話？
 
 * [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Modeonference on Cloud Computing, GRIDs, and Virtualization 2023)](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
