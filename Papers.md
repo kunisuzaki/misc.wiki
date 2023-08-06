@@ -22,17 +22,30 @@ AutoLock: Why Cache Attacks on {ARM} Are Harder than You Think
 * [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
 SMMからSecure Key Enclaveを作る話？
 
-* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023]](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
+* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Modeonference on Cloud Computing, GRIDs, and Virtualization 2023)](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
 SMMからSecure Key Enclaveを作る話？
 
 * [SoK: Design, Vulnerabilities and Defense of Cryptocurrency Wallets [arXiv23]](https://arxiv.org/pdf/2307.12874.pdf)
 暗号通貨ウォレットの脆弱性と対処の論文
 
-* [
+* [Execution at RISC: Stealth JOP Attacks on RISC-V Applications [arXiv23]](https://arxiv.org/pdf/2307.12648.pdf)
+RISC-VのJump Oriented Programmingについて.
+参考URL　ROPがガジェットがある.
+[https://github.com/JonathanSalwan/ROPgadget…](https://t.co/h3PPfiwFSy) 
+[https://github.com/radareorg/radare2…](https://t.co/GSbveofNbC)
 
-* [
+* [HasTEE: Programming Trusted Execution Environments with Haskell [Haskell ’23]](https://arxiv.org/ftp/arxiv/papers/2307/2307.13172.pdf)
+Haskellで書くTEE
 
-* [
+* [On Architecting Fully Homomorphic Encryption-based Computing Systems [Springer 23]](https://link.springer.com/book/10.1007/978-3-031-31754-5)
+この本買うべきか？完全準同型暗号ベースのコンピュータシステムのアーキテクチャ。
+Amazonでもある。
+
+* [Shimware: Toward Practical Security Retrofitting for Monolithic Firmware Images [RAID23]](https://sites.cs.ucsb.edu/~vigna/publications/2023_RAID_Shimware.pdf)
+githubにはまだない。
+[https://github.com/ucsb-seclab/shimware…](https://t.co/RgXkSoZ9OG)
+
+
 
 #### 2023/07/22
 * [CGuard: Scalable and Precise Object Bounds Protection for C [(ISSTA ’23]](https://dl.acm.org/doi/abs/10.1145/3597926.3598137)
@@ -478,3 +491,11 @@ XilinxのAdaptive Compute Acceleration Platform (ACAP)
 クラウドサービスでは
  Amazon AWS F1
 IBMの cloudFPGAs
+xecution at RISC: Stealth JOP Attacks on RISC-V Applications [arXiv23]
+[https://arxiv.org/pdf/2307.12648.pdf…](https://t.co/0YyFpyqDfa)
+RISC-VのJump Oriented Programmingについて
+
+参考URL　ROPがガジェットがある
+[https://github.com/JonathanSalwan/ROPgadget…](https://t.co/h3PPfiwFSy)
+
+[https://github.com/radareorg/radare2…](https://t.co/GSbveofNbC)
