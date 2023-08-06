@@ -1,3 +1,31 @@
+#### 2023/08/06
+
+* [Firmware Integrity Protection: A Survey [IEEE Access 23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10196361)
+図による用語説明がよい。
+FIGURE 5. A taxonomy of secure firmware update mechanisms. 
+FIGURE 6. A taxonomy of attestation mechanisms. 
+FIGURE 9. A taxonomy of secure boot mechanisms. 
+
+* [SEV-Step A Single-Stepping Framework for AMD-SEV [arXiv23]](https://arxiv.org/pdf/2307.14757.pdf)
+AMD-SEVのVM内のホストOSからシングルステップ実行できるようになる。
+用途はデバッグかと思ったけどマイクロアーキテクチャ攻撃研究の基礎を築くためらしい。
+
+*[xOS: The End Of The Process-Thread Duo Reign [ApSys23]] (https://dl.acm.org/doi/abs/10.1145/3609510.3609817)
+プロセスとスレッドの抽象化は曖昧。
+xOSでは抽象化を統合し、簡単に使用できるようにする。
+xOS では分離コンテキスト (IC: Isolation Context) の概念を導入
+
+* [Hardware-assisted Live Kernel Function Updating on Intel Platforms [IEEE Transactions on Dependable and Secure Computing 23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10197440)
+x86 SMMとSGXを使ってLinuxのカーネル関数を更新するKSHOT
+
+* 米国研究予算を管理するNSFのビジョンペーパ
+211ページ
+List of Attendeesは凄いメンバー [Secure and Trustworthy Computing 2.0 
+Vision Statement 
+Prepared for the Secure and Trustworthy Computing Program, 
+National Science Foundation Date: July 27, 2023](https://arxiv.org/ftp/arxiv/papers/2308/2308.00623.pdf)
+
+
 #### 2023/07/30
 
 * [On Borrowed Time – Preventing Static Power Side-Channel Analysis [arXiv23]](https://arxiv.org/pdf/2307.09001.pdf)
