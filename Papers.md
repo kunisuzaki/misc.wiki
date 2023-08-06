@@ -10,7 +10,7 @@ FIGURE 9. A taxonomy of secure boot mechanisms.
 AMD-SEVのVM内のホストOSからシングルステップ実行できるようになる。
 用途はデバッグかと思ったけどマイクロアーキテクチャ攻撃研究の基礎を築くためらしい。
 
-*[xOS: The End Of The Process-Thread Duo Reign [ApSys23]] (https://dl.acm.org/doi/abs/10.1145/3609510.3609817)
+* [xOS: The End Of The Process-Thread Duo Reign [ApSys23]](https://dl.acm.org/doi/abs/10.1145/3609510.3609817)
 プロセスとスレッドの抽象化は曖昧。
 xOSでは抽象化を統合し、簡単に使用できるようにする。
 xOS では分離コンテキスト (IC: Isolation Context) の概念を導入
