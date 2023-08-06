@@ -1,3 +1,39 @@
+#### 2023/07/30
+
+* [On Borrowed Time – Preventing Static Power Side-Channel Analysis [arXiv23]](https://arxiv.org/pdf/2307.09001.pdf)
+Yuval Yarom先生がUniversity of Adelaideから
+Ruhr University Bochumに移っていた
+[https://yuval.yarom.org](https://t.co/DKcBd51fZj)
+
+* [Proling with Trust: System Monitoring from Trusted Execution Environments [2023]](https://assets.researchsquare.com/files/rs-3169665/v1_covered_63751076-8387-429e-8296-3f3cc4c3ed34.pdf)
+TEE内からOSのシステムモニタを行う論文
+
+* [Open-Source, End-to-End Auditable Tapeout of Hardware Cryptography Module [IEEE International Symposium on Circuits and Systems (ISCAS23)]](https://ieeexplore.ieee.org/abstract/document/10181702)
+暗号化ハードウェアに対する完全に監査可能なチップ設計について。
+
+* [IRIS: An embedded secure boot for IoT devices [Internet of Things, Volume 23](https://www.sciencedirect.com/science/article/pii/S254266052300197X)
+E-LUKSのソースコード(https://github.com/germancq/ELUKS/tree/main/examples/bootloader)
+
+* [ervice Caching and Computation Reuse Strategies at the Edge: A Survey [ACM Computing Surveys, 2023]](https://dl.acm.org/doi/pdf/10.1145/3609504)
+USNEIXで発表されたCache攻撃を防ぐ
+AutoLock: Why Cache Attacks on {ARM} Are Harder than You Think
+がないのが気になる
+
+* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
+SMMからSecure Key Enclaveを作る話？
+
+* [On the Creation of a Secure Key Enclave via the Use of Memory Isolation in Systems Management Mode [Conference on Cloud Computing, GRIDs, and Virtualization 2023]](https://rke.abertay.ac.uk/ws/portalfiles/portal/64292991/Ferguson_OnTheCreationSecure_Publsihed_2023.pdf)
+SMMからSecure Key Enclaveを作る話？
+
+* [SoK: Design, Vulnerabilities and Defense of Cryptocurrency Wallets [arXiv23]](https://arxiv.org/pdf/2307.12874.pdf)
+暗号通貨ウォレットの脆弱性と対処の論文
+
+* [
+
+* [
+
+* [
+
 #### 2023/07/22
 * [CGuard: Scalable and Precise Object Bounds Protection for C [(ISSTA ’23]](https://dl.acm.org/doi/abs/10.1145/3597926.3598137)
 SGXBounds [EuroSys '17]は境界外保護を提供するが、32 ビットを超えるアドレス空間をサポートできない。これを克服するCGuardの提案。
