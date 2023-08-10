@@ -91,3 +91,5 @@ Hardware
 
 ### AWS Nitro Security Chip
 
+### OPC(Open Comute Project) Project "Caliptra"
+* Specification [Caliptra: A Datacenter System on a Chip (SOC) Root of Trust (RoT), Revision 1.0, Version 0.5](https://www.opencompute.org/documents/caliptra-silicon-rot-services-09012022-pdf)
