@@ -1,3 +1,39 @@
+#### 2023/08/12
+
+* [PMU-Spill: A New Side Channel for Transient Execution Attacks [EEE Transactions on Circuits and Systems I]](https://ieeexplore.ieee.org/abstract/document/10207022)
+Performance Monitor Unit (PMU)の脆弱性を見つけることもすごいが、それからのIntel SGXの攻撃につなげるのも面白い。
+
+* [Decentralized Translator of Trust: Supporting Heterogeneous TEE for Critical Infrastructure Protection [arXiv23だけどBlockchain and Secure Critical Infrastructure 23]](https://arxiv.org/pdf/2308.01474.pdf)
+分散したTEEを統合する調整メカニズムである DHTee の提案。ブロックチェーンがベース。
+TEE テクノロジーの可能性を最大限に引き出す分散型調整メカニズムである DHTee の提案。DHTee ではブロックチェーンを使用して、異種 TEE 環境における主要な TEE 機能、特に認証サービスをサポートする
+
+* [RV-CURE: A RISC-V Capability Architecture for Full Memory Safety [arXiv23]](https://arxiv.org/pdf/2308.02945.pdf)
+RISC-Vメモリセキュリティ。類似研究。
+Fat pointerではCHERI capability modelと
+Intel Memory Protection Extensions:MPX。
+Memory taggingではSPARC Application Data Integrity (ADI)とArm Memory Tagging Extension (MTE) 
+
+* [Integration of the DICE specification into the Keystone framework [Master Thesis 23]](https://webthesis.biblio.polito.it/27657/1/tesi.pdf)
+RISC-VのTEEであるKeystoneにTCGのDICE:Device Identifier Composition Engineを適用させる話。
+ソースコード　https://github.com/valerio1805/my_keystone
+
+* [Quarantine: Mitigating Transient Execution Attacks with Physical Domain Isolation [RAID23]](https://download.vusec.net/papers/quarantine_raid23.pdf)
+Spectre/MeltdownなどのTransient Execution Attackを防ぐため異なるCPUコアで実行するようにするQuarantine.
+ソース https://github.com/vusec/quarantine
+
+* [A Security and Usability Analysis of Local Attacks Against FIDO2 [arXiv23]](https://arxiv.org/pdf/2308.02973.pdf)
+FIDO2への攻撃は興味あり
+
+* [Enabling Secure and Efficient Data Analytics Pipeline Evolution with Trusted Execution Environment [VLDB23]](https://dl.acm.org/doi/abs/10.14778/3603581.3603589)
+SecCask: a TEE-based data analytics pipeline management system.
+
+* [Integration of Remote Attestation into IEC 61850 [IEEE Belgrade PowerTech 23]](https://ieeexplore.ieee.org/abstract/document/10202741)
+保護監視制御装置（IED：Inteligent Electoronic Device）の相互運用性確保のための国際規格であるEC 61850にRemote Attestationを適用する
+
+* [Hash-Based Direct Anonymous Attestation [PQCrypto 2023]](https://link.springer.com/chapter/10.1007/978-3-031-40003-2_21)
+PQC CryptoでDAAの話がでたのか
+
+
 #### 2023/08/06
 
 * [Firmware Integrity Protection: A Survey [IEEE Access 23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10196361)
