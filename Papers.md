@@ -5,6 +5,23 @@
 
 * [Awesome Trusted Execution Environment[DNS2023 Doctoral Forum]](https://csdl-downloads.ieeecomputer.org/proceedings/dsn-s/2023/2545/00/254500a005.pdf?Expires=1692431028&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2Rzbi1zLzIwMjMvMjU0NS8wMC8yNTQ1MDBhMDA1LnBkZiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTY5MjQzMTAyOH19fV19&Signature=Q2Abu~xujVmJyNPy018~XK2Y-PxD7aTfqdqAoIr6Lmpj5Mo6zm5DZIcIW0jcVPl4pJBrB4Ye5ADuH6r7CLCfj1bN5glf-vAjk2EJpfcBSi6uJxWo-FNzP1BYdq15Lceddy5c4kzQ21Ycya29DU4pTH33vqpmgJ4PAi021jKaN98ydq-fKgdga8NWh4DPxtTmhyYjeFU9MmSbSsXumTlxx~uWrLBsjlFVIKFpe~23aY5EqYL3pnZ5pd-wMDdshfAd80X5yPWsmkI5VXxB02eUFkEOgp6ppQjvxkT-bqQXciLzaUrp5THVmQyXb8U71ta0-tx-yf695lRGv2HPPWwKxw__&Key-Pair-Id=K12PMWTCQBDMDT)
 
+* [A novel architecture to virtualise a hardware-bound trusted platform module [Future Generation Computer Systems 2023]](https://pdf.sciencedirectassets.com/271521/AIP/1-s2.0-S0167739X2300314X/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEOj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQDyldSO%2FNY%2F9HjCXHjg5%2BFkB6woyp4aVvMsbGyEDyLsEAIgFkEpRIt7EJehJXTdAJb6o7YyW5%2B6l%2FkDSXUlklQ89ksqvAUIof%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAFGgwwNTkwMDM1NDY4NjUiDEzZoS7G5I4xlSj%2FqyqQBZ4o4NS0Jctnxq6t2T%2BUy8%2F6SMS5exJkrVK0ireO9ExB1UcWhIzZ2O31ymUbn46lhbx9FHIO2cdmrsQplbfn55fo1RTVy2BahVXllAHVKXlcizDNrAXawxAFs1e6C0P%2Bfa6mznBFNZOCO7A2bo0kW%2FG%2FlbJeDIlYAlzx4fjiXnwT4rdeQCS6ha6DVHrR%2Ff2Ld86Zzg27dVPB3fPcYn%2Fq00ENbyE9YKYVw31fUeULh4R7fbuf8kSqJB7NLxMKeRWCheBfiUbdXrlqUXPXCraq3YTZ4ST5fBbMcADhY0mGPSMBe49CiE6r4hLcmdO3fK2M5JbaQ8I2Q8NW3wyT2CbpTLiv97yXj6AKClsbuecWoMltR76oP1xsiEi7%2BZLNwZZnoCRvBZhXwAjnnuYocVZOZEbX8%2FhFfEEtNWkBBtb0iR6abeDRy3IFZzHmL%2Bk49QLw7vQo4J3sQ5GFi5jZyc%2B8E1EcPaD9FKvh4382MsNVE%2FD%2FaxN4jA9T8YzLBxhAUGtcWeZDQNzjKN%2FXTrdPp4L3jbbP1cfvuHIJJjXGGMD4cwrv2caCXGCnLQ4irmtw5wW59cNjUnClLVQdetyL%2FMrRO9%2F3X5xJnU%2B5xuR5bGD5PrEeeqhqHbqagjGSQY8qbVxru4OspkrgC2GzPLO%2FNVR0acCWRvjmXMSANl9eKGG9f6LPOAxYhn5gWhBDlz4BCYY1ehEeu2rwoym%2F2GbUwFkABoE4TCpx4reQmE%2Bcm9Emyng2xv2cV9TtXxE9YiLzaGx%2Bsod4gFZ7DplOcHrjABtPpotwp4dSpum9ZocTmfc0Cq%2FdBX%2B866JO0jda%2Bal0MpDxHGebpDXuMNA9bEzS8UwxfJGJfjANS47yJGtxEyQi9XpZMIbdgacGOrEBVRbQVReVfSszNC4TTKSgusWd5KO2%2Fz7JAUvKpJ57CECBrhn%2Fe1NAh2EVKoucKheNwqx5%2FplmtQ35dU9WojvqohZZd86vftUsqm3AxPzZxrO4dVe9dX9v5yTkaDWltOunDTp4%2FY%2FYKLgbqUAOvFjsDo37QYMUEvU4Vz62pxzzhjk7PSUarMcufHLRvOzfBdkE1MgkqXCuhKoSOWCD1%2Bt%2F%2BqPXhWNEMb8mf5kpxBv45ffG&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20230819T074823Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYZLZYDHMK%2F20230819%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=214517329beba12f30e0c056bcc50f982b27ea554045086485677a47386e0625&hash=6f48e0c5551babb58f7d31bf3c282c6e50b646bff01943d130f5f8ffb96d20e7&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0167739X2300314X&tid=spdf-35208618-fbc5-486c-b22a-15a2c7de3235&sid=5e1d7d792d66884aca18fcf2c63a70378634gxrqa&type=client&tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&ua=101657055d5e040c560356&rr=7f90cb3d4e8be380&cc=jp)
+vTPMの記述が気になる。
+
+* [FlexSEE: a Flexible Secure Execution Environment for protecting data-in-use [Invited Paper, ACM Computing Frontiers 2023]](https://dl.acm.org/doi/pdf/10.1145/3587135.3592170)
+IBM Thomas J. Watson Research Centerの論文。Hardware Trust Zone (HTZ)がキーワード
+
+* [Decentralized SGX-Based Cloud Key Management [International Conference on Network and System Security, NSS 2023]](https://link.springer.com/chapter/10.1007/978-3-031-39828-5_18)
+面白そうだが論文が読めない。
+
+* [Universal Remote Attestation for Cloud and Edge Platforms [ARES '23]](https://dl.acm.org/doi/abs/10.1145/3600160.3600171)
+アブストの
+We implemented and evaluated the framework for Trusted Platform Modules (TPM), AMD SEV-SNP attestation, and ARM PSA Entity Attestation Tokens (EATs).
+が気になる
+
+* [Challenges with Passwordless FIDO2 in an Enterprise Setting: A Usability Study [arXiv23]](https://arxiv.org/pdf/2308.08096.pdf)
+
+
 #### 2023/08/12
 
 * [PMU-Spill: A New Side Channel for Transient Execution Attacks [EEE Transactions on Circuits and Systems I]](https://ieeexplore.ieee.org/abstract/document/10207022)
