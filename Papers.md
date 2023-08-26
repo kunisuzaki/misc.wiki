@@ -1,3 +1,32 @@
+#### 2023/08/26
+
+* [Open-source RISC-V Input/Output Memory Management Unit (IOMMU) IP, [RISC-V Summit Europe, 2023]](https://riscv-europe.org/media/proceedings/posters/2023-06-07-Manuel-RODR%C3%8DGUEZ-abstract.pdf)
+Table 1の IOMMUで出来ること。
+Memory-based device context (DC) and process context (PC). 
+Address translation caches. 
+Hardware Performance Monitor (HPM).
+
+* [MemoSecurity Verification of Low-Trust Architectures [CCS 23]](https://jeannin.github.io/papers/tan2023security.pdf)
+Michigan大Todd Austin先生の論文。Sequestered Encryption (SE) architecture。
+[Sequestered Encryption: A Hardware Technique for Comprehensive Data Privacy [SEED23]](https://csdl-downloads.ieeecomputer.org/proceedings/seed/2022/8526/00/852600a073.pdf?Expires=1693045507&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL3NlZWQvMjAyMi84NTI2LzAwLzg1MjYwMGEwNzMucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNjkzMDQ1NTA3fX19XX0_&Signature=WK9dt7MvDPYmg0uzD8nNQikoXhpFHtnJwK-yTbJxPh17nvUwZ2jbnoJWehGXEY01eP5X-0jjVXh0zp3uMWWW2VbjhhtadsoJ9OvcdMIBzztSAS96np3OP19-Doh~65te3ct5kjeCmf0UA9ruwT-WkfLs4fDGp~fKMow0ZO~9HOhNtidFBv~WC5aJG-xKoZ0VGAX4OUtEB0CrlFALp1w4yclay0koBg2q~-gErxQ7gl4TSeWykf0GkzQDSFV6d4uOSoKFaCxqRRuPpgttcwZEMH8fquXbLjxTIzFwSGv-KPDnwplbpQpMkkRv7V3Fw3mJ0dwn-yxKeTBBG7MQd-ltmw__&Key-Pair-Id=K12PMWTCQBDMDT)
+がベースかな。
+
+* [Towards a Formally Verified Security Monitor for VM-based Confidential Computing [arXiv23]](https://arxiv.org/pdf/2308.10249.pdf)
+IBM Researchの論文。
+RISC-VのセキュリティモニタをRustで実装
+
+* [Root-of-Trust Architectures for Low-end Embedded Systems [UC Irvine Electronic Theses and Dissertations 2023]](https://escholarship.org/content/qt05k9t18w/qt05k9t18w.pdf)
+かなり量があるがRemote Attestationにもかなり細かく書かれていて、読む必要がありそう。
+
+* [Building Secure Systems Across All Layers [UC Irvine Electronic Theses and Dissertations 2023]](https://escholarship.org/content/qt7jg4t3c7/qt7jg4t3c7.pdf)
+こちらもUC Irvine論文。
+Minimizing a Smartphone’s TCB for Security-Critical Programs with Exclusively-Used, Physically-Isolated, Statically-Partitioned Hardware [MobiSys2023]の著者。
+
+* [PARseL: Towards a Verified Root-of-Trust over seL4 [arXiv23]](https://arxiv.org/pdf/2308.11921.pdf)
+UC IrvineのGene Tsudik先生のところ。
+SeL4とRoot-of-Trustに興味あり。
+
+
 #### 2023/08/19
 
 * [Tailoring and Verification of the Trust Boundaries in a Heterogeneous TEE Landscape [DNS2023 Doctoral Forum]](https://csdl-downloads.ieeecomputer.org/proceedings/dsn-s/2023/2545/00/254500a173.pdf?Expires=1692431269&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2Rzbi1zLzIwMjMvMjU0NS8wMC8yNTQ1MDBhMTczLnBkZiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTY5MjQzMTI2OX19fV19&Signature=YuFH11SNplO6U4s996-~FAoQ53SdD1Y8GpCqXt9m~LMi8ZQhLECiAdWLnQRC1z2FagPnVKvPCdWLqLE1XZ4HSFsHSOiofTIWA4G~UQODKzqrrvRcjYhOMBDr3wkU4vfXUgfFfPZBKfHYjFYkia~EEPJo8C00zT9Kbps60Z12745yohaQKX0bbf62UW6AUzMh6Ytf6xDUQsSNwLb5AiVHdYVf64UalIBQKmeLoqVmeFaFKxVuCkZ-NLGdRT7gmZUI~rlxh7J0fZScyGiqFcZmKxegBulxpxNGT3fQ-pozCJQMwMDMXnnoTKvXHKJ6EgEUV-iCb3K5mTWeEshDAw~oxg__&Key-Pair-Id=K12PMWTCQBDMDT)
