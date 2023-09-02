@@ -1,3 +1,20 @@
+#### 2023/09/02
+
+* [Hardware-Software Codesign for Mitigating Spectre [Workshop on Programming Languages for Architecture 2023]](https://hnemati.github.io/paper/plarch23.pdf)
+PLDI2023併設をworkshop。実質２ページの論文。
+プログラムを見ると中々面白そう。
+https://pldi23.sigplan.org/home/plarch-2023#event-overview
+
+* [Container-based Virtualization for Real-Time Industrial Systems–A Systematic Review [ACM Computing Surveys, 2023]](https://dl.acm.org/doi/pdf/10.1145/3617591)
+リアルタイム産業システム用の仮想化ベースコンテナとは随分限定したサーベイ論文のようだ。
+
+* [Remote Attestation for Constrained Relying Parties [Aalto University, Master thesis 2023]](https://aaltodoc.aalto.fi/bitstream/handle/123456789/122869/master_Moustafa_Mariam_2023.pdf)
+Remote Attestationの修論。120ページ
+
+* [The Alliance of HE and TEE to Enhance their Performance and Security [IEEE International Conference on Cyber Security and Resilience (CSR2023)]](https://ieeexplore.ieee.org/abstract/document/10224999)
+タイトルから推測すると
+性能とセキュリティのために準同型暗号とTEEが連携する論文？
+
 #### 2023/08/26
 
 * [Open-source RISC-V Input/Output Memory Management Unit (IOMMU) IP, [RISC-V Summit Europe, 2023]](https://riscv-europe.org/media/proceedings/posters/2023-06-07-Manuel-RODR%C3%8DGUEZ-abstract.pdf)
