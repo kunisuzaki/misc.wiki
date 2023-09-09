@@ -1,3 +1,14 @@
+#### 2023/09/09
+* [TEEVseL4: Trusted Execution Environment for Virtualized seL4-based Systems [RTCSA23]](https://mhamad.me/papers/2023-RTCSA23-TEEVseL4.pdf)
+Arm TrustZone + 仮想化 + OP-TEE + SeL4 は興味深い。
+新潟の朱鷺メッセで行われていたのか Embedded and Real-Time Computing Systems and Applications(RTCSA’23)
+
+* [Crop Enclave Interface for SGX Programs [JCC 23]](https://ieeexplore.ieee.org/abstract/document/10229525)
+悪意のあるデータをSGXメモリに注入してメモリ破損を起こす入力を防ぐCropSGXの提案
+
+* [A buffer overflow detection and defense method based on RISC-V instruction set extension [Springer Cybersecurity, 2023]](https://link.springer.com/article/10.1186/s42400-023-00164-x)
+
+
 #### 2023/09/02
 
 * [Hardware-Software Codesign for Mitigating Spectre [Workshop on Programming Languages for Architecture 2023]](https://hnemati.github.io/paper/plarch23.pdf)
