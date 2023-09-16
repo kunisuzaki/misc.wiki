@@ -1,3 +1,32 @@
+#### 2023/09/16
+* [Fortified-Grid: Fortifying Smart Grids through the Integration of the Trusted Platform Module in Internet of Things Devices [Information 2023, 14(9)]](https://www.mdpi.com/2078-2489/14/9/491)
+TPMをIoT Smart Gridで使う話。
+
+* [ACM Qeue Volume 21, Issue 4 - Confidential Computing](https://queue.acm.org/issuedetail.cfm?issue=3623393)
+コンフィデンシャルコンピューティング特集。
+4本の記事が興味深い
+
+Confidential Computing: Elevating Cloud Security and Privacy
+
+Hardware VM Isolation in the Cloud:
+Enabling confidential computing with AMD SEV-SNP technology
+
+Why Should I Trust Your Code?:
+Confidential computing enables users to authenticate code running in TEEs, but users also need evidence this code is trustworthy.
+
+Creating the First Confidential GPUs:
+The team at NVIDIA brings confidentiality and integrity to user code and data for accelerated computing.
+
+* [Memo
+Protecting Accelerator Execution with Arm Confidential Computing Architecture [ETH, Master Thesis 2023]](https://abertschi.ch/blog/2023-cca-trusted-peripherals/eth_mthesis_cca.pdf)
+Armv9-Aで有効になる仮想化対応TEEのCCAでアクセラレータを使う研究。
+Armの
+Fixed Virtual Platform (FVP)シミュレータを利用
+https://developer.arm.com/Tools%20and%20Software/Fixed%20Virtual%20Platforms
+
+* [Assume but Verify: Deductive Verification of Leaked Information in Concurrent Applications [CCS23]
+](https://arxiv.org/pdf/2309.03442.pdf)
+
 #### 2023/09/09
 * [TEEVseL4: Trusted Execution Environment for Virtualized seL4-based Systems [RTCSA23]](https://mhamad.me/papers/2023-RTCSA23-TEEVseL4.pdf)
 Arm TrustZone + 仮想化 + OP-TEE + SeL4 は興味深い。
