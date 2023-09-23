@@ -1,8 +1,9 @@
 #### 2023/09/23
+
 * [ARM Security Technology
 Building a Secure System using
 TrustZone® Technology
-2005-2009](https://documentation-service.arm.com/static/5f212796500e883ab8e74531)
+2005-2009]](https://documentation-service.arm.com/static/5f212796500e883ab8e74531)
 TrustZoneの歴史的資料ですね。
 
 * [PARseL: Towards a Verified Root-of-Trust over seL4 [IEEE/ACM International Conference on Computer-Aided Design (ICCAD) 2023]](https://arxiv.org/pdf/2308.11921.pdf)
