@@ -1,3 +1,32 @@
+#### 2023/09/23
+* [ARM Security Technology
+Building a Secure System using
+TrustZone® Technology
+2005-2009](https://documentation-service.arm.com/static/5f212796500e883ab8e74531)
+TrustZoneの歴史的資料ですね。
+
+* [PARseL: Towards a Verified Root-of-Trust over seL4 [IEEE/ACM International Conference on Computer-Aided Design (ICCAD) 2023]](https://arxiv.org/pdf/2308.11921.pdf)
+
+* [A Trial to Embed RAM Encryption Scheme in Cryptographic Programs [Journal of Information Processing Vol.31 700–707 (Sep. 2023)]](https://jstage.jst.go.jp/article/ipsjjip/31/0/31_700/_pdf)
+松本先生の論文。
+software-based RAM encryption scheme (SBRES) のツールとARMv7, ARMv8, ARMv8-AESでの評価。
+
+
+* [ChaosINTC: A Secure Interrupt Management Mechanism against Interrupt-based Attacks on TEE [ACM/IEEE Design Automation Conference (DAC23)]](https://ieeexplore.ieee.org/abstract/document/10247744)
+公開されているアブストラクトではRISC-Vでの実装とあるがTEEはKeystoneなのか？
+
+* [Comprehensive Specification and Formal Analysis of Attestation Mechanisms in Confidential Computing [ICE 2023 - 16th Interaction and Concurrency Experience]](https://www.discotec.org/2023/ice_2023_preproceedings.pdf#page=90)
+タイトルが気になる。GitHubページ(https://github.com/CCC-Attestation/formal-spec-TEE)
+下記からスライドがダウンロードできる。
+https://www.researchgate.net/publication/371936296_Comprehensive_Specification_and_Formal_Analysis_ofAttestation_Mechanisms_in_Confidential_Computing
+
+* [Evaluating the Security Posture of Real-World FIDO2 Deployments [CCS23]](https://dhruvkuchhal.com/papers/kuchhal2023evaluating.pdf)
+FIDO2のセキュリティ評価。
+
+* [Capacity: Cryptographically-Enforced In-Process Capabilities for Modern ARM Architectures (Extended Version) [arXiv23]](https://arxiv.org/pdf/2309.11151.pdf)　ArmのPointer Authentication (PA) とMemory Tagging Extension (MTE)を活用。
+
+* [Formal Specification and Verification of Secure Information Flow for Hardware Platforms [UC Berkeley Electronic Theses and Dissertations 2023]](https://escholarship.org/content/qt48v179tb/qt48v179tb.pdf)
+
 #### 2023/09/16
 * [Fortified-Grid: Fortifying Smart Grids through the Integration of the Trusted Platform Module in Internet of Things Devices [Information 2023, 14(9)]](https://www.mdpi.com/2078-2489/14/9/491)
 TPMをIoT Smart Gridで使う話。
