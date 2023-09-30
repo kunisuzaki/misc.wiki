@@ -1,4 +1,4 @@
-#### 2023/09/23
+#### 2023/09/30
 
 * [Hardware Specification Aware Timing Side Channel Security Analysis, IEEE International System-on-Chip Conference [SOCC2023]](https://ieeexplore.ieee.org/abstract/document/10256749)
 ハードウェア仕様から分かるタイミングサイドチャネル攻撃
@@ -15,7 +15,26 @@
 * [To attest or not to attest, this is the question–Provable attestation in FIDO2 [ePrint 2023]](https://eprint.iacr.org/2023/1398.pdf)
 FIDO2のAttestaion論文
 
-* [
+* [Memory Safety Acceleration on RISC-V for C Programming Language [Ph.D thesis of University of New South Wales 2023]](https://unsworks.unsw.edu.au/entities/publication/dd7489f5-e512-4c53-ab53-139a88d74b3a)
+
+* [Interface Sanitization and Real-Time Scheduling for Enclaved Execution [Ph.D thesis of KU Leuven 2023]](https://lirias.kuleuven.be/4111233?limo=0)
+論文自体は見つからないがTEEのためのInterface Sanitizationは興味がある。
+SGXでもECALL/OCALLではedger8rと呼ぶ検証がある。
+
+* [IoTrust - a HW/SW framework supporting security core baseline features for IoT [Conference on Computer Science and Intelligence Systems 2023]](https://annals-csis.org/proceedings/2023/pliks/6946.pdf)
+Hardware Root of Trustのサーベイがよい。
+
+* [UnTrustZone: Systematic Accelerated Aging to Expose On-chip Secrets [IEEE S&P 2024]](http://forte-research.com/UnTrustZone/docs/UnTrustZone_version_v0.pdf)
+最初はタイトルに惹かれたが中身を見たら面白そうだった。調べたら[IEEE S&P 2024]論文だった。
+
+* [Mitigating Microarchitectural Vulnerabilities to Improve Cloud Security and Reliability [Ph.D thesis of University of Michigan 2023]](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/177731/kevlough_1.pdf)
+Spectreなどのマイクロアーキテクチャ脆弱性の博士論文
+
+* [SyzTrust: State-aware Fuzzing on Trusted OS Designed for IoT Devices [IEEE S&P 2024, arXiv2023]](https://arxiv.org/pdf/2309.14742.pdf)
+Cortex MのFuzzing。これもIEEE S&P 2024だ。
+Githubページ
+https://github.com/SyzTrust
+
 
 #### 2023/09/23
 
