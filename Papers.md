@@ -1,5 +1,24 @@
 #### 2023/09/23
 
+* [Hardware Specification Aware Timing Side Channel Security Analysis, IEEE International System-on-Chip Conference [SOCC2023]](https://ieeexplore.ieee.org/abstract/document/10256749)
+ハードウェア仕様から分かるタイミングサイドチャネル攻撃
+
+* [Lessons Learned in Hardware-Assisted Operating System Security [Ph.D thesis of University of Toronto 2023]](https://security.csl.toronto.edu/wp-content/uploads/2023/09/whuang_phdthesis_2023.pdf)
+ハードウェア支援があるOSセキュリティのサーベイ。
+目次をみるとTEE関連の記載が多い。
+
+* [Achieving Security and Privacy via Encrypted Architectures [Ph.D thesis of University of Michigan 2023]](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/177814/lbiernac_1.pdf)
+暗号アーキテクチャによるセキュリティとプライバシーの実現。博士論文。
+これは私の関連プロジェクトで必要かも。
+完全性は？Merkle treeが検索してもない。
+
+* [To attest or not to attest, this is the question–Provable attestation in FIDO2 [ePrint 2023]](https://eprint.iacr.org/2023/1398.pdf)
+FIDO2のAttestaion論文
+
+* [
+
+#### 2023/09/23
+
 * [ARM Security Technology
 Building a Secure System using
 TrustZone® Technology
