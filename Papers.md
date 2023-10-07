@@ -1,3 +1,27 @@
+#### 2023/10/07
+
+* [Trusted Firmware for a Research Computer [ETH Zurich Bachelor’s Thesis 2023]](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/634201/2023-08_BT_Alessandro_Legnani.pdf)
+ATF: Arm Trusted Firmwareの記述は興味深い。
+
+* [NIST SPECIAL PUBLICATION 1800-22 Mobile Device Security: Bring Your Own Device (BYOD)](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=956506)
+サイバーセキュリティリスクとプライバシーリスクの図
+Figure 3-1 Cybersecurity and Privacy Risk Relationship
+が興味深い。
+
+* [Galápagos: Developing Verified Low-Level Cryptography on Heterogeneous Hardware [CCS2023]](http://www.contrib.andrew.cmu.edu/~bparno/papers/galapagos.pdf)
+CSS’23の論文。
+
+* [TC4SE: A High-performance Trusted Channel Mechanism for Secure Enclave-based Trusted Execution Environments　[Information Security Conference (ISC'23)]](https://lirias.kuleuven.be/4111625?limo=0)
+TLSでauthentication primitivesを分けてTEE実行するらしい。
+
+* [Towards An SGX-friendly Java Runtime [IEEE Transactions on Computers 2023]](https://www.computer.org/csdl/journal/tc/5555/01/10268860/1QV8zlMGs36)
+
+* [SEnFuzzer: Detecting SGX Memory Corruption via Information Feedback and Tailored Interface Analysis [RAID23]](https://dl.acm.org/doi/abs/10.1145/3607199.3607215)
+SGXのFuzzing
+
+* [PACTA: An IoT Data Privacy Regulation Compliance Scheme Using TEE and Blockchain [IEEE Internet of Things Journal 2023]](https://ieeexplore.ieee.org/abstract/document/10268608)
+IoTのSGXってことはIntel CoreシリーズのSSGX?
+
 #### 2023/09/30
 
 * [Hardware Specification Aware Timing Side Channel Security Analysis, IEEE International System-on-Chip Conference [SOCC2023]](https://ieeexplore.ieee.org/abstract/document/10256749)
