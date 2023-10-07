@@ -20,7 +20,7 @@ TLSでauthentication primitivesを分けてTEE実行するらしい。
 SGXのFuzzing
 
 * [PACTA: An IoT Data Privacy Regulation Compliance Scheme Using TEE and Blockchain [IEEE Internet of Things Journal 2023]](https://ieeexplore.ieee.org/abstract/document/10268608)
-IoTのSGXってことはIntel CoreシリーズのSSGX?
+IoTのSGXってことはIntel CoreシリーズのSGX?
 
 #### 2023/09/30
 
