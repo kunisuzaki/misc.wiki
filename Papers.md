@@ -1,3 +1,28 @@
+#### 2023/10/15
+
+* [What Serverless Computing Is and Should Become: The Next Phase of Cloud Computing [CACM 2021]](https://dl.acm.org/doi/pdf/10.1145/3406011)
+サーバーレスコンピューティングの解説。
+通信でaggregationとbroadcastに分けているのが面白い。
+セキュリティにもかなり言及。
+
+* [Trusted Firmware for a Research Computer [Bachelor’s Thesis ETH 2023]](https://danielschwyn.ch/assets/publications/legnani_bsc_2023.pdf)
+Arm Trusted Firmware (ATF)の記述が興味深い。
+
+* [Applying Software-Based Side-Channels to Hardware Vulnerabilities  [Ph.D thesis of University of Michigan 2023]](https://deepblue.lib.umich.edu/handle/2027.42/177981)
+
+* [Accountable Decryption made Formal and Practical [ICAR Eprint 2023]](https://eprint.iacr.org/2023/1519.pdf)
+Accountable Decryptionのホームページ。
+http://121.41.111.120/ 
+サービスでは時間指定した暗号文が、時間経過後に復号できるようだがうまく試せない。
+http://121.41.111.120/service.html 
+
+* [
+
+* [
+
+* [
+
+
 #### 2023/10/07
 
 * [Trusted Firmware for a Research Computer [ETH Zurich Bachelor’s Thesis 2023]](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/634201/2023-08_BT_Alessandro_Legnani.pdf)
