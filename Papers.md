@@ -16,12 +16,27 @@ http://121.41.111.120/
 サービスでは時間指定した暗号文が、時間経過後に復号できるようだがうまく試せない。
 http://121.41.111.120/service.html 
 
-* [
+* [Case Study: Securing Embedded Linux Using CHERI [arXiv2023]](https://arxiv.org/pdf/2310.00933.pdf)
+CHERI-Linuxのホームページ。
+RISC-V QEMUで動くようだ。
+https://github.com/cheri-linux Capability Hardware Enhanced RISC Instructions (CHERI)には今日があるので試してみたい。
 
-* [
+* [Towards a debuggable kernel design [arXiv 2023]](https://arxiv.org/pdf/2310.05399.pdf)
+タイトルに惹かれた。
+カーネルデバッグのサーベイに使える
 
-* [
+* [No Forking Way: Detecting Cloning Attacks on Intel SGX Applications [arxiv 2023]](https://arxiv.org/pdf/2310.03002.pdf)
+Table 1: Summary of our analysis of SGX applications
+がよい。
+Source codeの有無とRollback と Cloningの脆弱性の有無の一覧。
 
+* [DASICS: Enhancing Memory Protection with Dynamic Compartmentalization [arXiv 2023]](https://arxiv.org/pdf/2310.06435.pdf)
+Dynamic Compartmentalizationに惹かれる。
+DASICS(Dynamic in-Address-Space Isolation by Code Segments)のgithub
+https://github.com/DASICS-ICT
+
+* [ISA Extensions of Shuffling Against Side-channel Attacks [IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 2023]](https://ieeexplore.ieee.org/abstract/document/10275013)
+サイドチャネル攻撃をRISC-Vの命令拡張で行う話。
 
 #### 2023/10/07
 
