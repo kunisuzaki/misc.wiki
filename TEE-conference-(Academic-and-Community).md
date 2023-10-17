@@ -1,6 +1,6 @@
 # Academic Coference
 
--  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2023/May/1-4)
+-  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/???)
 http://www.hostsymposium.org/host2023/index2023.php
 
 - Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2023/Dec/13-15)
@@ -15,16 +15,36 @@ https://www.haspworkshop.org/
 - 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) https://systex.cs.fau.de/systex23/index.html
  
 # Community Coference
-- Confidential Computing Summit **(COMMING 2023/June/9)** 
+- Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
 
 - FOSDEM2023 Confidential Computing devroom (2023/Feb/4,5)
 https://fosdem.org/2023/schedule/track/confidential_computing/
 
-- OC3: Open Confidential Computing Conference (2023/March/15)
+- OC3: Open Confidential Computing Conference (2024/March/13)
 https://www.oc3.dev/
 
 # Past Academic Coference
+-  HOST https://www.computer.org/csdl/proceedings/1001776
+-  HOST Workshop 2008-1 https://www.computer.org/csdl/proceedings/host/2008/12OmNwJPMY8
+-  HOST workshop 2008-2  https://www.computer.org/csdl/proceedings/hst/2008/12OmNxX3uMe
+-  HOST 2009 https://www.computer.org/csdl/proceedings/hst/2009/12OmNxuXcCU
+-  HOST 2010 https://www.computer.org/csdl/proceedings/host/2010/12OmNCbU3a7
+-  HOST 2011 https://www.computer.org/csdl/proceedings/host/2011/12OmNzcxZeK
+-  HOST 2012 https://www.computer.org/csdl/proceedings/host/2012/12OmNzsJ7Di
+-  HOST 2013 https://www.computer.org/csdl/proceedings/host/2013/12OmNxQOjz7
+-  HOST 2014 https://www.computer.org/csdl/proceedings/host/2014/12OmNzTH0GI
+-  HOST 2015 https://www.computer.org/csdl/proceedings/host/2015/12OmNAkWvaX
+-  HOST 2016 http://www.hostsymposium.org/host2016/index2016.php
+-  HOST 2017 http://www.hostsymposium.org/host2017/index2017.php
+-  HOST 2018 http://www.hostsymposium.org/host2018/index2018.php
+-  HOST 2019 http://www.hostsymposium.org/host2019/index2019.php
+-  HOST 2022 http://www.hostsymposium.org/host2020/index2020.php
+-  HOST 2021 http://www.hostsymposium.org/host2021/index2021.php
+-  HOST 2022 http://www.hostsymposium.org/host2022/index2022.php
+-  HOST 2023 http://www.hostsymposium.org/host2023/index2023.php
+<br>
+
 * SEED 2022 https://seed22.engr.uconn.edu/
 * SEED 2021 https://www.seed-symposium.org/2021/program.html
 <br>
@@ -57,8 +77,9 @@ https://www.oc3.dev/
 * OPEN-SOURCE ENCLAVES WORKSHOP 2018 https://keystone-enclave.org/workshop-website-2018/
 <br>
 
-* OC3: Open Confidential Computing Conference 2022 https://2022.oc3.dev/
-* OC3: Open Confidential Computing Conference 2021 https://2021.oc3.dev/
+* OC3: Open Confidential Computing Conference 2023 https://www.oc3.dev/
+* OC3: Open Confidential Computing Conference 2022 https://web.archive.org/web/20230315022047/https://2022.oc3.dev/
+* OC3: Open Confidential Computing Conference 2021 https://web.archive.org/web/20230315011855/https://2021.oc3.dev/
 
 
 
