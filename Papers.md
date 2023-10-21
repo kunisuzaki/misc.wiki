@@ -1,3 +1,29 @@
+
+#### 2023/10/15
+
+* [Remote attestation of confidential VMs using ephemeral vTPMs [ACSAC2023]](https://mars-research.github.io/doc/2023-acsac-svsm-vtpm.pdf)
+ephemeral vTPMってAMD SEVのecure VM service module (SVSM)を使うらしい。
+ACSACらしい論文だ。
+ephemeral vTPMに惹かれる。
+
+* [SledgeHammer: Amplifying Rowhammer via Bank-level Parallelism [USENIX Sec 2024]](https://yuval.yarom.org/pdfs/KangWKSTGKY24.pdf)
+RowHammerの強化版らしい。
+もうUSENIX Sec 24か。
+
+* [On the (In)Security of Manufacturer-provided Remote Attestation Frameworks in Android [ESORICS 2023]](https://zhouziyi1.github.io/papers/ESORICS23-MARA.pdf)
+AndroidのRemote Attestationには興味あり。
+githubもある
+https://github.com/zhouziyi1/MARA
+
+* [Revisiting Automotive Attack Surfaces: a Practitioners' Perspective [IEEE S&P 2024]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a080/1RjEaOV6EQE)
+もう作者自身でなく、IEEE のHPからIEEE S&P 2024の論文がダウンロードでいる。
+そういう時代になったのか。
+鬼が笑う、は古い
+
+* [
+
+
+* [
 #### 2023/10/15
 
 * [What Serverless Computing Is and Should Become: The Next Phase of Cloud Computing [CACM 2021]](https://dl.acm.org/doi/pdf/10.1145/3406011)
