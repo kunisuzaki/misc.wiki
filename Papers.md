@@ -20,10 +20,19 @@ https://github.com/zhouziyi1/MARA
 そういう時代になったのか。
 鬼が笑う、は古い
 
-* [
+* [Hardware Root-of-Trust Support for Operational Technology Cybersecurity in Critical Infrastructures [IEEE HPEC 2023]](https://ieee-hpec.org/wp-content/uploads/2023/09/126.pdf)
+ざっと見ると
+Table I. Hardware RoT Architectures and Mitigated Attacks
+がメインかな。
 
+* [Towards a Privacy-preserving Attestation for Virtualized Networks [European Symposium on Research in Computer Security (ESORICS2023)]](https://u-picardie.hal.science/hal-04243661/document)
+ここでも
+TPM remote attestation
+だ。
 
-* [
+* [BUSted!!! Microarchitectural Side-Channel Attacks on the MCU Bus Interconnect [IEEE S&P 2024]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a062/1RjEazNfZ5u)
+Armv8 Cortex-M MCUs with TrustZone-M への攻撃は興味深い。
+
 #### 2023/10/15
 
 * [What Serverless Computing Is and Should Become: The Next Phase of Cloud Computing [CACM 2021]](https://dl.acm.org/doi/pdf/10.1145/3406011)
