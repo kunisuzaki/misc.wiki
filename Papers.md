@@ -1,5 +1,42 @@
+#### 2023/10/29
 
-#### 2023/10/15
+* [Attesting AMD SEV-SNP Virtual Machines with SPIRE [ACM Latin-American Symposium on Dependable Computing (LADC23)]](https://dl.acm.org/doi/pdf/10.1145/3615366.3615419?casa_token=aP-oQ_lSD08AAAAA:InFwhyVvjR9bUKw9pJTXZQVtnwLaF6mEy1SucNjldHnQt-ZPdyapIJaU7466EQmNe9gwZl_BoheKDlo)
+SPIFFE(Secure Production Identity Framework For Everyone ソフトウェアを安全に識別するための標準仕様)を使ったAttestationには興味あり
+
+* [Confidential Consortium Framework: Secure Multiparty Applications with Confidentiality, Integrity, and High Availability [VLDB23]](https://github.com/microsoft/CCF/blob/main/CCF-PAPER-VLDB-2023.pdf)
+MicrosoftのプロジェクトCCF (Confidential Consortium Framework)
+Github  https://github.com/microsoft/CCF
+
+* [Putting a Padlock on Lambda--Integrating vTPMs into AWS Firecracker [arXiv23] (https://arxiv.org/pdf/2310.03522.pdf)
+vTPMをAWS Firecrackerに入れる話は興味深い。
+
+* [Unikernels Motivations, Benefits and Issues: A Multivocal Literature Review [ESAAM 2023]](https://dl.acm.org/doi/pdf/10.1145/3624486.3624492)
+Unikernelは興味があるけど手が出せていない。
+サーベイ的な論文で興味あり。
+
+* [Unikernels Motivations, Benefits and Issues: A Multivocal Literature Review [ESAAM 2023]](https://dl.acm.org/doi/pdf/10.1145/3624486.3624492)
+Unikernelは興味があるけど手が出せていない。
+サーベイ的な論文で興味あり。
+
+* [DRoT: A Decentralised Root of Trust for Trusted Networks [Information and Communications Security, ICICS 2023]](https://link.springer.com/chapter/10.1007/978-981-99-7356-9_40)
+非中央集権型Root of Trustに興味あり。
+Distributed（分散）はリソースを中心に考えるもの。
+負荷軽減、耐障害など。
+Decentralized（非中央集権）は管理を中心にかんがえるもの。分権、匿名性など。
+
+* [FPGA/AI-Powered Data Security for IoT Edge Computing Platforms: A Survey and Open Issues [ICIT 2023: Intelligence of Things: Technologies and Applications]](https://link.springer.com/chapter/10.1007/978-3-031-46573-4_1)
+FPGAのIoT利用的な論文。
+
+* [Design of a Secure Firmware Over-The-Air for Internet of Things System [ICIT 2023: Intelligence of Things: Technologies and Applications]](https://link.springer.com/chapter/10.1007/978-3-031-46749-3_30)
+IoTのファームウェアアップデート論文
+
+* [A Quantum Computer Trusted Execution Environment,[IEEE Computer Architecture Letters 2023]](https://ieeexplore.ieee.org/abstract/document/10288020)
+量子コンピュータのTEE
+ここまでTEEがきたか？
+Yale UniversityのJakub Szefer先生だがらTEEは専門ですね。
+
+
+#### 2023/10/22
 
 * [Remote attestation of confidential VMs using ephemeral vTPMs [ACSAC2023]](https://mars-research.github.io/doc/2023-acsac-svsm-vtpm.pdf)
 ephemeral vTPMってAMD SEVのecure VM service module (SVSM)を使うらしい。
