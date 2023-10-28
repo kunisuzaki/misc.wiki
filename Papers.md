@@ -35,6 +35,20 @@ IoTのファームウェアアップデート論文
 ここまでTEEがきたか？
 Yale UniversityのJakub Szefer先生だがらTEEは専門ですね。
 
+* [Implementing CRYSTALS Kyber and Dilithium in Intel SGX Secure Enclaves [IEEE International Conference on Cryptography, Informatics, and Cybersecurity (ICoCICs2023)]](https://ieeexplore.ieee.org/abstract/document/10277539)
+NIST NIST Post-Quantum Cryptography (PQC) のCRYSTALSをIntel SGXで実装する話
+
+* [Crystalor: Persistent Memory Encryption Mechanism with Optimized Metadata Structure and Fast Crash Recovery [Cryptology ePrint Archive 2023]](https://eprint.iacr.org/2023/1630.pdf)
+東北大の上野先生論文。Intel SGXやAMD SEVのメモリ暗号比較あり。
+Cache-RandomizationのSCARF [USENIX Sec 23]を連想
+
+* [SecV: Secure Code Partitioning via Multi-Language Secure Values [Middleware ’23]](https://arxiv.org/pdf/2310.15582.pdf)
+SGXでコードパーティションする話。
+
+* [The K2 Architecture for Trustworthy Hardware Security Modules [1st Workshop on Kernel Isolation, Safety and Verification]](https://dl.acm.org/doi/pdf/10.1145/3625275.3625402)
+SOSP23で併設されたワークショップ。
+https://kisv-workshop.github.io/program/
+Hardware security modules (HSMs)であるK2アーキテクチャの提案。
 
 #### 2023/10/22
 
