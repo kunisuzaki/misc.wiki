@@ -1,3 +1,57 @@
+#### 2023/11/05
+
+* [Authentication and Authorization of IoT Edge Devices Using Artificial Intelligence [IFIP IoT 2023: Internet of Things. Advances in Information and Communication Technology]](https://link.springer.com/chapter/10.1007/978-3-031-45878-1_32)
+AIを活用してエッジ デバイスの認証と認可の課題に対処する新しいアプローチ。
+Abstractで内容が分からない。
+
+* [iLeakage: Browser-based Timerless Speculative Execution Attacks on Apple Devices [CCS2023]](https://yuval.yarom.org/pdfs/KimSGY23.pdf)
+Appleシリコンでの投機的実行の脆弱性。
+AシリーズからMシリーズまでキャッシュを比較した表が教務深い。
+AppleシリコンのAシリーズからMシリーズまでセキュリティ機能比較表がAppleから出ている。
+[Apple SoCのセキュリティ](https://support.apple.com/ja-jp/guide/security/sec87716a080/web)
+CPUでセキュリティ機能が充実している。
+カーネル整合性保護、
+高速許可制限、
+システムコプロセッサ整合性保護、
+ポインタ認証コード、
+ページ保護レイヤー。
+参考文献に
+SGXで投機実行の脆弱性を防ぐHyperspace[IEEE S&P 18]が上がっている。
+Racing in Hyperspace: Closing Hyper-Threading Side Channels on SGX with Contrived Data Races
+これはSpectre/Meltdown以前の論文だが、予想していたような論文。
+
+* [Proving the Absence of Microarchitectural Timing Channels [arXiv23]](https://arxiv.org/pdf/2310.17046.pdf)
+SpectreのようなCPUのマイクロアーキテクチャ脆弱性に対して、OS (SeL4)で提供するtime protectionの論文。
+time protectionオリジナルは
+Time Protection: the Missing OS Abstraction [EuroSys19]
+
+* [CHERIoT: Complete Memory Safety for Embedded Devices [IEEE/ACM MICRO23]](https://cheriot.org/papers/2023-micro-cheriot-uarch.pdf)
+fine-grained software compartmentalization に惹かれる。
+CHERI-RTOSはMicrosoftのgithubにある！
+https://github.com/Microsoft/CHERIoT-RTOS
+
+* [Hardware-Assisted Static and Runtime Attestation for Cloud Deployments [IEEE Transactions on Cloud Computing, 2023]](https://ieeexplore.ieee.org/abstract/document/10294292)
+IntelのControl-flow Enforcement Technology (CET)を使ったRuntime AttestationとSGXベースのStatic Attestationは興味深い。
+
+* [Data Processing Unit's Entry into Confidential Computing [HASP 23]](https://dl.acm.org/doi/abs/10.1145/3623652.3623670)
+PCI SIGの
+TDISP (TEE Device Interface Security Protocol)
+https://pcisig.com/trusted-execution-environments-tees-and-responsibilities-secure-device
+にある
+TEEと外部のCPUであるData Processing Unit (DPU、例: SmartNIC,FPGA,GPU)との連携の話
+
+* [Plug Your Volt: Protecting Intel Processors against Dynamic Voltage Frequency Scaling based Fault Attacks [ePrint Archive 23]](https://eprint.iacr.org/2023/1679.pdf)
+TEEで電力制御への攻撃については
+Intle SGXの Hertzbleed [USENIX Sec22], Minefield[USENIX Sec22],PLATYPUS[SP20],Plundervolt[SP20],V0LTpwn[Sec20],CLKSCREW[Sec17]、
+AMD SEVのPWRLEAK [DIMVA23]、
+Arm TrustZoneのVoltJockey[CCS19]
+
+* [Cryonics: Trustworthy Function-as-a-Service using Snapshot-based Enclaves [SoCC23]](https://dl.acm.org/doi/abs/10.1145/3620678.3624789)
+SGXのボトルネックについてまとまっている論文。
+
+* [KVSEV: A Secure In-Memory Key-Value Store with Secure Encrypted Virtualization [SoCC23]](https://dl.acm.org/doi/abs/10.1145/3620678.3624658)
+AMD SEVのメモリに対するActive DRAM Corruption (ADC) Attackに対する対策のKVSEV
+
 #### 2023/10/29
 
 * [Attesting AMD SEV-SNP Virtual Machines with SPIRE [ACM Latin-American Symposium on Dependable Computing (LADC23)]](https://dl.acm.org/doi/pdf/10.1145/3615366.3615419?casa_token=aP-oQ_lSD08AAAAA:InFwhyVvjR9bUKw9pJTXZQVtnwLaF6mEy1SucNjldHnQt-ZPdyapIJaU7466EQmNe9gwZl_BoheKDlo)
