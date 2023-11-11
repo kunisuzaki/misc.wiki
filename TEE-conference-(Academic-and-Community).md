@@ -18,11 +18,11 @@ https://www.haspworkshop.org/
 - Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
 
-- FOSDEM2023 Confidential Computing devroom (2023/Feb/4,5)
-https://fosdem.org/2023/schedule/track/confidential_computing/
+- FOSDEM2023 Confidential Computing devroom (2024/Feb/3,4)
+https://falder.org/fosdem24-cfp (Submission deadline: December 1st 2023)
 
 - OC3: Open Confidential Computing Conference (2024/March/13)
-https://www.oc3.dev/
+https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 
 # Past Academic Coference
 -  HOST https://www.computer.org/csdl/proceedings/1001776
@@ -69,6 +69,7 @@ https://www.oc3.dev/
 * 1st SysTEX 2016 with Middleware16 https://dl.acm.org/doi/proceedings/10.1145/3007788
 
 # Past Community Coference
+* FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
 * FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5 https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
 * FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6 https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
 <br>
