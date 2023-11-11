@@ -6,13 +6,14 @@ http://www.hostsymposium.org/host2023/index2023.php
 - Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2023/Dec/13-15)
 https://www.asianhost.org/2023/
 
--  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2022
-https://seed22.engr.uconn.edu/
+-  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2024, January 29-30
+https://seed-symposium.org/2024/
 
--  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2023
+-  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2023, October 29
 https://www.haspworkshop.org/
 
-- 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) https://systex.cs.fau.de/systex23/index.html
+- 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) 
+https://systex.cs.fau.de/systex23/index.html
  
 # Community Coference
 - Confidential Computing Summit (2023/June/9)
