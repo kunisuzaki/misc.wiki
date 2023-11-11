@@ -15,6 +15,11 @@ https://www.haspworkshop.org/
 - 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) 
 https://systex.cs.fau.de/systex23/index.html
  
+- Zero Trust Hardware Architectures Workshop (ZTHA) 2023 (2023/November/2) In person workshop
+https://zerotrustworkshopiccad.github.io/
+Co-located with 2023 [International Conference on Computer-Aided Design (ICCAD)](https://iccad.com/)
+
+
 # Community Coference
 - Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
@@ -68,6 +73,9 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 * 3rd SysTEX 2018 with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
 * 2nd SysTEX 2017 with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
 * 1st SysTEX 2016 with Middleware16 https://dl.acm.org/doi/proceedings/10.1145/3007788
+
+* 2nd ZTHA 2023 with ICCAD23 In person workshop https://zerotrustworkshopiccad.github.io/
+* 1st ZTHA 2022 with ICCAD22 Virtual Workshop https://zerotrustworkshopiccad.github.io/ztha2022/program.html
 
 # Past Community Coference
 * FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
