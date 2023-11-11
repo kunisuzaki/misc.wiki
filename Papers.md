@@ -1,5 +1,82 @@
 #### 2023/11/05
 
+* [Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing [Zero Trust Hardware Architectures Workshop (ZTHA) 2023](https://zerotrustworkshopiccad.github.io/file/ZTHA_2023_Cammarota.pdf)
+Intel HERACLESは
+Homomorphic Encryption Revolutionary Accelerator
+のプロジェクト。CCS22のワークショップCCSW'22での発表された[論文](https://dl.acm.org/doi/pdf/10.1145/3560810.3565290)
+
+* [From CPUs to Peripherals: The Next Frontier of Confidential Computing, Shweta Shinde (ETH Zurich) [Zero Trust Hardware Architectures Workshop (ZTHA) 2023]](https://zerotrustworkshopiccad.github.io/file/ZTHA_2023_Shinde.pdf)
+ETHでArm のCCA(Confidential Computing Architecure)の研究をしている！Shweta Shinde (ETH Zurich)のチームは
+USENIX Sec24でも
+ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture
+(Supraja Sridhara, Andrin Bertschi, Benedict Schlüter, Mark Kuhne, Fabio Aliberti, Shweta Shinde)
+でArm CCAの発表があるらしい。
+
+* [SPDM: Securing the Links between Host and Devices, Guerney Hunt (IBM Research)[Zero Trust Hardware Architectures Workshop (ZTHA) 2023](https://zerotrustworkshopiccad.github.io/file/ZTHA_2023_Hunt.pdf)
+DMTF: Distributed Management Task Forceで策定が進む
+Security Protocols and Data Models (SPDM) 
+の発表。USENIX Sec 23でも
+Formal Analysis of {SPDM}: Security Protocol and Data Model version 1.2 [USENIX Sec23]
+https://www.usenix.org/system/files/usenixsecurity23-cremers-spdm.pdf
+の論文あり。
+Securing hard drives with the Security Protocol and Data Model (SPDM) [IEEE I ISVLSI 22]
+ではデモ公開
+https://github.com/rcaalves/spdm-hd-demo
+
+* [Secure System Firmware and Architecture [Zero Trust Hardware Architectures Workshop (ZTHA) 2023]](https://zerotrustworkshopiccad.github.io/ztha2022/file/ZTHA22-Takken-Slides.pdf)
+OpenBMCの話。
+BMC TPMとPCH TPM
+の２つのTPMがあるアーキテクチャが気になる。
+BMC: Baseboard Management Controller
+PCH: Platform Control Hub
+
+* [LucidiTEE: Scalable Policy-Based Multiparty Computation with Fairness [International Conference on Cryptology and Network Security, CANS 23]](https://link.springer.com/chapter/10.1007/978-981-99-7563-1_16)
+enclave-ledgerである
+Ekiden (EuroS &P’19) とFastKitten (Sec’19) 
+を基にする
+hybridized TEE-blockchain systems
+
+* [Lark: Verified Cross-Domain Access Control for Trusted Execution Environments [ISSRE23]](https://csdl-downloads.ieeecomputer.org/proceedings/issre/2023/1594/00/159400a160.pdf?Expires=1699695370&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2lzc3JlLzIwMjMvMTU5NC8wMC8xNTk0MDBhMTYwLnBkZiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTY5OTY5NTM3MH19fV19&Signature=gmw1Q4o3kodG7V0pQZnIjX1caSsltNbby~kAAUukie2ZIMmIVgZoMbP3p4q0HhxkRw1selm1iyyx5bB5tIAl-oJEBl1O94BhO0TAQNgU4AyU7pOg38-~Hfr5EK4QQPrtmUFh8muNG0RwBm3-ex5CnDJov3IHxLLV9duzKd-QY1RmSlbPxIaBePkfTSAORO2EkC5gKrVXSd6h-J41R4tgRYPP5MGtWXgzQJYlzUDsMcPkG~hwJiVqrCnWjSMTRTluO8yO1DEJF2GJx-OHkXjml8GgJtyHzkkuBcpP~IZIzCZsZTkCTo4980Z~QI8qL-yBKOfS6PaDwP28xED1~XJ13g__&Key-Pair-Id=K12PMWTCQBDMDT)
+ArmのURN, UWN, PRN, PWNで16通りの管理。
+Privileged Read Never (PRN), 
+Unprivileged Read Never (URN), 
+Privileged Write Never (PWN), 
+Unprivileged Write Never (UWN)
+
+* [Mind Your Enclave Pointers! Detecting Privacy Leaks for SGX Apps via Sparse Taint Analysis [ISSRE23]](https://csdl-downloads.ieeecomputer.org/proceedings/issre/2023/1594/00/159400a024.pdf?Expires=1699695729&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2lzc3JlLzIwMjMvMTU5NC8wMC8xNTk0MDBhMDI0LnBkZiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTY5OTY5NTcyOX19fV19&Signature=HppnC58F9oAF4LImtFEEdorBtbmvtJ9eiZopj8~-YbE~Nz38P~E1MrMfp2z5WjM4nFTHNj6fz-V6TYFKC9TsC-12KnPLvjV2DGb4IMdG1G~eJqvptp1WNzxoTQZURCQyPtuckzY7Zz5tOpRb2-EE5TJiwAtU25hX30u3ardILPzvWkMlo1W2p5r-fwBwU82TLmygw5WpChhzh8Mlu4Ha682FtVII7mYM0j0EhbhH9Q-pgRAd4QR9LDhwEE2gVLYrSdgs9PIqTjqRSJ7ffeIJFFltL6XCQON~C0l-7geMkMrXO5mkM8W3po7itW-Mhmekj9QxU7X9ASHacVdhNbOlYQ__&Key-Pair-Id=K12PMWTCQBDMDT)
+SGX Enclaveのポンター脆弱性を見つける
+STELLAプロジェクトのGithub
+https://github.com/Artisan-Lab/STELLA
+ 80のSGXアプリの脆弱性を見つけた。
+
+* [SAPPX: Securing COTS Binaries with Automatic Program Partitioning for Intel SGX [ISSRE23]](https://csdl-downloads.ieeecomputer.org/proceedings/issre/2023/1594/00/159400a148.pdf?Expires=1699696185&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2lzc3JlLzIwMjMvMTU5NC8wMC8xNTk0MDBhMTQ4LnBkZiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTY5OTY5NjE4NX19fV19&Signature=RnGF7SNMc7qVoc2NS7~kTbS1s9fywIraeTDrulfOiJK3H3PXW77c1YBRjZtkWqhUQ7Pp2jtkkK5p28rmpHjrrpVUgAbiBkpmiH0Q9MXhFb-tbLEOvQNogxFjS6SWDwqL49ko742LbPmknzttlBuaLbH-TxMkgKiDMA4Fkkvb1tWEfvUkdOvXJJg01zL4f7eIFyBBjZtQDDNTNKPIjAy-hu74N8kIQtr8eFY-Cp0WPpDONtji6COBpW2RbH6EuVncC92ZIkfEHDAOzfiBGAFwqifv1T0~xIqosUHzrow~63VFrY6DipIBE26NgO8509bzbi3vV0TdqfH3~MSm~9mp4Q__&Key-Pair-Id=K12PMWTCQBDMDT)
+SGXアプリのAutomatic Program Partitioningに惹かれる。 
+
+* [Analyzing and Improving the Security of Trusted Execution Environments [Ph.D Thesis, TECHNISCHE UNIVERSITÄT MÜNCHEN]](https://mediatum.ub.tum.de/doc/1703082/document.pdf)
+ミュンヘン工科大学のTEEのセキュリティ解析の博士論文
+Publication章で採択論文に苦労が滲む
+EuroSEC18,
+CODASPY19,
+WETICE19,
+WOOT21,
+CLOUD 22
+
+* [Accelerating Extra Dimensional Page Walks for Confidential Computing [MICRO 23]](https://ipads.se.sjtu.edu.cn/_media/publications/micro23-du-preprint.pdf)
+上海交通大学Haibo Chen & Yubin Xianグループ。
+RISC-VでTEEのメモリ管理としてHPMP (Hybrid Physical Memory Protection)を提案。
+TEEとしてはPenglaiを使う
+https://penglai-enclave.systems/
+
+* [A Systematic Look at Ciphertext Side Channels on AMD SEV-SNP [IEEE SP 22]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9833768)
+TEEで使われているハードウェアメモリ暗号化の脆弱性。
+Context Switch時のレジスタに残る。
+Proof Conceptのgithub https://github.com/UzL-ITS/sev-ciphertext-side-channels/
+基になった論文は
+CIPHERLEAKS: breaking constant-time cryptography on AMD SEV via the ciphertext side channel [USENIX Sec 21]
+[https://usenix.org/conference/usenixsecurity21/presentation/li-mengyuan](https://t.co/V6sbgeV99g)
+
+#### 2023/11/05
+
 * [Authentication and Authorization of IoT Edge Devices Using Artificial Intelligence [IFIP IoT 2023: Internet of Things. Advances in Information and Communication Technology]](https://link.springer.com/chapter/10.1007/978-3-031-45878-1_32)
 AIを活用してエッジ デバイスの認証と認可の課題に対処する新しいアプローチ。
 Abstractで内容が分からない。
