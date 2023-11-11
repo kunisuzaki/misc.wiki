@@ -1,4 +1,4 @@
-#### 2023/11/05
+#### 2023/11/11
 
 * [Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing [Zero Trust Hardware Architectures Workshop (ZTHA) 2023](https://zerotrustworkshopiccad.github.io/file/ZTHA_2023_Cammarota.pdf)
 Intel HERACLESは
@@ -74,6 +74,18 @@ Proof Conceptのgithub https://github.com/UzL-ITS/sev-ciphertext-side-channels/
 基になった論文は
 CIPHERLEAKS: breaking constant-time cryptography on AMD SEV via the ciphertext side channel [USENIX Sec 21]
 [https://usenix.org/conference/usenixsecurity21/presentation/li-mengyuan](https://t.co/V6sbgeV99g)
+
+* [Formal Mechanised Semantics of CHERI C: Capabilities, Undefined Behaviour, and Provenance [ASPLOS24]](https://www.cl.cam.ac.uk/~pes20/asplos24spring-paper110.pdf)
+ASPLOS24の論文！
+CHERI (Capability Hardware Enhanced RISC Instructions)のCコンパイラ論文。
+ベースは
+cerberus C https://github.com/rems-project/cerberus
+
+* [SinClave: Hardware-assisted Singletons for TEEs [Middleware 23]](https://arxiv.org/pdf/2311.02697.pdf)
+Remote Attestaion bypass攻撃に対するSinClave
+
+* [SoK: Security Below the OS – A Security Analysis of UEFI [arXiv23]](https://arxiv.org/pdf/2311.03809.pdf)
+UEFIのセキュリティ解析
 
 #### 2023/11/05
 
