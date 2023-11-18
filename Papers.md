@@ -1,3 +1,21 @@
+#### 2023/11/18
+
+* [Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors [SC2023 Workshop](https://dl.acm.org/doi/pdf/10.1145/3624062.3624267)
+SC(Super Computing)のワークショップでのSGXパフォーマンスの論文。
+松尾先生が共著者のがびっくり。
+
+* [Managing Large Enclaves in a Data Center [arXiv23]](https://arxiv.org/pdf/2311.06991.pdf)
+Intel Xeon Scalable ProcessorのSGXで大規模メモリを使う想定のLive Migrationの”OptMig”の提案
+
+* [Triad: Trusted Timestamps in Untrusted Environments [arXiv23]](https://arxiv.org/pdf/2311.06156.pdf)
+TU-DresdenのChristof Fetzer 先生の研究室。
+TEEのタイムスタンプはIETF RATS(Remote ATtestation procedureS)でもアーキテクチャでも議論がある重要なテーマ。
+
+* [A Last-Level Defense for Application Integrity and Confidentiality [ACM UCC(Conference on Utility and Cloud Computing) ’23]](https://arxiv.org/pdf/2311.06154.pdf)
+TEEに対するSybil, Fork, Rollback Attackの耐性。
+TU-DresdenのChristof Fetzer 先生の研究室。
+
+
 #### 2023/11/11
 
 * [Unlocking the future: Intel HERACLES and The Dawn of Encrypted Computing [Zero Trust Hardware Architectures Workshop (ZTHA) 2023](https://zerotrustworkshopiccad.github.io/file/ZTHA_2023_Cammarota.pdf)
