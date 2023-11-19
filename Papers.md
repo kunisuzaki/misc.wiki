@@ -1,6 +1,6 @@
 #### 2023/11/18
 
-* [Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors [SC2023 Workshop](https://dl.acm.org/doi/pdf/10.1145/3624062.3624267)
+* [Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors [SC2023 Workshop]](https://dl.acm.org/doi/pdf/10.1145/3624062.3624267)
 SC(Super Computing)のワークショップでのSGXパフォーマンスの論文。
 松尾先生が共著者のがびっくり。
 
