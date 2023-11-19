@@ -15,6 +15,15 @@ TEEのタイムスタンプはIETF RATS(Remote ATtestation procedureS)でもア�
 TEEに対するSybil, Fork, Rollback Attackの耐性。
 TU-DresdenのChristof Fetzer 先生の研究室。
 
+* [Formally Verified Remote Attestation Protocols with Strong Authentication [Linköping University, Master thesis 2023]](https://www.diva-portal.org/smash/get/diva2:1811351/FULLTEXT01.pdf)
+Background and Related Workが参考になりそう。
+
+* [Hardware Hardened Sandbox Enclaves for Trusted Serverless Computing [ACM Trans. Arch. Code Optim 2023]](https://dl.acm.org/doi/pdf/10.1145/3632954)
+KAISTの論文。
+Cloisterと呼ぶtrusted serverless computingの提案。
+
+* [Veto: Prohibit Outdated Edge System Software from Booting [ICISSP 2023]](https://www.scitepress.org/Papers/2023/116277/116277.pdf)
+Arm TrustZoneベースのRemote Attestationの起動制御。
 
 #### 2023/11/11
 
