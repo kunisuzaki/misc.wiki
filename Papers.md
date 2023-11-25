@@ -72,8 +72,7 @@ Arm AArch64でPrivileged Access Never (PAN) とload/store unprivileged (LSU) ins
 
 * [Capacity: Cryptographically-Enforced In-Process Capabilities for Modern ARM Architectures [CCS 2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3623079)
 X86のpage-based memory isolationであるProtection Keys for Userspace (PKU)
-に対して
-Pointer Authentication (PA)とMemory Tagging Extension (MTE)の活用
+に対してArm Pointer Authentication (PA)とMemory Tagging Extension (MTE)の活用
 
 #### 2023/11/18
 
