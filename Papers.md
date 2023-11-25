@@ -1,3 +1,80 @@
+#### 2023/11/26
+
+* [SSdetector: Secure and Manageable Host-based IDS with SGX and SMM [TRUSTCOM2023]](https://www.ksl.ci.kyutech.ac.jp/papers/2023/koga-trustcom2023.pdf)
+SGXとSMMを使ったホストベースIDSの実装。
+BIOS/EFIを変更するのは大変なのでSGX対応のVM(QEMU or KVM)で実装。SGXはCoreシリーズのSGXが対象。
+九工大の光来先生の研究室。
+
+* [Formal Specification and Verification of Architecturally-defined Attestation Mechanisms in Arm CCA and Intel TDX [Reseach Gate 2023]](https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/375592777_Formal_Specification_and_Verification_of_Architecturally-defined_Attestation_Mechanisms_in_Arm_CCA_and_Intel_TDX/links/6550e5f0b86a1d521bd82b7c/Formal-Specification-and-Verification-of-Architecturally-defined-Attestation-Mechanisms-in-Arm-CCA-and-Intel-TDX.pdf)
+論文のフォーマットからIEEE Accessぽい。
+同じ著者がIETFで講演資料を出しています。
+https://datatracker.ietf.org/meeting/118/materials/slides-118-rats-formal-specification-of-attestation-in-confidential-computing-01
+
+* [SEmigrate: Optimizing Data Protection with VM Introspection [IEEE Pacific Rim International Symposium on Dependable Computing (PRDC 2023)]](https://www.ksl.ci.kyutech.ac.jp/papers/2023/horio-prdc2023.pdf)
+メモリ暗号化されたVMのマイグレーション。
+すべてをメモリ暗号化するではなく、機密情報を含む所のみがポイントかな。九工大の光来先生の研究室。
+
+* [LightEMU: Hardware Assisted Fuzzing of Trusted Applications [arXiv 2023]](https://arxiv.org/pdf/2311.09532.pdf)
+Cortex-A TrustZoneで実行されるTA(Trusted Application)のバグを検出するためにARM CoreSight と組み合わせたFuzz ツール。
+ARM CoreSight を使った類似研究
+CROWBAR: Natively Fuzzing Trusted Applications Using ARM CoreSight [Journal of Hardware and Systems Security 2023]
+
+* [SecureQNN: Introducing a Privacy-Preserving Framework for QNNs at the Deep Edge [DSAI 2023: Data Science and Artificial Intelligence]](https://link.springer.com/chapter/10.1007/978-981-99-7969-1_1)
+Sandro Pinto研究室。
+論文が読めないがCortex-MのTrustZoneを使うらしい。
+
+* [A Large-Scale Study on the Prevalence and Usage of TEE-based Features on Android [arXiv23]](https://arxiv.org/pdf/2311.10511.pdf)
+AndroidでのTEE(Cortex-A TrustZone)活用に関する調査論文。
+APIとしては
+KeyStore, 
+Digital Rights Management, 
+Biometrics, 
+Protected Confirmation
+
+* [Design Rationale for Symbiotically Secure Key Management Systems in IoT and Beyond [ICISSP, 2023]](https://www.scitepress.org/Papers/2023/117269/117269.pdf)
+TrustZoneの脆弱性調査がよい。
+Trust Dies in Darkness: Shedding Light on Samsung’s TrustZone Keymaster Design [USENIX Sec 22]
+
+* [GraphOS: Towards Oblivious Graph Processing [VLDB 23]](https://seclab.cs.hm.edu/assets/pdf/th-components-2023.pdf)
+SGXベースのグラフ処理システム
+
+* [A Comprehensive Trusted Runtime for WebAssembly with Intel SGX [IEEE Transactions on Dependable and Secure Computing 2023]](https://www.computer.org/csdl/journal/tq/5555/01/10323228/1SewYRI4Rd6)
+Intel SGXが使えるWebAssembly (Wasm)には惹かれる
+
+* [A Comparison Study of the Compatibility Approaches for SGX Enclaves [IEEE 32nd Asian Test Symposium (ATS), 2023]](https://csdl-downloads.ieeecomputer.org/proceedings/ats/2023/0310/00/10317965.pdf?Expires=1700950918&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jc2RsLWRvd25sb2Fkcy5pZWVlY29tcHV0ZXIub3JnL3Byb2NlZWRpbmdzL2F0cy8yMDIzLzAzMTAvMDAvMTAzMTc5NjUucGRmIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzAwOTUwOTE4fX19XX0_&Signature=N26m31NiEKIW5egxQnzLYuVIOJJlrxgwHC0zoSKTLjUGdPr3u8Qi-q1jTHJc6mcp-HLdEvXCBkuVhIztyOFIRPgWygcW68olXgLjaqvGqI-2WNBsiI3QtdJLB8L5-LcQq60fsILtXaqAshneuFkZMy-QNyiYqG5BPnSI5re5CKZE3f2CWDKQLWloj3EV0gYQZTRU6Ssbr1DA~eKIyEdTYpbacUZPYtG4OpqVcbaD8hW1nh~l8ds9-OSChKKDbrlivpP1b4y74vxqjRpJHtm9DehK~zN1JPwT7rAIWS1Fy3Bf7bna1uSP~zZ8OVdOp6ncMVQYamqeHb9xDFTAMVZPFw__&Key-Pair-Id=K12PMWTCQBDMDT)
+クラウドで使うSGXの問題を取り上げて面白そう。
+Shared Enclave memory,
+Context switch overhead
+
+* [There Is Always a Way Out! Destruction-Resistant Key Management: Formal Definition and Practical Instantiation [Cryptology ePrint Archive, 2023]](https://eprint.iacr.org/2023/1785.pdf)
+SGXのRoot Provisioning Key (PRK)の管理法の話は興味深い。
+
+* [SymGX: Detecting Cross-boundary Pointer Vulnerabilities of SGX Applications via Static Symbolic Execution [CCS 23]](https://dl.acm.org/doi/abs/10.1145/3576915.3623213)
+SGXのクロスバウンダリーポインター脆弱性を見つけるGlobal State Transition Graph with Context Aware Pointers (GSTG-CAP)の提案
+
+* [Remote attestation of confidential VMs using ephemeral vTPMs [ACSAC2023]](https://research.ibm.com/publications/remote-attestation-of-confidential-vms-using-ephemeral-vtpms)
+IBMのHPから。
+クラウドTEE(Intel SGX, TDX, AMD SEV))でのRemote Attestationにステートレスな一時的な vTPMを使う話。
+
+* [SHERLOC: Secure and Holistic Control-Flow Violation Detection on Embedded Systems [CCS2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3623077)
+Arm Cortex-M TrustZoneでの実現する制御フロー違反の検出システム
+
+
+* [Secure and Timely GPU Execution in Cyber-physical Systems [CCS 2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3623197)
+TEEから使えるGPUの開発。AvaGPU。
+実装はJetson AGX Orin platformなのでArm Cortex-AのTrustZoneかな。
+
+* [PANIC: PAN-assisted Intra-process Memory Isolation on ARM [CCS 2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3623206)
+Arm AArch64でPrivileged Access Never (PAN) とload/store unprivileged (LSU) instructions を使ったメモリ隔離技術
+
+* [Whole-Program Control-Flow Path Attestation [CCS 2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3616687)
+制御フローのアテステーション
+
+* [Capacity: Cryptographically-Enforced In-Process Capabilities for Modern ARM Architectures [CCS 2023]](https://dl.acm.org/doi/abs/10.1145/3576915.3623079)
+X86のpage-based memory isolationであるProtection Keys for Userspace (PKU)
+に対して
+Pointer Authentication (PA)とMemory Tagging Extension (MTE)の活用
+
 #### 2023/11/18
 
 * [Analyzing the Performance Impact of HPC Workloads with Gramine+SGX on 3rd Generation Xeon Scalable Processors [SC2023 Workshop]](https://dl.acm.org/doi/pdf/10.1145/3624062.3624267)
