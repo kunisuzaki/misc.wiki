@@ -1,7 +1,7 @@
 # Academic Coference
 
--  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/???)
-http://www.hostsymposium.org/host2023/index2023.php
+-  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/6-9)
+http://www.hostsymposium.org/
 
 - Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2023/Dec/13-15)
 https://www.asianhost.org/2023/
