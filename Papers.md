@@ -1,3 +1,47 @@
+#### 2023/12/02
+
+* [Remote Attestation of IoT Devices using Physically Unclonable Functions: Recent Advancements and Open Research Challenges [CPSIoTSec '23]](https://dl.acm.org/doi/pdf/10.1145/3605758.3623502)
+CCS23併設のワークショップ。
+PUFを使ったリモートアテステーションのサーベイ。
+
+* [Compliance with Industrial Security Standards by Implementing Remote Attestation [2023]](https://opendata.uni-halle.de/bitstream/1981185920/113593/1/04_KommA2023_V2-2_Kohnhaeuser%20et%20al..pdf)
+Remote Attestationをセキュリティ標準(IEC 62443, NERC CIP, NIST SP 800, ISO/IEC 27002, PCI DSS)との関係を示して興味深い。
+ただし、それぞれの記述は短い。
+大学の出版？
+
+* [Trust in Lightweight Virtual Machines: Integrating TPMs into Firecracker [Master’s thesis,UNIVERSITY OF GOTHENBURG 2023]](https://odr.chalmers.se/server/api/core/bitstreams/3edd7165-576a-4bf9-83b3-c306f921116b/content)
+クラウドで使うVMでTPMベースのRemote Attestationについてまとめられている。TEEもあり。
+
+* [SGX-Step: An Open-Source Framework for Precise Dissection and Practical Exploitation of Intel SGX Enclaves [ACSAC2023]](https://www.acsac.org/2023/program/artifacts_competition/SGX-Step-final.pdf)
+ Jo Van Bulck氏の論文。
+Intel SGXのサイドチャネル攻撃研究を促進するフレームワークであるSGX-Stepについて。
+https://github.com/jovanbulck/sgx-step
+
+* [[Formal verification of software-only mechanisms for live migration of SGX enclaves [International Journal of Information and Computer Security  Vol. 22, No. 2, 2023]](https://www.inderscienceonline.com/doi/pdf/10.1504/IJICS.2023.134965)
+SGXエンクレーブのライブマイグレーションの形式検証。
+検証ツールにSPIN, PROMELAを使用
+
+* [Connectivity Standards Alliance Matter: State of the art and opportunities [Internet of Things Volume 25, 2024]](https://www.sciencedirect.com/science/article/pii/S2542660523003281)
+Matterプロトコルの現状
+
+* [Trustworthy confidential virtual machines for the masses [Middleware '23]](https://dl.acm.org/doi/pdf/10.1145/3590140.3629124)
+AMD’s SEV Secure Nested Paging (SEV-SNP)ベースのVMで
+1.プロバイダーによる改ざんを許可しない、2. ユーザーが整合性を検証できる、Revelioの提案
+
+* [Ontologising Trustworthy in the Telecommunications Domain [arVix23]](https://arxiv.org/pdf/2311.15839.pdf)
+ETSI Network Function Virtualisation (NFV) と
+5G（第5世代移動通信）における無線アクセスネットワークOpen Radio Access Network (O-RAN) 
+でのTrustについて。
+Attestationが深く関係する
+
+* [Microarchitectural Security of AWS Firecracker VMM for Serverless Cloud Platforms [arXiv23]](https://arxiv.org/pdf/2311.15999.pdf)
+Spectre や MDS attacks に対してFirecrackerによる隔離
+
+* [Building a Lightweight Trusted Execution Environment for Arm GPUs [IEEE Transactions on Dependable and Secure Computing 2023]](https://www.computer.org/csdl/journal/tq/5555/01/10330747/1SrOAPZxXfa)
+Arm Fixed Virtual Platforms (FVP)を活用したGPU+TEEについて。
+TF-A (Trusted Firmware)でも解説あり。
+https://trustedfirmware-a.readthedocs.io/en/latest/plat/arm/fvp/index.html
+
 #### 2023/11/26
 
 * [SSdetector: Secure and Manageable Host-based IDS with SGX and SMM [TRUSTCOM2023]](https://www.ksl.ci.kyutech.ac.jp/papers/2023/koga-trustcom2023.pdf)
