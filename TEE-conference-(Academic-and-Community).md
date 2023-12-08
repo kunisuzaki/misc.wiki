@@ -19,6 +19,8 @@ https://systex.cs.fau.de/systex23/index.html
 https://zerotrustworkshopiccad.github.io/
 Co-located with 2023 [International Conference on Computer-Aided Design (ICCAD)](https://iccad.com/)
 
+- 3rd Program Analysis and Verification on Trusted Platforms (PAVeTrust) Workshop with ACSAC 2023
+https://www.acsac.org/2023/workshops/pavetrust/PAVeTrust2023-program.pdf
 
 # Community Coference
 - Confidential Computing Summit (2023/June/9)
@@ -76,6 +78,9 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 
 * 2nd ZTHA 2023 with ICCAD23 In person workshop https://zerotrustworkshopiccad.github.io/
 * 1st ZTHA 2022 with ICCAD22 Virtual Workshop https://zerotrustworkshopiccad.github.io/ztha2022/program.html
+
+* 2nd PAVeTrust 2022 with ACSAC https://www.acsac.org/2022/workshops/pavetrust/PAVeTrust2022-program.pdf
+* 1st PAVeTrust 2022 with ACSAC https://www.acsac.org/2021/workshops/pavetrust/PAVeTrust-Program.pdf
 
 # Past Community Coference
 * FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
