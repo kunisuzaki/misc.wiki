@@ -75,12 +75,15 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 * 3rd SysTEX 2018 with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
 * 2nd SysTEX 2017 with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
 * 1st SysTEX 2016 with Middleware16 https://dl.acm.org/doi/proceedings/10.1145/3007788
+<br>
 
 * 2nd ZTHA 2023 with ICCAD23 In person workshop https://zerotrustworkshopiccad.github.io/
 * 1st ZTHA 2022 with ICCAD22 Virtual Workshop https://zerotrustworkshopiccad.github.io/ztha2022/program.html
+<br>
 
 * 2nd PAVeTrust 2022 with ACSAC https://www.acsac.org/2022/workshops/pavetrust/PAVeTrust2022-program.pdf
 * 1st PAVeTrust 2022 with ACSAC https://www.acsac.org/2021/workshops/pavetrust/PAVeTrust-Program.pdf
+<br>
 
 # Past Community Coference
 * FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
