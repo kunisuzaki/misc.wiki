@@ -1,3 +1,38 @@
+#### 2023/12/09
+
+* [Secure and Lightweight ECU Attestations for Resilient Over-the-Air Updates in Connected Vehicles [ACSAC 23](https://dl.acm.org/doi/pdf/10.1145/3627106.3627202)
+コネクテッドビークルでのOTAアップデートのためのECUアテステーション。
+TPMやDevice Identifier Composition Engine (DICE) を活用。
+
+* [Secure and Lightweight Over-the-Air Software Update Distribution for Connected Vehicles [ACSAC23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627135)
+同じ著者によるコネクテッドビークルでのOTAアップデートの論文。
+先の論文と差分が良く分からない。
+
+* [RandCompile: Removing Forensic Gadgets from the Linux Kernel to Combat its Analysis [ACSAC23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627197)
+LinuxカーネルメモリはLogicMem, Katana, AutoProfileなどのツールでフォレンジックされるが、software diversityの技術で難読化するRandCompileの提案。
+
+* [A Holistic Approach for Trustworthy Distributed Systems with WebAssembly and TEEs [Conference on Principles of Distributed Systems (OPODIS’23)]](https://arxiv.org/pdf/2312.00702.pdf)
+pub/subシステムは分散型大規模システムで重要な技術であるが、完全性に欠ける。WebAssemblyとTEEを組合わせた提案
+
+* [Secure MLaaS with Temper: Trusted and Efficient Model Partitioning and Enclave Reuse [ACSAC23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627145)
+SGX Enclaveの分割と再利用ができるTemperの提案。
+GitHubによるとSGX v1が対象
+https://github.com/tsinghua-ideal/TEMPER-Secure-MLaaS
+
+* [Scrappy: SeCure Rate Assuring Protocol with PrivacY [NDSS 24]](https://arxiv.org/pdf/2312.00989.pdf)
+予想以上のオンラインサービスアクセスを正しく、且つプライバーを保護して処理する為にTPMはハードウェアトークンのDAA(Direct Anonymous Attestation)を活用したレート制限システムの提案
+
+* [TeeJam: Sub-Cache-Line Leakages Strike Back [CHES24]](https://tches.iacr.org/index.php/TCHES/article/view/1125)
+マイクロアーキテクチャによる 4k-aliasingの脆弱性を活用した、SGXに対するAESに対する効率的なサブキャッシュライン攻撃。
+
+* [
+
+* [
+
+* [
+
+
+
 #### 2023/12/02
 
 * [Remote Attestation of IoT Devices using Physically Unclonable Functions: Recent Advancements and Open Research Challenges [CPSIoTSec '23]](https://dl.acm.org/doi/pdf/10.1145/3605758.3623502)
