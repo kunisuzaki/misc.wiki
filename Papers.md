@@ -1,6 +1,6 @@
 #### 2023/12/09
 
-* [Secure and Lightweight ECU Attestations for Resilient Over-the-Air Updates in Connected Vehicles [ACSAC 23](https://dl.acm.org/doi/pdf/10.1145/3627106.3627202)
+* [Secure and Lightweight ECU Attestations for Resilient Over-the-Air Updates in Connected Vehicles [ACSAC 23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627202)
 コネクテッドビークルでのOTAアップデートのためのECUアテステーション。
 TPMやDevice Identifier Composition Engine (DICE) を活用。
 
@@ -25,13 +25,21 @@ https://github.com/tsinghua-ideal/TEMPER-Secure-MLaaS
 * [TeeJam: Sub-Cache-Line Leakages Strike Back [CHES24]](https://tches.iacr.org/index.php/TCHES/article/view/1125)
 マイクロアーキテクチャによる 4k-aliasingの脆弱性を活用した、SGXに対するAESに対する効率的なサブキャッシュライン攻撃。
 
-* [
+* [Remote Attestation with Constrained Disclosure [ACSAC23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627118)
+TPMにSchnorr署名を備えた非対話型ゼロ知識 (NIZK: non-interactive zero-knowledge) 証明を使用して、測定ログ内のエントリの選択的開示を可能にするRemote 
 
-* [
+* [Simulating Page Fault Attacks in User Space [ETH Zurich Master thesis 23]](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/645812/1/Eichenberger_Max.pdf)
+Intel SGXやAMD SEVのページフォルト攻撃のシミュレーション
 
-* [
+* [Fortress: Securing IoT Peripherals with Trusted Execution Environments [SAC 24]](https://arxiv.org/pdf/2312.02542.pdf)
+Arm Cortex-A TrustZoneのOP-TEEを使ったIoTペイリフェラルの隔離
 
+* [Transient execution vulnerabilities in the security context of server hardware [Doctor Thesis, Cambridge 2023]](https://api.repository.cam.ac.uk/server/api/core/bitstreams/35fceac0-f4d4-4451-9d4a-d738891c8439/content)
+Spectre型の脆弱性に関する博士論文
+Early virtual machinesやEarly capabilitiesを1950年代からサーベイしている。
 
+* [Cache Side-Channel Attacks Through Electromagnetic Emanations of DRAM Accesses [IACR reprint 23]](https://eprint.iacr.org/2023/1864.pdf)
+AESのT-Table実装に対するキャッシュ脆弱性を使った攻撃
 
 #### 2023/12/02
 
