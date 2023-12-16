@@ -22,6 +22,9 @@ Co-located with 2023 [International Conference on Computer-Aided Design (ICCAD)]
 - 3rd Program Analysis and Verification on Trusted Platforms (PAVeTrust) Workshop with ACSAC 2023
 https://www.acsac.org/2023/workshops/pavetrust/PAVeTrust2023-program.pdf
 
+- IEEE Secure Development Conference 2023
+https://secdev.ieee.org/2023/home
+
 # Community Coference
 - Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
