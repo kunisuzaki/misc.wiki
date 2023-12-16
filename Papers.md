@@ -1,5 +1,25 @@
 #### 2023/12/09
 
+* [SoK: Hardware-Supported Cryptographic Protection of Random Access Memory [IACR 22]](https://dl.acm.org/doi/pdf/10.1145/3214292.3214301)
+ハードウエアセキュリティフォーラムの峰松さんの話を聞いて探した論文。
+Intel SGX, Intel TDX, AMD SEV, Arm CCAで使われているメモリ暗号化のサーベイ論文
+
+* [TrustSoC: Light and Efficient Heterogeneous SoC Architecture, Secure-by-design [AsianHOST 23]](https://bcolombier.fr/assets/publis_PDF/2023/Milan_AsianHOST_2023.pdf)
+SoC FPGAではCPUとFPGAが一体になることでAttack Surfaceが増す。この問題に取り組むTrustSoCの提案。
+Hardware Security WrapperはSiFive Sheild / WorldGuardを連想
+
+* [DF-TEE: Trusted Execution Environment for Disaggregated Multi-FPGA Cloud Systems [AsianHOST 23]](https://www.asianhost.org/2023/program.htm)
+AsianHOSTのProgoramで見つけただけで論文がまだないが、興味がある。
+
+* [Caveat (IoT) Emptor: Towards Transparency of IoT Device Presence (Full Version) [ACM CCS 2023]](https://arxiv.org/abs/2309.03574)
+プライバシーにアジャイルなprivacy-agile Rootof-Trust アーキテクチャである
+PAISA: Privacy-Agile IoT Sensing and Actuation
+の提案。
+TrustZoneベースの実装。
+
+
+#### 2023/12/09
+
 * [Secure and Lightweight ECU Attestations for Resilient Over-the-Air Updates in Connected Vehicles [ACSAC 23]](https://dl.acm.org/doi/pdf/10.1145/3627106.3627202)
 コネクテッドビークルでのOTAアップデートのためのECUアテステーション。
 TPMやDevice Identifier Composition Engine (DICE) を活用。
