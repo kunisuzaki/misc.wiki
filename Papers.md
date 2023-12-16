@@ -17,6 +17,14 @@ PAISA: Privacy-Agile IoT Sensing and Actuation
 の提案。
 TrustZoneベースの実装。
 
+* [Anchor: A Library for Building Secure Persistent Memory Systems [ACM on Management of Data Vol. 1, No. 4]](https://dl.acm.org/doi/abs/10.1145/3626718)
+コンピュータがシャットダウンしてもTEEのメモリを継続して利用する方法。
+Compute Express Link (CXL) + SGXで実装。
+
+* [PARseL: Towards a Verified Root-of-Trust Over seL4 [ IEEE/ACM International Conference on Computer Aided Design (ICCAD)]](https://ieeexplore.ieee.org/abstract/document/10323832)
+Remote Attestationの論文。
+この論文もGene Tsudik先生だ
+
 
 #### 2023/12/09
 
