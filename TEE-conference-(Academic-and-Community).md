@@ -1,4 +1,4 @@
-# Academic Coference
+# Academic Conference
 
 -  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/6-9)
 http://www.hostsymposium.org/
@@ -25,7 +25,7 @@ https://www.acsac.org/2023/workshops/pavetrust/PAVeTrust2023-program.pdf
 - IEEE Secure Development Conference 2023
 https://secdev.ieee.org/2023/home
 
-# Community Coference
+# Community Conference
 - Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
 
