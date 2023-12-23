@@ -1,5 +1,5 @@
 
-#### 2023/12/09
+#### 2023/12/23
 
 * [NIST IR 8320 Hardware-enabled Security](https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8320.pdf)
 AからDの内容
@@ -16,7 +16,7 @@ D: Hardware-Based Confidential Computing https://nvlpubs.nist.gov/nistpubs/ir/20
 Enclave専用のコアに割込のない環境を作成し、割込が発生するとEnclaveが終了するQuanShieldの提案。
 SGXでの割込み検知にasynchronous enclave exit (AEX)を使う。実際にはSGXでEnclave専用のコアは作れないが、それを想定して、SGXでの割込み検知にasynchronous enclave exit (AEX)を使う発想は面白い。
 
-#### 2023/12/09
+#### 2023/12/16
 
 * [SoK: Hardware-Supported Cryptographic Protection of Random Access Memory [IACR 22]](https://dl.acm.org/doi/pdf/10.1145/3214292.3214301)
 ハードウエアセキュリティフォーラムの峰松さんの話を聞いて探した論文。
