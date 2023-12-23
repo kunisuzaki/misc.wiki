@@ -1,3 +1,21 @@
+
+#### 2023/12/09
+
+* [NIST IR 8320 Hardware-enabled Security](https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8320.pdf)
+AからDの内容
+
+A: Container Platform Security Prototype https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8320A.pdf
+
+B: Policy-based Governance In Trusted Container Platforms https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8320B.pdf
+
+C: Machine Identity Management And Protection https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8320C.ipd.pdf
+
+D: Hardware-Based Confidential Computing https://nvlpubs.nist.gov/nistpubs/ir/2023/NIST.IR.8320D.ipd.pdf
+
+* [QuanShield: Protecting against Side-Channels Attacks using Self-Destructing Enclaves [arXiv23]](https://arxiv.org/pdf/2312.11796.pdf)
+Enclave専用のコアに割込のない環境を作成し、割込が発生するとEnclaveが終了するQuanShieldの提案。
+SGXでの割込み検知にasynchronous enclave exit (AEX)を使う。実際にはSGXでEnclave専用のコアは作れないが、それを想定して、SGXでの割込み検知にasynchronous enclave exit (AEX)を使う発想は面白い。
+
 #### 2023/12/09
 
 * [SoK: Hardware-Supported Cryptographic Protection of Random Access Memory [IACR 22]](https://dl.acm.org/doi/pdf/10.1145/3214292.3214301)
