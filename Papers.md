@@ -16,6 +16,12 @@ D: Hardware-Based Confidential Computing https://nvlpubs.nist.gov/nistpubs/ir/20
 Enclave専用のコアに割込のない環境を作成し、割込が発生するとEnclaveが終了するQuanShieldの提案。
 SGXでの割込み検知にasynchronous enclave exit (AEX)を使う。実際にはSGXでEnclave専用のコアは作れないが、それを想定して、SGXでの割込み検知にasynchronous enclave exit (AEX)を使う発想は面白い。
 
+* [Attestation with Constrained Relying Party [arixv23]](https://arxiv.org/pdf/2312.08903.pdf)
+制約があるRelying Partyによるアテステーション。
+プロトコル実装が6 KB のコード サイズ。
+Arm Cortex-M33上のZephyrとTinyCrypt libraryのAES-CCM,PRNG,HMACで実装。
+ProVerif ツールを使用したモデル チェック。
+
 #### 2023/12/16
 
 * [SoK: Hardware-Supported Cryptographic Protection of Random Access Memory [IACR 22]](https://dl.acm.org/doi/pdf/10.1145/3214292.3214301)
