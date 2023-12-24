@@ -22,6 +22,10 @@ SGXでの割込み検知にasynchronous enclave exit (AEX)を使う。実際に�
 Arm Cortex-M33上のZephyrとTinyCrypt libraryのAES-CCM,PRNG,HMACで実装。
 ProVerif ツールを使用したモデル チェック。
 
+* [Mayhem: Targeted Corruption of Register and Stack Variables [arXiv23]](https://arxiv.org/pdf/2309.02545.pdf)
+RawHammerでスタックを改竄し、SUDO および SSH 認証のバイパスする攻撃。CVE-2023-42465
+
+
 #### 2023/12/16
 
 * [SoK: Hardware-Supported Cryptographic Protection of Random Access Memory [IACR 22]](https://dl.acm.org/doi/pdf/10.1145/3214292.3214301)
