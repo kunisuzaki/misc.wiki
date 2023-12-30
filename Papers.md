@@ -1,3 +1,35 @@
+#### 2023/12/30
+
+* [ChamelIoT: a tightly- and loosely-coupled hardware-assisted OS framework for low-end IoT devices [Springer Real Time Systems 2023]](https://link.springer.com/article/10.1007/s11241-023-09412-2)
+RISC-VでOS (RIOT、Zephyr、FreeRTOS)のカーネサービスにハードウェアアクセラレーションを提供するフレームワークChamelIoT
+
+* [I Can't Escape Myself: Cloud Inter-Processor Attestation and Sealing using Intel SGX [Pacific Rim International Symposium on Dependable Computing (PRDC2023)]](https://ieeexplore.ieee.org/abstract/document/10356413)
+SGXでCPUに依存されないシーリング方式を提供するInter-Processor Attestation and Sealing (IPAS)
+
+* [Remote Software Guard Extensions (RSGX) [Master Thesis, Virginia Tech]](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/4a2754e6-f4f6-44ba-9a48-3648d4e22290/content)
+ハードウェアサポートがないCPUでリモートSGXを提供する方式。
+きちんと読んでいないけど面白い提案。だが、色々突っ込みどころがありそう。
+
+* [Creating the First Confidential GPUs [ACM Qeue 2023]](https://dl.acm.org/doi/pdf/10.1145/3626827)
+Nvidia H100のTEEの解説。
+H100のTEEは使ってみたいが、H100は600万もするので手が出ない。
+H100を自由に使わせてくれるところないかな。
+
+* [Towards Improving and Integrating Homomorphic Cryptography and Trusted Hardware, [Ph.D Thesis, University of Notre]](https://www.proquest.com/openview/eb6f52f0b659f70d9e4d438ae3e58e5a)
+SGXとHomomorphic Encryptionの融合した
+hybrid HE/SGX computation
+
+* [Why Should I Trust Your Code?: Confidential computing enables users to authenticate code running in TEEs, but users also need evidence this code is trustworthy. [ACM Qeue 2023]](https://dl.acm.org/doi/10.1145/3623460)
+Code Transparency Service (CTS)に惹かれる。
+
+* [Experimental Evaluation and Expansion Suggestion of Digital Signatures Available on OP-TEE [IEEE (DASC/PiCom/CBDCom/CyberSciTech) 2023]](https://ieeexplore.ieee.org/abstract/document/10361374)
+Arm TrustZone OSであるOP-TEEにおけるデジタル署名の詳細なパフォーマンス/セキュリティ分析
+
+* [Soteria: A Quantum-Based Device Attestation Technique for the Internet of Things [IEEE Internet of Things Journal 2023]](https://ieeexplore.ieee.org/abstract/document/10373567)
+量子物理複製困難関数 (Quantum Physical Unclonable Functions: QPUF) を使用した新しい量子力リモート認証技術である Soteria
+
+* [SGX-USB: Secure USB I/O Path for Secure Enclaves [Hawaii International Conference on System Sciences (HICSS23)]](https://scholarspace.manoa.hawaii.edu/items/7724073a-eec9-418f-94cf-7262fb9aa69d)
+SGXでUSBが使える提案は興味あり。
 
 #### 2023/12/23
 
