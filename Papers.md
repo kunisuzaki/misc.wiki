@@ -1,3 +1,6 @@
+2024以降は　https://github.com/kunisuzaki/misc/wiki/Papers2024
+に纏めました。
+
 #### 2023/12/30
 
 * [ChamelIoT: a tightly- and loosely-coupled hardware-assisted OS framework for low-end IoT devices [Springer Real Time Systems 2023]](https://link.springer.com/article/10.1007/s11241-023-09412-2)
