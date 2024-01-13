@@ -1,4 +1,4 @@
-#### 2024/01/06
+#### 2024/01/13
 
 *[eSIM and blockchain integrated secure zero-touch provisioning for autonomous cellular-IoTs in 5G networks [Computer Communications 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0140366423004589)
 eSIM-based remote SIM provisioning through IoT-SAFE protocolと
