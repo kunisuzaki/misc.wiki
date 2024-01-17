@@ -12,8 +12,8 @@ https://seed-symposium.org/2024/
 -  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2023, October 29
 https://www.haspworkshop.org/
 
-- 6th Workshop on System Software for Trusted Execution (SysTEX) with EuroSys 2023 (2023/May/8) 
-https://systex.cs.fau.de/systex23/index.html
+- 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8) Submit deadline March 14, 2024 (23:59 AoE)
+https://systex24.github.io/ 
  
 - Zero Trust Hardware Architectures Workshop (ZTHA) 2023 (2023/November/2) In person workshop
 https://zerotrustworkshopiccad.github.io/
@@ -73,6 +73,7 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 * HASP 2012 with MICRO 2012 https://sites.google.com/site/haspworkshop2012/workshop-program
 <br>
 
+* 6th SysTEX with EuroSys 2023 (2023/May/8)  https://systex.cs.fau.de/systex23/index.html
 * 5th SysTEX with ASPLOS 2022 https://systex22.github.io/
 * 4th SysTEX 2019 with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
 * 3rd SysTEX 2018 with CCS18 https://systex.ibr.cs.tu-bs.de/systex18/index.html
