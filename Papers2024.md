@@ -1,4 +1,4 @@
-#### 2024/01/13
+#### 2024/01/20
 
 *[Protecting Kernel Code Integrity with PMP on RISC-V [WORLD CONFERENCE ON INFORMATION SECURITY APPLICATIONS WISA 2023]](https://books.google.co.jp/books?hl=en&lr=&id=LYrtEAAAQBAJ&oi=fnd&pg=PA231&dq=Check+for+Protecting+Kernel+Code+Integrity+with+PMP+on+RISC-V&ots=G3G7ejQ9VG&sig=DwYICW47ISRlNHr5Y_cmV_KqiiA#v=onepage&q=Check%20for%20Protecting%20Kernel%20Code%20Integrity%20with%20PMP%20on%20RISC-V&f=false)
 RISC-V PMPでカーネルコードを守る話。
