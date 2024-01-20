@@ -1,5 +1,43 @@
 #### 2024/01/13
 
+*[Protecting Kernel Code Integrity with PMP on RISC-V [WORLD CONFERENCE ON INFORMATION SECURITY APPLICATIONS WISA 2023]](https://books.google.co.jp/books?hl=en&lr=&id=LYrtEAAAQBAJ&oi=fnd&pg=PA231&dq=Check+for+Protecting+Kernel+Code+Integrity+with+PMP+on+RISC-V&ots=G3G7ejQ9VG&sig=DwYICW47ISRlNHr5Y_cmV_KqiiA#v=onepage&q=Check%20for%20Protecting%20Kernel%20Code%20Integrity%20with%20PMP%20on%20RISC-V&f=false)
+RISC-V PMPでカーネルコードを守る話。
+MultiZone的なPMPの使い方を連想した。
+学会は韓国で行われているものらしい。
+
+*[Hardware-sotware Collaborative Tiered-memory Management Framework for Virtualization [ACM Transactions on Computer Systems, 2024]](https://dl.acm.org/doi/pdf/10.1145/3639564)
+Intelのpage-modiication logging (PML)
+VMがアクセスしたメモリページを追跡するハードウェア機能をベースにしているらしい。
+
+*[Intel Page Modification Logging, a hardware virtualization feature: study and improvement for virtual machine working set estimation [arXiv2020]](https://arxiv.org/pdf/2001.09991.pdf)
+Intel以外の人が書いたIntel PMLの論文
+IntelのPMLのWhitePaper 2015
+https://docplayer.net/9615410-Page-modification-logging-for-virtual-machine-monitor-white-paper.html
+
+*[Analyzing Trusted Execution Environments: Comparing Commercial Implementations and Diverse Applications [Inria HAL 2024]](https://inria.hal.science/hal-04393667/)
+TEEに関するサーベイ論文で興味があるのだが、PDFが見つからない。Inria HALなので公開されていると思うのだが。
+
+*[Property-Based Attestation in Device Swarms: A Machine Learning Approach [Machine Learning for Cyber Security, 2023]](https://www.degruyter.com/document/doi/10.1515/9783110766745-004/html)
+OP-TEE を使用してパフォーマンスを評価に興味あり。
+
+*[Software-Based Memory Erasure with relaxed isolation requirements: Extended Version(arXiv24]](https://arxiv.org/pdf/2401.06626.pdf)
+検証者がプロトコルの実行時間枠内に証明者がメモリを消去したという証拠を求める通信プロトコルProof of Secure Erasure (PoSE) 
+メモリ内容の消去は大事！
+
+*[Parallel Verification in RISC-V Secure Boot [IEEE 16th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC'23)]](https://www.computer.org/csdl/proceedings-article/mcsoc/2023/936100a568/1TMvOJzIsTe)
+通常のRISC-VのU-Boot上ににセキュアブートを実装したらしい。興味深い。
+HiFive Unmatched RISC-V ボードでの評価
+
+*[HasTEE +: Confidential Cloud Computing and Analytics with Haskell [arXiv24]](https://arxiv.org/pdf/2401.08901.pdf)
+Haskell に組み込まれたドメイン固有言語 (DSL) である HasTEE+の提案。
+githubにSGXテストコードもある。 https://github.com/Abhiroop/HasTEE
+
+*[MAO: Memory Architecture Obfuscation [IEEE 16th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC2023)]](https://www.computer.org/csdl/proceedings-article/mcsoc/2023/936100a233/1TMvP5XbKGA)
+ハードウェアIP (intellectual property)を守るメモリ難読化。
+メモリ内容を守るMemory Encrytionでは無く、IPを守るらしい。
+
+#### 2024/01/13
+
 *[eSIM and blockchain integrated secure zero-touch provisioning for autonomous cellular-IoTs in 5G networks [Computer Communications 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0140366423004589)
 eSIM-based remote SIM provisioning through IoT-SAFE protocolと
 SDN-based Remote-SIM provisioning system (SIeSIM)
