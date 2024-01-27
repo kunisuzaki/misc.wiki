@@ -1,3 +1,28 @@
+#### 2024/01/27
+
+*[Hardware Security for Internet of Things Identity Assurance [IEEE Communications Surveys & Tutorials 2024]](https://ieeexplore.ieee.org/abstract/document/10402015)
+TEE (Arm TrustZone, Intel SGX)やTPM, SE: Secure Elementまで言及しており、よさげな論文。
+TPM/SEが準拠するCommon Criteria やFIPS 140-3にも言及
+
+*[Case Study: Securing MMU-less Linux Using CHERI [University of Cambridge Repository2024]](https://www.repository.cam.ac.uk/items/4cbd40f2-0c54-4d01-89a7-07f79414273c)
+MMUの無いRISC-Vで動くLinuxは
+https://popovicu.com/posts/789-kb-linux-without-mmu-riscv/
+も参考。
+更にCHERIってのがすごい。
+
+*[Hardware/Software Cooperative Design Against Power Side-Channel Attacks on IoT Devices [IEEE Internet of Things Journal2024]](https://ieeexplore.ieee.org/abstract/document/10404032)
+サイドチャネル攻撃に耐性のあるハードウェア・ソフトウェアのコデザイン提案。
+電通大の崎山先生が共著。
+
+*[[SENSE: Enhancing Microarchitectural Awareness for TEEs via Subscription-Based Notification](https://scholar.google.com/scholar_url?url=https://gts3.org/assets/papers/2024/sang:sense.pdf&hl=ja&sa=X&d=15301108809625683755&ei=112yZZqvG_KNy9YPlKiNKA&scisig=AFWwaebPGylqWNBd0vUjRRZfYS7Z&oi=scholaralrt&hist=xLQFxb8AAAAJ:2489679811111654218:AFWwaeYcGv5qQAXDhA9U0qy8PfWC&html=&pos=1&folt=kw)
+
+*[SENSE: Enhancing Microarchitectural Awareness for TEEs via Subscription-Based Notification [NDSS 2024]](https://gts3.org/assets/papers/2024/sang:sense.pdf)
+TEE内のサイドチャネル攻撃を防ぐため、Trusted Applicationにマイクロアーキテクチャの状態を知らせる提案。実機は無くgem5で評価。
+
+*[Towards Secure Runtime Customizable Trusted Execution Environment on FPGA-SoC [IEEE Transactions on Computers 2024]](https://ieeexplore.ieee.org/abstract/document/10411499)
+TEEを動的にFPGAでつくるSecure Runtime Customizable TEE (SrcTEE)の提案。
+Xilinx Zynq UltraScale+ XCZU15EG 2FFVB1156 MPSoCで評価
+
 #### 2024/01/20
 
 *[Protecting Kernel Code Integrity with PMP on RISC-V [WORLD CONFERENCE ON INFORMATION SECURITY APPLICATIONS WISA 2023]](https://books.google.co.jp/books?hl=en&lr=&id=LYrtEAAAQBAJ&oi=fnd&pg=PA231&dq=Check+for+Protecting+Kernel+Code+Integrity+with+PMP+on+RISC-V&ots=G3G7ejQ9VG&sig=DwYICW47ISRlNHr5Y_cmV_KqiiA#v=onepage&q=Check%20for%20Protecting%20Kernel%20Code%20Integrity%20with%20PMP%20on%20RISC-V&f=false)
