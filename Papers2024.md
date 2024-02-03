@@ -1,4 +1,4 @@
-#### 2024/01/27
+#### 2024/02/03
 
 *[Data Enclave: A Data-Centric Trusted Execution Environment [HPCA24]](https://research.csc.ncsu.edu/picture/publications/papers/hpca24.pdf)
 データ中心のTEEの提案。
