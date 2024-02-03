@@ -26,15 +26,21 @@ SGXならデバッグモードあり
 Arm Cortex-Mセキュリティのサーベイ的論文。
 Cortex-M TrustZoneの記述もよい。
 
-*[
+*[UnTrustZone: Systematic Accelerated Aging to Expose On-chip Secrets [IEEE S&P 24]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a069/1RjEaFjRP5m)
+OnChip SRAMに残るデータを解析することで
+TrustZone保護のAES キー、
+TrustZone保護のファームウェア、
+キャッシュ メモリのシークレット
+を特定。
+Cortex-M,Aの13デバイスを評価。
 
-*[
+*[Pandora: Principled Symbolic Validation of Intel SGX Enclave Runtimes[IEEE S&P 24]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a090/1Ub22X8beDe)
+SGX Enclaveに対応したSymbolic Execution Toolである Pandora の提案
+200 の新しい脆弱性と69 の既知の脆弱性を検出。
 
-*[
-
-*[
-
-*[
+*[SyzTrust: State-aware Fuzzing on Trusted OS Designed for IoT Devices [IEEE S&P 24]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a070/1RjEaG9OpTa)
+Arm TrustZone用のクローズドOSに活用できるファジング フレームワークのSyzTrustの提案。
+３種類のクローズドOS（mTower, TinyTEE, Link TEE Air）を対象に70 件の脆弱性を発見
 
 
 #### 2024/01/27
