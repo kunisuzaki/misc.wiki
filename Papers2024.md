@@ -1,5 +1,44 @@
 #### 2024/01/27
 
+*[Data Enclave: A Data-Centric Trusted Execution Environment [HPCA24]](https://research.csc.ncsu.edu/picture/publications/papers/hpca24.pdf)
+データ中心のTEEの提案。
+データの完全性を動的に保証する
+integrity tree attachment/detachment
+の提案。
+Intel SGXをベースに操作するための命令追加し、Gem5でシミュレートして性能評価。
+
+*[TEDA: a trusted execution environment-and-blockchain-based data protection architecture for Internet of Things [Springer Computing 2024]](https://link.springer.com/article/10.1007/s00607-023-01253-y)
+Intel SGXベースのBlockchain-based data protection architecture (TEDA)
+
+*[DF-TEE: Trusted Execution Environment for Disaggregated Multi-FPGA Cloud Systems [Asian HOST 2023]](https://ieeexplore.ieee.org/abstract/document/10409376)
+Abstractしか読めないのがDF-TEEはDisaggregated FPGA TEEだと思う。クラウドのFPGAを活用したTEEらしい。
+
+*[Bypassing software-based remote attestation using debug registers [CONNECTION SCIENCE 2024]](https://www.tandfonline.com/doi/pdf/10.1080/09540091.2024.2306965)
+ソフトウェアベースのリモートアテステーションをデバッグレジスタを使ってバイパスする攻撃。
+Intel のDebug Registerを使っているがSGXのRemote Attestationではない。
+
+*[DTA: Run TrustZone TAs Outside the Secure World for Security Testing [IEEE Access 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10414070)
+TrustZone (OP-TEE)のTAを通常のLinuxで実行できるようにしてFuzzing TestできるDitto Trusted Application (DTA)の提案。
+QEMUでもできるのでは？
+SGXならデバッグモードあり
+
+*[Where's the" up"?! A Comprehensive (bottom-up) Study on the Security of Arm Cortex-M Systems [arXiv 24]](https://arxiv.org/pdf/2401.15289.pdf)
+Arm Cortex-Mセキュリティのサーベイ的論文。
+Cortex-M TrustZoneの記述もよい。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+#### 2024/01/27
+
 *[Hardware Security for Internet of Things Identity Assurance [IEEE Communications Surveys & Tutorials 2024]](https://ieeexplore.ieee.org/abstract/document/10402015)
 TEE (Arm TrustZone, Intel SGX)やTPM, SE: Secure Elementまで言及しており、よさげな論文。
 TPM/SEが準拠するCommon Criteria やFIPS 140-3にも言及
