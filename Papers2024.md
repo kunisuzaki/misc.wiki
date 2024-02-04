@@ -1,5 +1,8 @@
 #### 2024/02/03
 
+*[SoK: Can We Really Detect Cache Side-Channel Attacks by Monitoring Performance Counters? [AsiaCCS2024]](https://yuval.yarom.org/pdfs/KosasihFCYZ24.pdf)
+Spectreタイプのパフォーマンスカウンタのモニタリングで検出もできるらしい。
+
 *[Data Enclave: A Data-Centric Trusted Execution Environment [HPCA24]](https://research.csc.ncsu.edu/picture/publications/papers/hpca24.pdf)
 データ中心のTEEの提案。
 データの完全性を動的に保証する
