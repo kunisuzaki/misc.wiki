@@ -10,6 +10,10 @@ Testing frameworkのLmTest
 が公開されるはずだが、まだない
 https://github.com/hw-sw-contracts/leakage-model-testing
 
+*[Annex C: TLS Specification of TEE Sockets API Specification v1.0.3 [GlobalPlatform 2024]](https://globalplatform.org/wp-content/uploads/2024/01/GPD_TEE_Sockets_API_Annex_C_TLS_v1.1.0.13_PublicRvw.pdf)
+GlobalPatformから出されたTLS対応するTEE Sockets API
+OP-TEEでも対応する？
+TEE内からTLSを張るのが標準になる？
 
 #### 2024/02/03
 
