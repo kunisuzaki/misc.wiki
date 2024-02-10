@@ -15,6 +15,9 @@ GlobalPatformから出されたTLS対応するTEE Sockets API
 OP-TEEでも対応する？
 TEE内からTLSを張るのが標準になる？
 
+*[Intel Converged Security and Management Engine (Intel CSME) Security Technical White Paper October 2022](https://www.intel.com/content/dam/www/public/us/en/security-advisory/documents/intel-csme-security-white-paper.pdf)
+これはIntel CSMEに関する重要なホワイトペーパー
+
 #### 2024/02/03
 
 *[SoK: Can We Really Detect Cache Side-Channel Attacks by Monitoring Performance Counters? [AsiaCCS2024]](https://yuval.yarom.org/pdfs/KosasihFCYZ24.pdf)
