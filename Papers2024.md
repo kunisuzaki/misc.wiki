@@ -1,5 +1,18 @@
 #### 2024/02/03
 
+*[OpenTitan based Multi-Level Security in FPGA System-on-Chips [International Conference on Field Programmable Technology (ICFPT23)]](https://ieeexplore.ieee.org/abstract/document/10416100)
+OpenTitanも
+Intel CSME(Converged Security Management Engine)やAMD PSP(Platform Security Processor)のような利用に期待
+
+*[Testing side-channel security of cryptographic implementations against future microarchitectures [arXiv24]](https://arxiv.org/pdf/2402.00641.pdf)
+Domain-specific languageのLmSpec と 
+Testing frameworkのLmTest
+が公開されるはずだが、まだない
+https://github.com/hw-sw-contracts/leakage-model-testing
+
+
+#### 2024/02/03
+
 *[SoK: Can We Really Detect Cache Side-Channel Attacks by Monitoring Performance Counters? [AsiaCCS2024]](https://yuval.yarom.org/pdfs/KosasihFCYZ24.pdf)
 Spectreタイプのパフォーマンスカウンタのモニタリングで検出もできるらしい。
 
