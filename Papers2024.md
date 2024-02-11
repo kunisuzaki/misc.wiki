@@ -18,6 +18,19 @@ TEE内からTLSを張るのが標準になる？
 *[Intel Converged Security and Management Engine (Intel CSME) Security Technical White Paper October 2022](https://www.intel.com/content/dam/www/public/us/en/security-advisory/documents/intel-csme-security-white-paper.pdf)
 これはIntel CSMEに関する重要なホワイトペーパー
 
+*[Beyond Theory: Investigating the Practical Feasibility of Confidential Computing [International Conference on Frontiers of Information Technology (FIT23)]](https://ieeexplore.ieee.org/abstract/document/10410349)
+Confidential Computingのサーベイ的な論文だけどどうだろう？
+
+*[Timing Side-Channel Atacks and Countermeasures in CPU Microarchitectures [ACM Computing Survey 2024]](https://dl.acm.org/doi/pdf/10.1145/3645109)
+CPUマイクロアーキテクチャに対するタイミングベースサイドチャネル攻撃と防御のサーベイ。
+
+*[TRUSTED COMPUTING [ドレスデン工科大学2024]](https://os.inf.tu-dresden.de/Studium/MOS/WS2023/13-Trusted-Computing.pdf)
+TPMの解説スライド。後半でTEEの解説もある。
+
+*[Blockchain-Based Runtime Attestation Against Physical Fault Injection Attacks on Edge Devices [IEEE/ACM Symposium on Edge Computing (SEC23)]](https://www.computer.org/csdl/proceedings-article/sec/2023/012300a133/1UlmO2Jgxgc)
+ブロックチェーンベースのランタイムアテステーションは気になる。
+
+
 #### 2024/02/03
 
 *[SoK: Can We Really Detect Cache Side-Channel Attacks by Monitoring Performance Counters? [AsiaCCS2024]](https://yuval.yarom.org/pdfs/KosasihFCYZ24.pdf)
@@ -64,7 +77,6 @@ SGX Enclaveに対応したSymbolic Execution Toolである Pandora の提案
 *[SyzTrust: State-aware Fuzzing on Trusted OS Designed for IoT Devices [IEEE S&P 24]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a070/1RjEaG9OpTa)
 Arm TrustZone用のクローズドOSに活用できるファジング フレームワークのSyzTrustの提案。
 ３種類のクローズドOS（mTower, TinyTEE, Link TEE Air）を対象に70 件の脆弱性を発見
-
 
 #### 2024/01/27
 
