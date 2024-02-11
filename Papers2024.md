@@ -1,4 +1,4 @@
-#### 2024/02/03
+#### 2024/02/10
 
 *[OpenTitan based Multi-Level Security in FPGA System-on-Chips [International Conference on Field Programmable Technology (ICFPT23)]](https://ieeexplore.ieee.org/abstract/document/10416100)
 OpenTitanも
