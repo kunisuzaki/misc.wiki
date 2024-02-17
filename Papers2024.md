@@ -1,3 +1,44 @@
+#### 2024/02/17
+
+*[Exploiting RPMB authentication in a closed source TEE implementation [Cryptology ePrint Archive, 2024]](https://eprint.iacr.org/2024/180.pdf)
+eMMCのReplay Protected Memory Block (RPMB)にある秘密情報にアクセスするArm Cortex-A TrsutZoneのQSEEを対象とした攻撃。
+著者は日本人らしい
+
+*[Software-based Microarchitectural Timing Side-Channels Attacks on TrustZone-M MCUs](https://bustedattack.com/resources/BUSted-WP.pdf)
+
+*[CAGE: Complementing Arm CCA with GPU Extensions [NDSS2024]](https://www.ndss-symposium.org/wp-content/uploads/2024-763-paper.pdf)
+仮想化TEEであるArm CCAでGPUを使えるようにするCAGE。
+Githubでソースコードがある。
+https://github.com/Compass-All/NDSS24-CAGE
+まだCPUがないのでRME-enabled Arm FVPで走るらしい。
+性能評価はArm Juno R2
+
+*[Teamwork Makes TEE Work: Open and Resilient Remote Attestation on Decentralized Trust [arXiv24]](https://arxiv.org/pdf/2402.08908.pdf)
+JANUS (an open and resilient TEE RA scheme)
+ソースコードはまだない。
+https://sites.google.com/view/janus-ra
+
+*[From Interaction to Independence: zkSNARKs for Transparent and Non-Interactive Remote Attestation [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-815-paper.pdf)
+ゼロ知識証明を使ったリモートアテステーションには興味あり。
+ソースコード
+zRA: Proofs of Attestation based on zkSNARKs
+https://github.com/zero-savvy/zk-remote-attestation
+
+*[IDA: Hybrid Attestation with Support for Interrupts and TOCTOU [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-59-paper.pdf)
+ハイブリッドアテステーション
+
+*[LDR: Secure and Efficient Linux Driver Runtime for Embedded TEE Systems [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-9-paper.pdf)
+Linux driver runtime (LDR)。
+Arm Cortex-A TrustZoneが対象。
+
+*[EnclaveFuzz: Finding Vulnerabilities in SGX Applications [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-819-paper.pdf)
+SGXアプリに対するFuzzingのEnclaveFuzz。
+今週はNDSS２４関連が多い。
+
+*[TEE-SHirT: Scalable Leakage-Free Cache Hierarchies for TEEs [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-390-paper.pdf)
+TEEのためのキャッシュ階層？
+これはACM MICROとかの論文では？
+
 #### 2024/02/10
 
 *[OpenTitan based Multi-Level Security in FPGA System-on-Chips [International Conference on Field Programmable Technology (ICFPT23)]](https://ieeexplore.ieee.org/abstract/document/10416100)
