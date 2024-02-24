@@ -1,3 +1,32 @@
+#### 2024/02/24
+
+*[A lightweight remote attestation using PUFs and hash-based signatures for low-end IoT devices [Future Generation Computer Systems 2023]](https://idus.us.es/bitstream/handle/11441/155302/1/A%20lightweight%20remote%20attestation.pdf?sequence=1)
+ハッシュベース署名OTS(One-time Signature) と MTS(Many-Time Signature)を活用したリモートアテステーション。IoTデバイスはESP32 chip。
+
+*[SECURE AND ISOLATED COMPUTING IN VIRTUALIZATION AND CLOUD ENVIRONMENTS: A SYSTEMATIC REVIEW OF EMERGING TRENDS AND TECHNIQUES [Journal of Theoretical and Applied Information Technology 2024]](https://www.jatit.org/volumes/Vol102No3/4Vol102No3.pdf)
+Hafniumと呼ぶArm Cortex-A 8.4を使ったSecure Partition Manager (SPM)に興味あり。 
+https://www.trustedfirmware.org/projects/hafnium/  Secure Partition Manager (on Arm Cortex-A)
+https://static.linaro.org/connect/lvc21f/presentations/LVC21F-117.pdf
+Arm Cortex-AのTrustZone内でHypervisorを動かす話？
+
+*[SEVeriFast: Minimizing the root of trust for fast startup of SEV microVMs [ASPLOS24]](https://people.cs.vt.edu/djwillia/papers/asplos24-severifast.pdf)
+Arm SEVでMicroVMを高速に起動させるSEVeriFast
+
+*[NestedSGX: Bootstrapping Trust to Enclaves within Confidential VMs [arXiv24]](https://arxiv.org/pdf/2402.11438.pdf)
+NestedSGXだが実装はAMD SEV-SNP。
+色々混乱しそう。
+
+*[Assessing the Performance of OpenTitan as Cryptographic Accelerator in Secure Open-Hardware System-on-Chips[arXiv24, Computing Frontiers 2024]](https://arxiv.org/pdf/2402.10395.pdf)
+OpenTitanにの実装に興味あり。
+
+*[Trustworthy Distributed Certification of Program Execution [arXiv24]](https://arxiv.org/pdf/2402.13792.pdf)
+プログラムの実行を検証する方法の提案。
+On-Chain Certification Protocol (OCCP)を有するMona言語げ実現
+https://github.com/MEPalma/Mona/
+
+*[Hardware/Software Co-Design for Secure High Performance Computing Systems [UC Davis Ph.D Thesis]](https://escholarship.org/uc/item/83r536h8#main)
+まだ公開されていないようだが、RISC-VベースのTEEであるDESCには興味あり。
+
 #### 2024/02/17
 
 *[Exploiting RPMB authentication in a closed source TEE implementation [Cryptology ePrint Archive, 2024]](https://eprint.iacr.org/2024/180.pdf)
