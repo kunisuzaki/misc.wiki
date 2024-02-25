@@ -27,6 +27,10 @@ https://github.com/MEPalma/Mona/
 *[Hardware/Software Co-Design for Secure High Performance Computing Systems [UC Davis Ph.D Thesis]](https://escholarship.org/uc/item/83r536h8#main)
 まだ公開されていないようだが、RISC-VベースのTEEであるDESCには興味あり。
 
+*[Low Overhead Security Isolation using Lightweight Kernels and TEEs [SC Workshops Supplementary Proceedings (SCWS2021)]](https://par.nsf.gov/servlets/purl/10369127)
+ARMv8 Cortex-A TrustZoneのハイパーバイザーであるHafniumの論文。
+Pine A64-LTS Single Board Computer (SBC)で性能評価
+
 #### 2024/02/17
 
 *[Exploiting RPMB authentication in a closed source TEE implementation [Cryptology ePrint Archive, 2024]](https://eprint.iacr.org/2024/180.pdf)
