@@ -1,3 +1,15 @@
+#### 2024/03/02
+
+*[TEE-PA: TEE Is a Cornerstone for Remote Provenance Auditing on Edge Devices With Semi-TCB [IEEE Access 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10436677)
+Arm TrustZone OP-TEEを使って起動時にLinux Kernel with LKRG(Linux Kernel Runtime Guard)を計測してTCBを広げるSemi-TCB
+
+*[MQTree: Secure OTA Protocol Using MQTT and MerkleTree [Sensors 2024]](https://www.mdpi.com/1424-8220/24/5/1447)
+MQTTとMerkleTreeを使ったセキュアなアップデート。
+
+*[PRIME+RETOUCH: When Cache is Locked and Leaked [arxiv24]](https://arxiv.org/pdf/2402.15425.pdf)
+新しいキャッシュ攻撃。
+Intel x86 と Apple M1で確認。
+
 #### 2024/02/24
 
 *[A lightweight remote attestation using PUFs and hash-based signatures for low-end IoT devices [Future Generation Computer Systems 2023]](https://idus.us.es/bitstream/handle/11441/155302/1/A%20lightweight%20remote%20attestation.pdf?sequence=1)
