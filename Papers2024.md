@@ -10,6 +10,20 @@ MQTTとMerkleTreeを使ったセキュアなアップデート。
 新しいキャッシュ攻撃。
 Intel x86 と Apple M1で確認。
 
+*[LWSEE: Lightweight Secured Software-Based Execution Environment [Master Thesis, University of Lisbon 23]](https://repositorio.ul.pt/bitstream/10451/63016/1/TM_Jos%C3%A9_Ferreira.pdf)
+ソフトウェアTEEの修士論文
+
+関連研究
+PISTIS [USENIX Sec 22],
+SµV (MicroVisor),
+SofTEE,
+Virtual Ghost,
+SANCUS,
+VRASED,
+SMART,
+TrustLite,
+TyTAN
+
 #### 2024/02/24
 
 *[A lightweight remote attestation using PUFs and hash-based signatures for low-end IoT devices [Future Generation Computer Systems 2023]](https://idus.us.es/bitstream/handle/11441/155302/1/A%20lightweight%20remote%20attestation.pdf?sequence=1)
