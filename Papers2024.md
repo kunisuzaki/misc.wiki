@@ -1,3 +1,28 @@
+#### 2024/03/09
+
+*[A blockchain-based platform for decentralized trusted computing [Peer-to-Peer Networking and Applications 2024]](https://link.springer.com/article/10.1007/s12083-024-01668-0)
+ブロックチェーンベースの非中央集権TEE。
+ハードウェアとして何をベースにしているのか知りたい。
+
+*[Mobile Data Security with Attribute-based Encryption and Confidential Computing [IEEE International Conference on Consumer Electronics (ICCE2024)]](https://ieeexplore.ieee.org/abstract/document/10444176)
+論文が読めないがTrustZoneと属性暗号の融合らしい。
+
+*[Active and passive virtual machine introspection on AMD and ARM processors [Journal of Systems Architecture 2024]](https://www.sciencedirect.com/science/article/abs/pii/S1383762124000389)
+AMD/Intel x86およびARMv8-Aシステムのハードウェア支援による仮想マシンイントロスペクション
+
+*[SDATA: Symmetrical Device Identifier Composition Engine Complied Aggregate Trust Attestation [Symmetry 2024]](https://www.mdpi.com/2073-8994/16/3/310)
+DICEを使った集約的アテステーション。
+Swarm Attestationの一種？？
+
+*[Secure Multiparty Computation Using Secure Virtual Machines [Electronics 2024]](https://www.mdpi.com/2079-9292/13/5/991)
+AMD Secure Encrypted Virtualization (SEV)をベースとするマルチパーティ計算
+
+*[Armor: Protecting Software Against Hardware Tracing Techniques [IEEE Transactions on Information Forensics and Security 2024]](https://ieeexplore.ieee.org/document/10458672?denied=)
+Intel Processor Trace や ARM CoreSightのようなハードウェアトレース機能からソフトウェアを守る話。
+アンチハードウェアトレースって新しい。
+今週の押し
+
+
 #### 2024/03/02
 
 *[TEE-PA: TEE Is a Cornerstone for Remote Provenance Auditing on Edge Devices With Semi-TCB [IEEE Access 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10436677)
