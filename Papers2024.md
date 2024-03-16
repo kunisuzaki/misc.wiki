@@ -7,6 +7,9 @@
 Arm TrustZoneのOP-TEEはSecure World側のデバイスアクセスにドライバが必要だが、バグを混入する。
 ARM domain access control (DAC)を使ってLinux側のドライバを動的に活用する。ソースコード。https://github.com/SparkYHY/Linux-Driver-Runtime
 
+*[From Hardware Fingerprint to Access Token: Enhancing the Authentication on IoT Devices [NDSS24]](https://ndss-symposium.org/wp-content/uploads/2024-1231-paper.pdf)
+既存のHardware Fingerprintベースの認証は漏れた場合の代償が大きい。MCUベースのIoTデバイスで安全なHardware Fingerprint FrameworkであるMCU-Tokenの提案。
+
 *[SENSE: Enhancing Microarchitectural Awareness for TEEs via Subscription-Based Notification[NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-176-paper.pdf)
 TEEへのサイドチャネル攻撃を防ぐためにマイクロアーキテクチャ情報をユーザースペースに公開して防御する提案。Gem5でエミュレート。ソースコード
 https://github.com/sslab-gatech/Sense
