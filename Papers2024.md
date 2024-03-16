@@ -1,3 +1,49 @@
+#### 2024/03/16
+*[From Interaction to Independence: zkSNARKs for Transparent and Non-Interactive Remote Attestation [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-815-paper.pdf)
+現在のRemote Attestationは事前共有鍵や機密情報を仮定して詳細が公開されず「透明性」に欠けるため、非対話型ゼロ知識証明を使ったzRAの提案。
+公開かつ監査可能な方法で検証。ブロックチェーンでDoS攻撃に対する耐性を実現しアーカイブプラットフォームとしても機能。
+
+*[LDR: Secure and Efficient Linux Driver Runtime for Embedded TEE Systems [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-9-paper.pdf)
+Arm TrustZoneのOP-TEEはSecure World側のデバイスアクセスにドライバが必要だが、バグを混入する。
+ARM domain access control (DAC)を使ってLinux側のドライバを動的に活用する。ソースコード。https://github.com/SparkYHY/Linux-Driver-Runtime
+
+*[SENSE: Enhancing Microarchitectural Awareness for TEEs via Subscription-Based Notification[NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-176-paper.pdf)
+TEEへのサイドチャネル攻撃を防ぐためにマイクロアーキテクチャ情報をユーザースペースに公開して防御する提案。Gem5でエミュレート。ソースコード
+https://github.com/sslab-gatech/Sense
+
+*[CAGE: Complementing Arm CCA with GPU Extensions [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-763-paper.pdf)
+Arm CCAでGPUを活用する手法提案。
+CAGEはArm CCAのメモリ分離メカニズムであるGranule Protection Check (GPC)を利用してデータの機密性と完全性を保証。
+ソース https://github.com/Compass-All/NDSS24-CAGE
+
+*[Intellectual Property Exposure: Subverting and Securing Intellectual Property Encapsulation in Texas Instruments Microcontrollers [USENIX Sec 24]](https://mici.hu/papers/bognar24exposure.pdf)
+Texas Instruments MSP430の知的財産カプセル化 (IPE) 技術の詳細なセキュリティ評価。
+TEEとの類似点評価。
+
+*[Bridge the Future: High-Performance Networks in Confidential VMs without Trusted I/O devices [arXiv 24]](https://arxiv.org/pdf/2403.03360.pdf)
+AMD SEV-SNPが提供するConfidential VMで高性能なネットワークを提供するソフトウェアソリューションFOLIOの提案。
+
+*[SoK: Understanding Design Choices and Pitfalls of Trusted Execution Environments [AsiaCCS24]](https://people.csail.mit.edu/mengyuanli/files/asiaccs_sok.pdf)
+サーバーサイドTEEの設計選択に関する構造化された分析を行うTEE Runtime Architectural Framework（TRAF）
+
+*[Demonstrating Post-Quantum Remote Attestation for RISC-V Devices [Design, Automation & Test in Europe (DATE24)]](https://pure.uva.nl/ws/files/162827790/338_pdf_upload.pdf)
+
+*[On Practicality of Using ARM TrustZone Trusted Execution Environment for Securing Programmable Logic Controllers [AsiaCCS24]](https://arxiv.org/pdf/2403.05448.pdf)
+制御システムで使われるPLCのセキュリティ強化のためのARM TrustZone TEE技術の適用を調査。
+https://github.com/smartgridadsc/tee-plc/
+
+*[ProveriT: A Parameterized, Composable, and Verified Model of TEE Protection Profile [IEEE Trans Dependable and Secure Computing 24]
+https://ieeexplore.ieee.org/abstract/document/10465667
+GlobalPlatform(GP)はTEEのセキュリティ標準であるプロテクションプロファイル(PP)の正式に検証されたモデルであるProveriT。
+https://lvpgroup.github.io/research/ProveriT/
+
+*[TPMScan: A wide-scale study of security-relevant properties of TPM 2.0 chips [TCHES 24]](https://tches.iacr.org/index.php/TCHES/article/view/11444)
+78の異なるTPMから、メタデータ、RSAおよびECC暗号キー、およびパフォーマンス特性を収集し、TPMの実装を体系的に分析
+
+*[One for All and All for One: GNN-based Control-Flow Attestation for Embedded Devices [arXiv24]](https://arxiv.org/pdf/2403.07465v1.pdf)
+既存のControl-Flow Attestation (CFA)はリソースが大きいが、教師なしグラフ ニューラル ネットワーク (GNN) を活用した軽量な CFA アプローチであるRAGE
+
+
 #### 2024/03/09
 
 *[A blockchain-based platform for decentralized trusted computing [Peer-to-Peer Networking and Applications 2024]](https://link.springer.com/article/10.1007/s12083-024-01668-0)
