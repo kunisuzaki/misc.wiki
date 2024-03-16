@@ -32,8 +32,7 @@ AMD SEV-SNPが提供するConfidential VMで高性能なネットワークを提
 制御システムで使われるPLCのセキュリティ強化のためのARM TrustZone TEE技術の適用を調査。
 https://github.com/smartgridadsc/tee-plc/
 
-*[ProveriT: A Parameterized, Composable, and Verified Model of TEE Protection Profile [IEEE Trans Dependable and Secure Computing 24]
-https://ieeexplore.ieee.org/abstract/document/10465667
+*[ProveriT: A Parameterized, Composable, and Verified Model of TEE Protection Profile [IEEE Trans Dependable and Secure Computing 24]](https://ieeexplore.ieee.org/abstract/document/10465667)
 GlobalPlatform(GP)はTEEのセキュリティ標準であるプロテクションプロファイル(PP)の正式に検証されたモデルであるProveriT。
 https://lvpgroup.github.io/research/ProveriT/
 
