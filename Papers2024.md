@@ -1,4 +1,45 @@
 #### 2024/03/16
+*[GhostRace: Exploiting and Mitigating Speculative Race Conditions [USENIX Sec24]](https://download.vusec.net/papers/ghostrace_sec24.pdf)
+GhostRaceは投機実行とレースコンディションを組み合わせた攻撃。
+SGXでもGhostRace的な攻撃の可能性が指摘されている。
+
+*[Implementation of a PMP unit in a RISC-V commercial core [バルセロナ自治大学 2024]](https://ddd.uab.cat/pub/tfg/2023/tfg_2485861/FerranRubert_1461144_TFG_Final2.pdf)
+RISC-Vのメモリ分離機能であるPMPが商用CPUでどのように実装されているかの論文。
+
+*[AAAIのチュートリアルスライド OpenFHE Fully Homomorphic Encryption for Privacy-Preserving Machine Learning using the OpenFHE Library[AAAI2024]](https://openfheorg.github.io/aaai-2024-lab-materials/AAAI_Tutorial.pdf)
+ソース
+https://github.com/openfheorg/openfhe-python 
+Docker
+https://hub.docker.com/r/openfheorg/openfhe-docker
+
+*[Searchable Encryption from Secure Enclaves](https://cs.uwaterloo.ca/~ssasy/sese.pdf)
+検索可能暗号をIntel SGXから行う論文。
+
+*[Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone [DATE 2024]](https://www.comp.nus.edu.sg/~tcarlson/pdfs/chen2024piancctcsaoat.pdf)
+TEEとREE間のコバートチャネルとなる攻撃。
+performance monitoring unit (PMU)を使う
+github https://github.com/yunchen-juuuump/prime-reset
+
+*[Advancing Trustworthiness in System-in-Package: A Novel Root-of-Trust Hardware Security Module for Heterogeneous Integration [IEEE Access2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10466542)
+centralized chiplet hardware security module (CHSM)を使ったRoot of Trust
+
+*[SoK: Understanding Designs Choices and Pitfalls of Trusted Execution Environments [AsiaCCS2024]](https://people.csail.mit.edu/mengyuanli/files/asiaccs_sok.pdf)
+TEEのデザインチョイスの論文。
+CPUごとのTEE実装比較の表が有益。
+
+*[Benchmarking Analytical Query Processing in Intel SGXv2[PVLDB2024]](https://arxiv.org/pdf/2403.11874.pdf)Intel SGXv2の性能評価論文
+
+*[FPGA implementation of confidential computing enclave [Aalto University Master 2024]](https://aaltodoc.aalto.fi/server/api/core/bitstreams/9960a157-e5fa-4bc9-8028-fddc687f5dfc/content)
+EnclaveのFPGA実装については興味あり。
+
+*[Towards Verifiable FHE in Practice: Proving Correct Execution of TFHE's Bootstrapping using plonky2 [ePrint 2024]](https://eprint.iacr.org/2024/451.pdf)
+証明可能完全準同型暗号？
+ここまで追い切れていない。
+
+*[
+
+
+#### 2024/03/16
 *[From Interaction to Independence: zkSNARKs for Transparent and Non-Interactive Remote Attestation [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-815-paper.pdf)
 現在のRemote Attestationは事前共有鍵や機密情報を仮定して詳細が公開されず「透明性」に欠けるため、非対話型ゼロ知識証明を使ったzRAの提案。
 公開かつ監査可能な方法で検証。ブロックチェーンでDoS攻撃に対する耐性を実現しアーカイブプラットフォームとしても機能。
