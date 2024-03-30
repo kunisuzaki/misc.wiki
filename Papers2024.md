@@ -1,4 +1,24 @@
-#### 2024/03/16
+#### 2024/03/30
+*[Trusted Computing Architectures for IoT Devices [Applied Reconfigurable Computing (ARC 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-55673-9_17)
+Trusted IoTって名称が使われている。
+Coarse-Grained Reconfigurable Architectures (CGRAs)が気になる。
+
+*[Enclave Management Models for Safe Execution of Software Components [International Conference on Information Systems Security and Privacy (ICISSP 2024)]](https://www.scitepress.org/Papers/2024/123226/123226.pdf)
+SGX enclaveの管理方法として(i) enclave sharingと (ii) enclave poolの提案。
+
+*[Testing Resource Isolation for System-on-Chip Architectures [Models for Formal Analysis of Real Systems (MARS 2024)](https://arxiv.org/pdf/2403.18720.pdf)
+ハードウェア設計言語・技術の標準化団体米Accellera Systems InisiativeのPSS (Portable Test and Stimulus)を活用して隔離を確認
+
+*[Serverless Confidential Containers: Challenges and Opportunities [Workshop on SErverless Systems, Applications and MEthodologies (SESAME '24)]](https://dl.acm.org/doi/abs/10.1145/3642977.3652097)
+Kubernetesをベースにするサーバーレス環境”Knative”にConfidential Containers (CoCo)を適用する話。 
+
+*[How many FIDO protocols are needed? Analysing the technology, security and compliance [ACM Computing Surveys, 2024]](https://dl.acm.org/doi/pdf/10.1145/3654661)
+FIDOプロトコルに関するサーベイ論文。50 Pages.
+
+*[Ensuring State Continuity for Confidential Computing: A Blockchain-based Approach [IEEE Transactions on Dependable and Secure Computing 2024]](https://www.computer.org/csdl/journal/tq/5555/01/10480251/1VCTTn3moIo)
+クラウド上のSGX Enclaveの状態を確認するBlockChain技術のNarrator-Pro
+
+#### 2024/03/23
 *[GhostRace: Exploiting and Mitigating Speculative Race Conditions [USENIX Sec24]](https://download.vusec.net/papers/ghostrace_sec24.pdf)
 GhostRaceは投機実行とレースコンディションを組み合わせた攻撃。
 SGXでもGhostRace的な攻撃の可能性が指摘されている。
@@ -35,9 +55,6 @@ EnclaveのFPGA実装については興味あり。
 *[Towards Verifiable FHE in Practice: Proving Correct Execution of TFHE's Bootstrapping using plonky2 [ePrint 2024]](https://eprint.iacr.org/2024/451.pdf)
 証明可能完全準同型暗号？
 ここまで追い切れていない。
-
-*[
-
 
 #### 2024/03/16
 *[From Interaction to Independence: zkSNARKs for Transparent and Non-Interactive Remote Attestation [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-815-paper.pdf)
