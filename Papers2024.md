@@ -6,7 +6,7 @@ Arm CCAはまだCPUがないがArm’s Fixed Virtual Platforms (FVP) を使っ�
 
 *[Side-Channel Attacks: A Short Tour [IEEE Security & Privacy, Vol22-2, 2024]](https://ieeexplore.ieee.org/abstract/document/10488833)
 サイドチャネル攻撃についての良くまとまっている。
-TEEに対するサイドチャネル攻撃についての記述もあり。
+TEEに対するサイドチャネル攻撃についての記述もあり。私の古い論文の参照されています。
 
 #### 2024/03/30
 *[Trusted Computing Architectures for IoT Devices [Applied Reconfigurable Computing (ARC 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-55673-9_17)
