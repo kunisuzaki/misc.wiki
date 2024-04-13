@@ -1,3 +1,39 @@
+#### 2024/04/13
+*[WESEE: Using Malicious #VC Interrupts to Break AMD SEV-SNP [IEEE S&P 24]](https://arxiv.org/pdf/2404.03526.pdf)
+ AMD SEV-SNPで導入された VC(VMM Communication Exception)を悪用してNGINXのためのkTLS鍵を取得できる。
+github
+https://ahoi-attacks.github.io/wesee/
+CVE-2024-25742が予定。
+
+*[Secure Computing: NGSCB's Journey and Windows Security Impact [IEEE AUTOCOM 24]](https://ieeexplore.ieee.org/abstract/document/10486163)
+NGSCB (Next-Generation Secure Computing Base) が遭遇した懐疑と批判について。Windowsへの影響。
+
+
+*[Heckler: Breaking Confidential VMs with Malicious Interrupts [arXiv24]](https://arxiv.org/html/2404.03387v1)
+WESEE論文の著者(Shweta Shinde ETH Zurichグループ)で行ったAMD SEV-SNPおよびIntel TDXのVMに対する割込みによる攻撃。WESEEの更なる拡張みたい。
+github
+https://ahoi-attacks.github.io/heckler/
+
+*[LightFAt: Mitigating Control-flow Explosion via Lightweight PMU-based Control-flow Attestation [HOST 24]](https://arxiv.org/pdf/2404.02608.pdf)
+Performance Monitor Unit (PMU)をベースにしたコントロールフローアテステーション
+PMUベースは面白いかも。
+
+*[Formal Specification of Trusted Execution Environment APIs [Fundamental Approaches to Software Engineering (FASE24)]](https://link.springer.com/chapter/10.1007/978-3-031-57259-3_5)
+ARM TrustZoneのMQT-TZのAPIを形式検証 https://github.com/mqttz/mqttz
+
+*[vKernel: Enhancing Container Isolation via Private Code and Data [IEEE Trans. Compter 24]](https://www.computer.org/csdl/journal/tc/5555/01/10494778/1VYPVnYlVFS)
+コンテナの隔離実行環境。
+ホストカーネルに送信されたリクエストをインターセプトし、コンテナ固有のセキュリティ ルール、機能、データが実装される vKI にリダイレクト
+
+*[FastSGX: A Message-Passing Based Runtime for SGX [International Conference on Advanced Information Networking and Applications (AINA 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-57916-5_7)
+セキュア モードに切り替えるのコストを解決するFastSGX。
+類似
+HotCalls [ISCA17]
+Switchless Calls [SysTEX18]
+
+*[Stream Processing with Adaptive Edge-Enhanced Confidential Computing [EdgeSys ’24]](https://security.csl.toronto.edu/wp-content/uploads/2024/04/yyan-edgesys2024-stream-cca.pdf)
+分散エンジン(ストリームプロセッシング)のApache flinkをコンフィデンシャルコンピューティング(AMD SEV)に拡張する話。
+
 #### 2024/04/06
 *[GuaranTEE: Towards Attestable and Private ML with CCA [EuroMLSys24]](https://arxiv.org/pdf/2404.00190.pdf)
 Arm CCAを使ったプライバシーと監査可能性を有する機械学習環境。
