@@ -27,13 +27,6 @@ TPMベースのリモートアテステーションのデータ解析
 *[Confidential Federated Computations [arXiv24]](https://arxiv.org/pdf/2404.10764.pdf)
 Google Researhによる trusted execution environments (TEEs)を活用したfederated computations
 
-*[
-
-*[
-
-*[
-
-
 #### 2024/04/13
 *[WESEE: Using Malicious #VC Interrupts to Break AMD SEV-SNP [IEEE S&P 24]](https://arxiv.org/pdf/2404.03526.pdf)
  AMD SEV-SNPで導入された VC(VMM Communication Exception)を悪用してNGINXのためのkTLS鍵を取得できる。
