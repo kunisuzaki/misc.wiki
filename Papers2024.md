@@ -1,4 +1,40 @@
 #### 2024/04/13
+*[V2FS: A Verifiable Virtual Filesystem for Multi-Chain Query Authentication [ICDE24]](https://xuc.me/file/paper/ICDE24.pdf)
+SGXベースの分散型認証フレームワークDCert[Middleware22]を活用したverifiable virtual filesystemの提案。
+Merkle-based Authenticated Data Structure (ADS)を使う。
+
+*[FTC: A Universal Framework for Fault-Injection Attack Detection and Prevention [IEEE Trans VLSI 24]](https://www.computer.org/csdl/journal/si/5555/01/10496595/1W574OIuDq8)
+オンチップ遅延ベースの故障時間コンバータ (FTC: fault-to-time converter) センサーを使用して、フォールトインジェクション攻撃を検出するソリューション
+
+*[CROSSCON: Interoperable IoT Security Stack for Embedded Connected Devices [Embedded World EU 24]](https://repositorium.sdum.uminho.pt/bitstream/1822/90953/1/ewC2024_13364_CROSSCON_Security_Stack_Tiago_Gomes.pdf)
+RISC-V BaoベースのハイパーバイザーCROSSCON。
+https://github.com/bao-project/bao-hypervisor/blob/main/README.md
+TEEはArmのTrustZoneでも対応している。
+
+*[Securing Monolithic Kernels using Compartmentalization [arXiv24]](https://arxiv.org/pdf/2404.08716.pdf)
+OSカーネルのコンパートメント(隔離)化に関するサーベイ的な論文。
+
+*[Preventing Kernel Hacks with HAKCs [NDSS22]](https://www.ndss-symposium.org/ndss-paper/auto-draft-257/)
+Hardware-Assisted Kernel Compartmentalization (HAKC)に惹かれる。
+ARM Pointer Authentication (PAC)とMemory Tagging Extension(MTE)を活用
+https://github.com/mit-ll/HAKC
+関連MIT Ph.D Thesis
+https://dspace.mit.edu/bitstream/handle/1721.1/139903/Giannaris-yiannig-meng-eecs-2021-thesis.pdf
+
+*[APPLYING ELASTICSEARCH FOR REMOTE ATTESTATION DATA ANALYSIS IN DIGITAL FORENSICS [Master’s Thesis University of Oulu 2024]](https://oulurepo.oulu.fi/bitstream/handle/10024/48767/nbnfioulu-202404152736.pdf)
+TPMベースのリモートアテステーションのデータ解析
+
+*[Confidential Federated Computations [arXiv24]](https://arxiv.org/pdf/2404.10764.pdf)
+Google Researhによる trusted execution environments (TEEs)を活用したfederated computations
+
+*[
+
+*[
+
+*[
+
+
+#### 2024/04/13
 *[WESEE: Using Malicious #VC Interrupts to Break AMD SEV-SNP [IEEE S&P 24]](https://arxiv.org/pdf/2404.03526.pdf)
  AMD SEV-SNPで導入された VC(VMM Communication Exception)を悪用してNGINXのためのkTLS鍵を取得できる。
 github
