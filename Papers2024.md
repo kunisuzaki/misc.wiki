@@ -1,4 +1,55 @@
-#### 2024/04/13
+#### 2024/04/27
+*[Cherifying Linux: A Practical View on using CHERI [EuroSec2024]](https://dl.acm.org/doi/pdf/10.1145/3642974.3652282)
+RISC-VベースのCHERI capabilitiy上のLinuxの強化点。
+Missing Pointer Provenance (MPP)
+Raw Copy (RCP)
+Intentional Overflow (IOF)
+Heap Allocator (HAC)
+Github
+https://github.com/cheri-linux
+
+*[TEEM: A CPU Emulator for Teaching Transient Execution Attacks [Sicherheit 2024]](https://dl.gi.de/server/api/core/bitstreams/fc1171e6-dfc2-4586-addf-92dd67fe93f7/content)
+SpectreやMeltdown攻撃を教育するためのエミュレータ。
+github https://github.com/teem-cpu/teem
+
+*[System Call Interposition Without Compromise [DSN 2024]](https://gulmezmerve.github.io/files/2024-lazypoline.pdf)
+hybrid interposition mechanism based on Syscall User Dispatch (SUD)
+github https://github.com/lazypoline/lazypoline
+
+*[Evaluation of the Trust Zone Model with the Information Flow Control [Advanced Information Networking and Applications (AINA) 2024]](https://link.springer.com/chapter/10.1007/978-3-031-57840-3_4)
+TrustZone内のコントロールフロー解析には興味がある。
+
+*[Trust Zone Model with the Mandatory Access Control Model  Advances in Internet, Data & Web Technologies  Conference paper 2024]](https://link.springer.com/chapter/10.1007/978-3-031-53555-0_49)
+同じ著者によるTZMAC (Trust Zone with Mandatory Access Control)
+
+*[SoK: A Comparison Study of Arm TrustZone and CCA [SEED 2024]](https://cse.sustech.edu.cn/faculty/~zhangfw/paper/sok-seed24.pdf)
+Armv9-Aで導入された新しいTEEであるCCA: Confidential Computing Architecureと既存のTrustZoneとの比較。
+CCAはVM型であるのに対してTruztZoneはプロセス型
+
+*[Adding Arm RME/CCA Support in Confidential Containers[Open Source Summit NA 2024]](https://ossna2024.sched.com/event/1aBNq/adding-arm-rmecca-support-in-confidential-containers-kevin-zhao-linaro)
+が発表されてYouTubeビデオも出ている。
+https://www.youtube.com/watch?v=PhyG43yi8pY&ab_channel=TheLinuxFoundation
+
+*[Extending the Remote Attestation capabilities of the Enarx framework [Master Thesis 2024]](https://webthesis.biblio.polito.it/secure/31077/1/tesi.pdf)
+リモートアテステーションの修士論文として参考にしたい
+
+*[Post-quantum algorithms support in Trusted Execution Environment[Master Thesis 2024]](https://webthesis.biblio.polito.it/secure/31076/1/tesi.pdf)
+同じく修士論文。
+RISC-VのKeystoneをTEEとして耐量子暗号のサポートについて
+
+*[SIGY: Breaking Intel SGX Enclaves with Malicious Exceptions & Signal [arXiv24]](https://arxiv.org/pdf/2404.13998)
+Intel SGXに対する攻撃。
+ETH Z ̈urichのShweta Shinde先生の研究
+
+*[sIOPMP: Scalable and Efficient I/O Protection for TEEs [ASPLOS24]](https://dl.acm.org/doi/pdf/10.1145/3620665.3640378)
+TEEのIOPMPの論文。
+上海交通大学Haibo Chen先生
+
+*[Janus: A Trusted Execution Environment Approach for Attack Detection in Industrial Robot Controllers [IEEE Trans Emerging Topics in Computing 24]](https://www.computer.org/csdl/journal/ec/5555/01/10508318/1Wp1XXIaRws)
+TEEのロボットコントローラ利用。
+Arm Cortex-M TrustZoneがベース
+
+#### 2024/04/20
 *[V2FS: A Verifiable Virtual Filesystem for Multi-Chain Query Authentication [ICDE24]](https://xuc.me/file/paper/ICDE24.pdf)
 SGXベースの分散型認証フレームワークDCert[Middleware22]を活用したverifiable virtual filesystemの提案。
 Merkle-based Authenticated Data Structure (ADS)を使う。
