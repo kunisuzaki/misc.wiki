@@ -1,3 +1,48 @@
+#### 2024/05/04
+*[New Hash-based Enhanced Privacy ID Signature Scheme [ePrint 2024]](https://eprint.iacr.org/2024/651)ハッシュベースの耐量子EPID（Enhanced Privacy ID）が提案。EU研究プロジェクトHorizonの一つ
+FutureTPM
+[https://futuretpm-project.technikon.com](https://t.co/sQVk564A9T)
+から始まって、現在の
+REWRITE
+[https://rewire-he.eu](https://t.co/dvhSek8iCH)
+ENTRUST
+[https://entrust-project.eu](https://t.co/zcyshTBFLO)
+でサポート。きちんとした研究体制
+
+*[Armored Core of PKI: Remove Signing Keys for CA via Physically Unclonable Function [arXiv24]](https://arxiv.org/pdf/2404.15582)
+Figure 1: PKI/CA Vulnerabilities でPKI脆弱性の歴史を
+insecure implementation
+vulnerable configuration
+ insufficient key protection
+に分けた解説が参考になる
+
+*[Survey of research on confidential computing [IET Communications 2024]](https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cmu2.12759)
+コンフィデンシャルコンピューティングのサーベイ論文。
+Figure1で
+First Stage (TPM), 
+Second Stage (TEE), 
+Third Stage (CC)
+と分けているのが興味深い。
+
+*[Protecting Confidential Virtual Machines from Hardware Performance Counter Side Channels [DNS 24]](https://tianweiz07.github.io/Papers/24-dsn.pdf)
+HPC(Hardware Performance Counter)ベースのサイドチャネル攻撃を自動で解析するAegisの提案。
+githubが無いの残念。
+
+*[Serverless Confidential Containers: Challenges and Opportunities [SESAME ’24 Workshop on SErverless Systems, Applications and MEthodologies]](https://dl.acm.org/doi/pdf/10.1145/3642977.3652097)
+サーバレスコンピューティングとコンフィデンシャルコンピューティングが合体？
+ハードウェアのRoot of Trustは？
+
+*[A Systematic Investigation of Hardware and Software　in Electric Vehicular Platform [ACM Southeast Conference 2024](https://dl.acm.org/doi/pdf/10.1145/3603287.3651203)
+電気自動車内のコンピューティングの変遷。
+やはりTeslaが参考になる。
+
+*[Secure Generic Remote Workflow Execution with TEEs [WiDE '24]](https://dl.acm.org/doi/pdf/10.1145/3642978.3652834)
+EuroSys併設のWorkshop on Workflows in Distributed Environments論文。
+SGXベースでWorkflowを取得する提案
+
+*[TeleVM: A Lightweight Virtual Machine for RISC-V Architecture [IEEE Computer Architecture Letters 2024]](https://ieeexplore.ieee.org/abstract/document/10510573)
+RISC-VのVMは大変興味がある。
+
 #### 2024/04/27
 *[Cherifying Linux: A Practical View on using CHERI [EuroSec2024]](https://dl.acm.org/doi/pdf/10.1145/3642974.3652282)
 RISC-VベースのCHERI capabilitiy上のLinuxの強化点。
