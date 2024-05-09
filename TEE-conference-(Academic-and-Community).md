@@ -9,7 +9,7 @@ https://www.asianhost.org/2024/
 -  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2024, January 29-30
 https://seed-symposium.org/2024/
 
--  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2024, November
+-  Hardware and Architectural Support for Security and Privacy (HASP) 2024, November
 https://www.haspworkshop.org/2024/index.html
 
 - 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8)
