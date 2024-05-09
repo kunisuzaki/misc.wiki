@@ -3,16 +3,16 @@
 -  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/6-9)
 http://www.hostsymposium.org/
 
-- Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2023/Dec/13-15)
-https://www.asianhost.org/2023/
+- Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2024/Dec/16-18) @Kobe Japan, submit deadline July 14, 2024, 23:59:59 JST
+https://www.asianhost.org/2024/
 
 -  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2024, January 29-30
 https://seed-symposium.org/2024/
 
--  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2023, October 29
-https://www.haspworkshop.org/
+-  Hardware and Architectural Support for Security and Privacy (HASP) with MICRO 2024, November
+https://www.haspworkshop.org/2024/index.html
 
-- 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8) Submit deadline March 14, 2024 (23:59 AoE)
+- 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8)
 https://systex24.github.io/ 
  
 - Zero Trust Hardware Architectures Workshop (ZTHA) 2023 (2023/November/2) In person workshop
@@ -56,10 +56,15 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 -  HOST 2023 http://www.hostsymposium.org/host2023/index2023.php
 <br>
 
+-  AsianHOST 2023 https://www.asianhost.org/2023/
+
+<br>
+
 * SEED 2022 https://seed22.engr.uconn.edu/
 * SEED 2021 https://www.seed-symposium.org/2021/program.html
 <br>
 
+* HASP 2023 with MICRO 2023 https://www.haspworkshop.org/2024/index.html
 * HASP 2022 with MICRO 2022 https://www.haspworkshop.org/2022/index.html
 * HASP 2021 with MICRO 2021 https://www.haspworkshop.org/2021/program.html
 * HASP 2020 with MICRO 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
