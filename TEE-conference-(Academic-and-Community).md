@@ -57,7 +57,13 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 <br>
 
 -  AsianHOST 2023 https://www.asianhost.org/2023/
-
+-  AsianHOST 2022 https://www.asianhost.org/2022/
+-  AsianHOST 2021 https://www.asianhost.org/2021/
+-  AsianHOST 2020 https://www.asianhost.org/2020/
+-  AsianHOST 2019 https://www.asianhost.org/2019/
+-  AsianHOST 2018 https://www.asianhost.org/2018/
+-  AsianHOST 2017 https://www.asianhost.org/2017/
+-  AsianHOST 2016 https://www.asianhost.org/2016/
 <br>
 
 * SEED 2022 https://seed22.engr.uconn.edu/
