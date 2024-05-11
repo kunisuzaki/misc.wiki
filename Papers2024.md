@@ -1,4 +1,45 @@
 #### 2024/05/04
+*[ESem: To Harden Process Synchronization for Servers [AsiaCCS2024]](https://fengweiz.github.io/paper/esem-asiaccs24.pdf)
+SGXエンクレーブ内にすべてのセマフォをカプセル化Enclave-Semaphore service (ESem)の提案。
+Switchless calls [SysTEX’18]がキーテクノロジーになっている。
+
+*[Towards Trust Proof for Secure Confidential Virtual Machines [arXiv24]](https://arxiv.org/pdf/2405.01030)
+AMD SEVのVM型TEEではvTPMベースのtrust proofがあるが、vTPMがRoot of Trustでない。
+これを解決するTrusted Complete Chain for the CVM (T3CVM)の提案。
+
+*[EL3XIR: Fuzzing COTS Secure Monitors [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/lindenmeier)
+TrustZoneのTEEソフトウェアスタックのバグを検出するために特権が一番高いEL3のSecure MonitorをFuzzするEL3XIR。
+ソースはまだない
+https://github.com/HexHive/EL3XIR
+
+*[HYPERPILL: Fuzzing for Hypervisor-bugs by Leveraging the Hardware Virtualization Interface [USENIX Sec 24]](https://hexhive.epfl.ch/publications/files/24SEC3.pdf)
+ハードウェア仮想化インターフェースを活用してハイパーバイザーのスナップショットを作成し、それをFuzzするHYPERPILL
+https://github.com/HexHive/HyperPill
+
+*[SeaK: Rethinking the Design of a Secure Allocator for OS Kernel [USENIX Sec 24]](https://www.usenix.org/system/files/sec24fall-prepub-1504-wang-zicheng.pdf)
+ヒープベースの悪用がLinux カーネルに対する最も有力な攻撃なので安全なカーネル アロケータの設計を再考。
+https://github.com/a8stract-lab/SeaK
+
+*[SafeFetch: Practical Double-Fetch Protection with Kernel-Fetch Caching [USENIX Sec 24]](https://www.usenix.org/system/files/sec24fall-prepub-1439-duta.pdf)
+Linuxカーネル内のシステムコール実行でサニタイズなしに同じユーザーデータを2回取得することから発生するDouble-fetchバグを防ぐSafeFetch
+
+*[Flash controller-based secure execution environment for protecting code confidentiality [Journal of Systems Architecture 24]](https://www.sciencedirect.com/science/article/pii/S1383762124001097)
+IoTデバイスではTEEが高価なので安価に作れるフラッシュコントローラーベースの安全な実行環境 (FCSEE) 。
+Trans-Flash cardで実装。
+
+*[A Logic of Sattestation [IEEE Computer Security Foundations Symposium(CSF’24)]](https://arxiv.org/pdf/2405.01809)
+URLに公開鍵へのコミットメントを含むSelf-Authenticating Traditional Addresses (SATAs) 。
+これちょっと興味深い。
+
+*[SSI4IoT: Unlocking the Potential of IoT Tailored Self-Sovereign Identity [arXiv24]](https://arxiv.org/pdf/2405.02476)
+人中心だった自己主権型アイデンティティ（SSI）をIoTに適用する話。
+有効期間、相互運用性のレベル、使用範囲に関して、IoTコンテキストでのVC(Verifiable Credential)を提供する
+
+*[SAFEHIVE: Secure Attestation Framework for Embedded and Heterogeneous IoT Devices in Variable Environments　[ACM Workshop on Secure and Trustworthy Cyber-Physical Systems(SaT-CPS'24)]](https://iris.polito.it/handle/11583/2988270)
+IoTのAttestationフレームワーク。
+Swarm Attestation (SA)が中心？
+
+#### 2024/05/04
 *[New Hash-based Enhanced Privacy ID Signature Scheme [ePrint 2024]](https://eprint.iacr.org/2024/651)ハッシュベースの耐量子EPID（Enhanced Privacy ID）が提案。EU研究プロジェクトHorizonの一つ
 FutureTPM
 [https://futuretpm-project.technikon.com](https://t.co/sQVk564A9T)
