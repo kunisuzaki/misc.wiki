@@ -27,22 +27,9 @@ https://github.com/ptrchv/STM32-IntermittentSecurity
 URLからたぶんSysTex論文。
 商用クラウドが提供するCVM(Confidential VM)について、TEEハードウェアとソフトウェアスタック全体の検証。
 
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
+*[Counter-light Memory Encryption [ISCA 24]](https://people.cs.vt.edu/xunj/publications/heap_lab_isca2024_counterlight_preprint.pdf)
+Intel SGXv1にカウンターモードメモリ暗号化があったが、SGXv2やAMD SEVでは大規模メモリをサポートするためにカウンターレスになった。
+この論文では両者を取り入れる提案。
 
 
 #### 2024/05/11
