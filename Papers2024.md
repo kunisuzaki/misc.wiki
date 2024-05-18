@@ -1,3 +1,50 @@
+#### 2024/05/18
+*[Standard-Based Remote Attestation: The Veraison Project  [ITASEC 2024]](https://iris.polito.it/handle/11583/2988310)
+Armが支援するリモートアテステーションのVeraisonの解説
+
+*[Universal Remote Attestation for Cloud and Edge Platforms [ARES23]](https://dl.acm.org/doi/10.1145/3600160.3600171)
+リモートアテステーションの比較図がよい
+
+*[SoK: A Comprehensive Analysis and Evaluation of Docker Container Attack and Defense Mechanisms [IEEE S&P 24]](https://www.computer.org/csdl/proceedings-article/sp/2024/313000a207/1WPcYzKr996)
+Docker Containerの攻撃と防御のサーベイがよい。さすがIEEE S&P。
+面白いのがPDFの最後にMeta-Reviewがついていたの事。
+
+*[HSP-V: Hypervisor-less Static Partitioning for RISC-V COTS Platforms [IEEE ACCESS 24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10528286)
+ハイパーバイザーを使わすに仮想化を実現するStatic Partitioning。
+Domainを分けてLinuxをFreeRTOSを実行する。
+IBMのLPar(Logical Partitioning)を連想。
+SANDRO PINTO先生
+
+*[Network Applications of Trusted Execution Environments [2024]](https://www.net.in.tum.de/fileadmin/TUM/NET/NET-2024-04-1/NET-2024-04-1_12.pdf)
+ネットワーキングに焦点を当てたTEE技術
+
+*[Secure Intermittent Computing with ARM TrustZone on the Cortex-M [2024]](https://www.beetzsee.de/posts/papers/2024-systex-intermittent.pdf)
+Arm Cortex-MのTurstZoneをチェックポイントに使う話。
+ソースコード
+https://github.com/ptrchv/STM32-IntermittentSecurity
+
+*[Understanding Trust Relationships in Cloud-Based Confidential Computing [SysTex24]](https://www.beetzsee.de/posts/papers/2024-systex-cloud-tee.pdf)
+URLからたぶんSysTex論文。
+商用クラウドが提供するCVM(Confidential VM)について、TEEハードウェアとソフトウェアスタック全体の検証。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 #### 2024/05/11
 *[ESem: To Harden Process Synchronization for Servers [AsiaCCS2024]](https://fengweiz.github.io/paper/esem-asiaccs24.pdf)
 SGXエンクレーブ内にすべてのセマフォをカプセル化Enclave-Semaphore service (ESem)の提案。
