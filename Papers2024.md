@@ -1,5 +1,5 @@
 #### 2024/05/18
-*[TEE-Time: A Dynamic Cache Timing Analysis Tool for Trusted Execution Environments[2024 25th International Symposium on Quality Electronic Design (ISQED)](https://ieeexplore.ieee.org/abstract/document/10528744/)
+*[TEE-Time: A Dynamic Cache Timing Analysis Tool for Trusted Execution Environments[2024 25th International Symposium on Quality Electronic Design (ISQED)]](https://ieeexplore.ieee.org/abstract/document/10528744/)
 Arm TrustZoneのOP-TEE内の定数時間の RSA 実装で実際の脆弱性を検出する
 
 *[Elevating Security with Arm CCA: Attestation and verification are integral to adopting confidential computing [ACM Queue, 2024]](https://dl.acm.org/doi/pdf/10.1145/3664291)
