@@ -1,4 +1,28 @@
 #### 2024/05/18
+*[TEE-Time: A Dynamic Cache Timing Analysis Tool for Trusted Execution Environments[2024 25th International Symposium on Quality Electronic Design (ISQED)](https://ieeexplore.ieee.org/abstract/document/10528744/)
+Arm TrustZoneのOP-TEE内の定数時間の RSA 実装で実際の脆弱性を検出する
+
+*[Elevating Security with Arm CCA: Attestation and verification are integral to adopting confidential computing [ACM Queue, 2024]](https://dl.acm.org/doi/pdf/10.1145/3664291)
+Arm CCAのクラウドのコンフィデンシャルコンピューティングのためのアテステーションの紹介
+
+*[Confidential Computing or Cryptographic Computing?: Tradeoffs between cryptography and hardware enclaves [ACM Qeue 24]](https://dl.acm.org/doi/pdf/10.1145/3664295)
+ACM Qeueの特集の一つ。
+TEE/Confidential Computingと暗号計算MPCなどの比較
+
+*[Confidential Container Groups: Implementing confidential computing on Azure container instances [ACM Qeue 24]](https://dl.acm.org/doi/pdf/10.1145/3664293)
+ACM Qeueの特集の一つ。
+コンフィデンシャルコンテナーの解説
+
+*[Trusting the Cloud-Native Edge: Remotely Attested Kubernetes Workers [IEEE ICCCN 2024]](https://arxiv.org/abs/2405.10131)
+Kubernetes ワーカー ノードをTPM(Trusted Platform Module)のMesured Boot ＋ Remote Attestationで守る
+
+*[Verifying Hardware Security Modules With True Random Number Generators [MIT Master Thesis 2024]](https://pdos.csail.mit.edu/papers/zhao-meng.pdf)
+真正乱数生成器付きHSMには興味があり。
+
+*[Design and Deploy Microsoft Defender for IoT [Springer 2024]](https://link.springer.com/book/10.1007/979-8-8688-0239-3)
+IoT用のMicrosoft Defenderは面白そう。
+
+#### 2024/05/18
 *[Standard-Based Remote Attestation: The Veraison Project  [ITASEC 2024]](https://iris.polito.it/handle/11583/2988310)
 Armが支援するリモートアテステーションのVeraisonの解説
 
