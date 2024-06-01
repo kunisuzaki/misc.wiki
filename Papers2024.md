@@ -1,3 +1,22 @@
+#### 2024/06/01
+*[Combining Asynchronous Task Parallelism and Intel SGX for Secure Deep Learning [IEEE European Dependable Computing Conference (EDCC24)]](https://www.computer.org/csdl/proceedings-article/edcc/2024/606800a097/1X9zl7xHlkY)
+タスクベースプログラミング モデル(OmpS https://pm.bsc.es/ompss )とSGXを組み合わせたSGX-OmpSsの提案
+
+*[TICAL: Trusted and Integrity-protected Compilation of AppLications [IEEE European Dependable Computing Conference (EDCC24)]](https://www.computer.org/csdl/proceedings-article/edcc/2024/606800a025/1X9zm3A6fgQ)
+TEEのアプリのビルド時の整合性と機密性の保護するCI/CD。監査ログで TEE を強化して説明責任。
+面白そう by Christof Fetzer先生
+
+*[GENESIS: A Generalizable, Efficient, and Secure Intra-kernel Privilege Separation [ACM SAC 24]](https://dl.acm.org/doi/pdf/10.1145/3605098.3635951)
+仮想化を使わずにOuter KernelとInner Kernelに分けてカーネル分離の一般化を行うGENESIS。
+ソース
+https://github.com/KAIST-CysecLab/GENESIS
+
+*[Do Not Trust Power Management: Challenges and Hints for Securing Future Trusted Execution Environments [arXiv24]](https://arxiv.org/pdf/2405.15537)
+SGXなどでは電力消費に対する攻撃が提案されおり、そのサーベイを行って、RISC-V TEEでの対処提案。
+
+*[DICEguard: enhancing DICE security for IoT devices with periodic memory forensics [The Journal of Supercomputing, 2024]](https://link.springer.com/article/10.1007/s11227-024-06194-7)
+DICE ベースの認証はリモート攻撃に対して脆弱である。定期的なメモリフォレンジック (PMF) 手法を組み込んだことDICEguardの提案
+
 #### 2024/05/18
 *[TEE-Time: A Dynamic Cache Timing Analysis Tool for Trusted Execution Environments[2024 25th International Symposium on Quality Electronic Design (ISQED)]](https://ieeexplore.ieee.org/abstract/document/10528744/)
 Arm TrustZoneのOP-TEE内の定数時間の RSA 実装で実際の脆弱性を検出する
