@@ -1,3 +1,33 @@
+#### 2024/06/08
+*[Collaborative, Segregated NIZK (CoSNIZK) and More Efficient Lattice-Based Direct Anonymous Attestation [ePrint 24]](https://eprint.iacr.org/2024/864.pdf)
+協力型分離非対話型ゼロ知識(CoSNIZK)を定義して、TPMで使われているRemote Attestationに適用する論文。
+これは注目。
+
+*[PATAT: An Open Source Attestation Mechanism for Trusted Execution Environments on TrustZone devices [University of Twente Student Theses 2024]](https://[essay.utwente.nl/99199/1/Nijeboer_MA_EEMCS.pdf](https://essay.utwente.nl/99199/1/Nijeboer_MA_EEMCS.pdf))
+OP-TEE上にRustで実装されたRemote Attestation。
+githubありQEMU-Dockerで試せるらしい
+https://github.com/NijeboerFrank/patat-protocol
+
+*[The Price of Privacy: A Performance Study of Confidential Virtual Machines for Database Systems [Data Management on New Hardware (DaMon24)]](
+https://dl.acm.org/doi/abs/10.1145/3662010.3663440)
+コンフィデンシャルVMでは通常のVMよりメモリ、ディスク、ネットワークに負荷掛かることを示した論文
+
+*[HClave: An isolated execution environment design for hypervisor runtime security [Computers & Security 24]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824002256)
+ハイパーバイザーのランタイムセキュリティを強化する分離実行環境手法の提案。
+ VM の影響を VM ごとの HCave インスタンスに制限する。
+
+*[SNPGuard: Remote Attestation of SEV-SNP VMs Using Open Source Tools [SysTex24]](https://arxiv.org/pdf/2406.01186)
+AMD SEV-SNP(Secure Encrypted Virtualization - Secure
+Nested Paging) のVMを対象にBoot Chainを検証するSNPGuardの提案。
+github
+https://github.com/SNPGuard/snp-guard
+
+*[Object-oriented Unified Encrypted Memory Management for Heterogeneous Memory Architectures [ACM Management of Data 2024]](https://dl.acm.org/doi/abs/10.1145/3654958)
+オブジェクト指向の異種メモリシステムにおけるデータセキュリティを確保するためUnified Encrypted Memory (UEM)提案
+
+*[A Survey of Unikernel Security: Insights and Trends from a Quantitative Analysis [arXiv 24]](https://arxiv.org/pdf/2406.01872)
+UnikernelがSoftware Guard Extensions (SGX) や Memory Protection Keys (MPK)を活用している話が面白い。
+
 #### 2024/06/01
 *[Combining Asynchronous Task Parallelism and Intel SGX for Secure Deep Learning [IEEE European Dependable Computing Conference (EDCC24)]](https://www.computer.org/csdl/proceedings-article/edcc/2024/606800a097/1X9zl7xHlkY)
 タスクベースプログラミング モデル(OmpS https://pm.bsc.es/ompss )とSGXを組み合わせたSGX-OmpSsの提案
@@ -17,7 +47,7 @@ SGXなどでは電力消費に対する攻撃が提案されおり、そのサ�
 *[DICEguard: enhancing DICE security for IoT devices with periodic memory forensics [The Journal of Supercomputing, 2024]](https://link.springer.com/article/10.1007/s11227-024-06194-7)
 DICE ベースの認証はリモート攻撃に対して脆弱である。定期的なメモリフォレンジック (PMF) 手法を組み込んだことDICEguardの提案
 
-#### 2024/05/18
+#### 2024/05/25
 *[TEE-Time: A Dynamic Cache Timing Analysis Tool for Trusted Execution Environments[2024 25th International Symposium on Quality Electronic Design (ISQED)]](https://ieeexplore.ieee.org/abstract/document/10528744/)
 Arm TrustZoneのOP-TEE内の定数時間の RSA 実装で実際の脆弱性を検出する
 
