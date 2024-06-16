@@ -1,3 +1,53 @@
+#### 2024/06/15
+*[Oblivious RAM in Scalable SGX [MS theiss, Vernia Tech 24]](https://vtechworks.lib.vt.edu/items/d616ec8a-78cf-4990-b64d-24a7d72cc89a/full)
+SGX内のORAMは早稲田の清水先生のところでも行っていた。
+こちらはよりメモリの大きいScalable SGX。
+
+*[A keystone extension to defend against cache timing attacks [Computer Network Security and Software Engineering (CNSSE 2024)]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13175/131751K/A-keystone-extension-to-defend-against-cache-timing-attacks/10.1117/12.3032012.short)
+RISC-V Keystoneのキャッシュタイミング攻撃に耐性のある提案らしい。
+
+*[Verifying Memory Confidentiality and Integrity of Intel TDX Trusted Execution Environments [HOST 24]](https://www.computer.org/csdl/proceedings-article/host/2024/10545349/1XysYqCOBws)
+Intel TDXのメモリ機密性、完全性、リプレイ攻撃耐性が必要となるため、これらが機能していることの調査論文。
+
+*[FitBit: Ensuring Robust and Secure Execution Through Runtime-Generated Stressmarks [HOST24]](https://ieeexplore.ieee.org/abstract/document/10545416)
+電源に対する攻撃であるUnit-level Power Viruses (UPVs)により起こるサイレント データ破損 (SDC: Silent Data Corruption) を実行時に検出する FitBit の提案。
+
+*[MCPKI-based certificate chain extension scheme for vTPM [CNSSE 2024]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13175/131751I/MCPKI-based-certificate-chain-extension-scheme-for-vTPM/10.1117/12.3031946.short)
+TPM Reemote AttestaionではPrivacy Certificates Authority (PCA) で負荷が大きいので、Multi-Certificate Public Key Infrastructure (MCPKI) に基づく vTPM 証明書チェーン拡張スキームの提案
+
+*[TrustZoneTunnel: A Cross-World Pattern History Table-Based Microarchitectural Side-Channel Attack [HOST 24]](https://www.computer.org/csdl/proceedings-article/host/2024/10545376/1XysYhRwmyY)
+TrustZone に対する最初のパターン履歴テーブル (PHT: Pattern History Table) を使ったのサイドチャネル攻撃である TrustZoneTunnel を提案
+
+*[TeTPCM: building endogenous trusted computing on trusted execution environment [Computer Network Security and Software Engineering (CNSSE 2024)]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13175/1317511/TeTPCM-building-endogenous-trusted-computing-on-trusted-execution-environment/10.1117/12.3031944.short)
+中国CPUのPhytiumやLoongsonのTEE。
+TeTPCM: TEE Based Endogenous Trusted Platform Control Module (TPCM)
+
+*[Too Hot to Handle: Novel Thermal Side-Channel in Power Attack-Protected Intel Processors [HOST24]](https://ieeexplore.ieee.org/abstract/document/10545405)
+Intel RAPL (Running Average Power Limit)を使った攻撃に対して電力読み取りのランダム化がマイクロコードで提供されているが不十分なことを示した論文
+
+*[App Attestation Service: A Runtime Remote Attestation for User-mode Processes on Windows [CMU Ph.D Thesis 2024]](https://github.com/nandan-desai-extras/AppAttestationService-Windows)
+Widowsプロセスのランタイムリモートアテステーション！ソースも公開されているがビルド方法がない。
+著者に聞く
+github 
+https://github.com/nandan-desai-extras/AppAttestationService-Windows
+
+*[Automated Detection of Cryptographic Inconsistencies in Android’s Keymaster Implementations [MobiSys 24]](https://dl.acm.org/doi/pdf/10.1145/3643832.3661893)
+AKF(Android Keymaster Fuzzer)を作ってKeymaster実装であるTEE(TrustZone)APIの脆弱性調査。
+Titan-Mチップの暗号化バグ（CVE-2019-9465）も検出。
+
+*[CROSSCON: Interoperable IoT Security Stack for Embedded Connected Devices [Embedded World 24]](https://crosscon.eu/sites/crosscon/files/public/content-files/2024-04/ewC2024_13364_CROSSCON_Security_Stack_Tiago_Gomes.pdf)
+EU Horizonの一つであるCROSSCONの紹介。
+TEEやBao Hypervisorなどに惹かれる。
+
+*[DM-TEE: Trusted Execution Environment for Disaggregated Memory [GLSVLSI '24]](https://dl.acm.org/doi/abs/10.1145/3649476.3658702)
+DM-TEE は、従来の TEE をローカル メモリからリモート分散型メモリに拡張。
+TEEにもDisaggregation Architectureがきた。
+
+*[DyFORA: Dynamic Firmware Obfuscation and Remote Attestation using Hardware Signatures [GLSVLSI '24]](https://dl.acm.org/doi/abs/10.1145/3649476.3658715)
+ファームウェアの不正使用を防止のために難読化とランタイムリモートアテステーションの提案。
+
+*[Bootlevel Lightweight Secure Execution Environment [I2CT]](https://ieeexplore.ieee.org/abstract/document/10543460)
+
 #### 2024/06/08
 *[Collaborative, Segregated NIZK (CoSNIZK) and More Efficient Lattice-Based Direct Anonymous Attestation [ePrint 24]](https://eprint.iacr.org/2024/864.pdf)
 協力型分離非対話型ゼロ知識(CoSNIZK)を定義して、TPMで使われているRemote Attestationに適用する論文。
