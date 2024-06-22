@@ -1,3 +1,52 @@
+#### 2024/06/22
+*[A Survey of Hardware Improvements to Secure Program Execution [ACM Computing Survey 2024]](https://dl.acm.org/doi/pdf/10.1145/3672392)
+読まければ。
+TEEばかりでなく
+Intel TXT: Trusted Execution Technology
+Intel MPX: Memory Protection Extensions
+Intel MPK: Memory Protection Keys
+Google Titan
+がある。残念なことにMicrosoft Plutonがない。
+
+*[Hardware Secure Module based Lightweight Conditional Privacy-Preserving Authentication for VANETs [IEEE Transactions on Information Forensics and Security 2024]](https://ieeexplore.ieee.org/abstract/document/10552796)
+自動車アドホックネットワーク VANETでHSMベース＆プライバシー考慮した認証
+
+*[An Industry Interview Study of Software Signing for Supply Chain Security [arXiv 2024]](https://arxiv.org/pdf/2406.08198)
+サプライチェーンで必要となる署名のサーベイ。
+TPMもDELLのサプライチェーンで使われていたと思うがその記述はない。
+
+*[dTEE: A Declarative Approach to Secure IoT Applications Using TrustZone [ACM Information Processing in Sensor Networks (IPSN24)]](https://suntong30.github.io/assets/pdf/IPSN24_dTEE.pdf)
+TEEのプログラミングを容易にする宣言的アプローチであるdTEE
+
+*[Formally Verifying a Rollback-Prevention Protocol for TEEs [International Conference on Formal Techniques for Distributed Objects, Components, and Systems(FORTE 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-62645-6_9)
+形式検証ツールIvyを用いたTEEロールバック防止プロトコル検証。
+ソースコード
+https://github.com/wwl020/TIKS-Proof-in-Ivy
+
+*[Building Your Own Trusted Execution Environments Using FPGA [AsiaCCS 2024]](https://tomal-kuet.github.io/armanuzzaman/downloads/byotee.pdf)
+FPGAを使って動的にTEE環境を作成するBYOTee (Build Your Own Trusted Execution Environments)
+Cora Z7-07S (Arm Cortex-A9内蔵. 140ドル)で評価
+
+*[Architectural Security and Trust Foundation for RISC-V [IEEE 27th International Symposium on Real-Time Distributed Computing (ISORC24)]](https://ieeexplore.ieee.org/abstract/document/10551366)
+TEE によって強制される参照セキュリティと信頼アーキテクチャを提案。
+RISC-Vで評価。
+
+*[TPM Resource Sharing for Embedded System Network Security [International Conference on Applied System Innovation (ICASI24)]](https://ieeexplore.ieee.org/abstract/document/10547999)
+チップTPMとSoftware TPMを使い悪意のあるシステム変更を検出する IBM Attestation Client Server (IBMACS)
+https://ibmswtpm.sourceforge.net/ibmacs.html
+
+*[HETCOM: Heterogeneous Container Migration Based on TEE- or TPM-established Trust [ACM SaT-CPS '24]](https://dl.acm.org/doi/abs/10.1145/3643650.3658610)
+TEEあるいはTPMで信頼を形成された環境に移動できるコンテナ
+
+*[Unleashing OpenTitan's Potential: a Silicon-Ready Embedded Secure Element for Root of Trust and Cryptographic Offloading [arXiv24]](https://arxiv.org/pdf/2406.11558)
+Hardware Root of TrustであるOpen Titanの詳細
+
+*[enCloud: Aspect‐oriented trusted service migration on SGX‐enabled cloud VM [Software: Practice and Experience 2024]](https://onlinelibrary.wiley.com/doi/pdf/10.1002/spe.3357)
+SGXを有効にしたVMでのマイグレーション。
+実装詳細が理解できないけど、できれば素晴らしい。
+ソースが欲しい。
+
+
 #### 2024/06/15
 *[Oblivious RAM in Scalable SGX [MS theiss, Vernia Tech 24]](https://vtechworks.lib.vt.edu/items/d616ec8a-78cf-4990-b64d-24a7d72cc89a/full)
 SGX内のORAMは早稲田の清水先生のところでも行っていた。
