@@ -1,4 +1,39 @@
 #### 2024/06/22
+*[Morpheus: An efficient timing-based attestation framework for safeguarding hypervisor integrity with dynamic trust [Computers & Security 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824002712)
+時間ベースアテステーションに興味があるが、論文詳細が分からない。
+
+*[Supporting Trusted Virtual Machines with Hardware-Based Secure Remote Memory [ACM International Symposium on Memory Management(ISMM ’24)]](https://dl.acm.org/doi/pdf/10.1145/3652024.3665509)
+VM型TEEのメモリをネットワーク分散化する話。アクセスパターンの秘匿(ORAM)あり。
+KVM + FPGA Xilinx Alveo U50で評価
+
+*[Enhancing Security in Cloud-Based VM Migration: A Trust-Centric Hybrid Optimization Approach [International Arab Journal of Information Technology, 2024]](https://iajit.org/upload/files/Enhancing-Security-in-Cloud-Based-VM-Migration-A-Trust-Centric-Hybrid-Optimization-Approach.pdf)
+VMマイグレーションの比較が参考になる。
+実際のクラウドの比較もあるとうれしい。
+
+*[A Survey on Virtual Machine Migration: Challenges, Techniques, and Open Issues [IEEE Communications Surveys & Tutorials 2018]](https://ieeexplore.ieee.org/abstract/document/8260891)
+ちょっと古いがVMマイグレーションのサーベイ。
+同僚だった広渕さんの成果もあり。
+
+*[CHERI: Hardware-Enabled C/C++ Memory Protection at Scale [Security & Privacy, 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10568212)
+Arm Morello と Microsoft CHERIoT Coresの章が今日深い。
+
+*[Elasticlave: An efficient memory model for enclaves [USENIX Sec 22]](https://www.usenix.org/system/files/sec22-yu-jason.pdf)
+TEEのメモリモデルを空間分離モデル (Spatial Isolation Model)として定義。
+複数のデータコピーと暗号化-復号の処理を低減する。
+https://github.com/jasonyu1996/elasticlave
+
+*[Memory Tagging using Cryptographic Integrity on Commodity x86 CPUs [IEEE EuroS&P 2024]](https://pure.tugraz.at/ws/portalfiles/portal/81070637/integritag_cr.pdf)
+Intel Total Memory Encryption-Multi-Key (Intel TME-MK)を活用し、メモリタグ付け機能を提供するIntegriTag。
+Armv8.5-A Memory Tagging Extensionでは4bitで16種類のタグしかないが、IntegriTagは最大15ビットのKeyIDをタグとして使用可能で最大32768種類。
+https://github.com/IntelLabs/TME-MK-Fine-Grained-Encryption-Integrity
+
+*[RISC-V Hypervisor extension formalization in Sail[RISC-V Summit Europe 2024]](https://kuleuven.limo.libis.be/discovery/search?query=any,contains,LIRIAS4161359&tab=LIRIAS&search_scope=lirias_profile&vid=32KUL_KUL:Lirias&offset=0)
+RISC-Vの仮想化拡張の形式検証
+github
+https://github.com/defermelowie/riscv-hext-sail
+
+
+### 2024/06/22
 *[A Survey of Hardware Improvements to Secure Program Execution [ACM Computing Survey 2024]](https://dl.acm.org/doi/pdf/10.1145/3672392)
 読まければ。
 TEEばかりでなく
