@@ -34,6 +34,10 @@ https://github.com/TeeFilter/TeeFilter
 *[Standards-based Remote Attestation for Internet-of-Things Swarms [IEEE International Conference on Robotics and Automation (ICRA), Breaking Swarm Stereotypes workshop 2024]](https://inria.hal.science/hal-04630429/document)
 EPHEMERAL DIFFIE-HELLMAN OVER COSE (EDHOC)プロトコルとRATSのSwam Attestation
 
+*[DeepTrust^RT: Confidential Deep Neural Inference Meets Real-Time! [Euromicro Conference on Real-Time Systems (ECRTS 2024)]](https://drops.dagstuhl.de/storage/00lipics/lipics-vol298-ecrts2024/LIPIcs.ECRTS.2024.13/LIPIcs.ECRTS.2024.13.pdf)
+リアルタイム機械学習TEE。
+Raspberry Pi (OP-TEE)でDNNワークロード(AlexNet-squeezed,Tiny Darknet,YOLOv3-tiny)をDeepTrustRTでテスト
+
 ### 2024/06/29
 *[Morpheus: An efficient timing-based attestation framework for safeguarding hypervisor integrity with dynamic trust [Computers & Security 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824002712)
 時間ベースアテステーションに興味があるが、論文詳細が分からない。
