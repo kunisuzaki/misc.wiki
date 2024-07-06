@@ -1,4 +1,40 @@
-#### 2024/06/22
+### 2024/07/06
+*[Trusted Execution Environments [Springer 2024]Authors: Carlton Shepherd , Konstantinos Markantonakis](https://link.springer.com/book/10.1007/978-3-031-55561-9)
+SpringerからTEEの本が出ている。
+オンラインで購入した。
+TPMやらSmartCardなどの記載もあり良さそう。
+
+*[When Samsung meets MediaTek: the story of a small bug chain [Symposium sur la sécurité des technologies de l'information et des communications(SSTIC2024)]](https://www.sstic.org/media/SSTIC2024/SSTIC-actes/when_vendor1_meets_vendor2_the_story_of_a_small_bu/SSTIC2024-Article-when_vendor1_meets_vendor2_the_story_of_a_small_bug_chain-rossi-bellom_neveu.pdf)
+フランスの会議？だが論文は英語。Leaking secret keysのAndroid Keystore and Hardware-backed Keysが気になる。
+
+*[POSTER: On the Feasibility of Inferring SGX Execution through PMU [AsiaCCS24]](https://dl.acm.org/doi/pdf/10.1145/3634737.3659434)
+Performance Monitoring Unit (PMU) を使ったSGX攻撃に対してIntelはAnti Side-Channel Interface (ASCI)を導入したがその効果は未知数なので評価した。
+Side-Channel Interface (ASCI) disables the PMU when an SGX enclave is runningへー。SGXが有効になるとパフォーマンスモニタが使えなくなるのか。
+
+*[PowSpectre: Powering Up Speculation Attacks with TSX-based Replay [AsiaCCS24]](https://dl.acm.org/doi/abs/10.1145/3634737.3661139)
+トランザクションメモリ (Intel TSX) とRAPLを使ったSGXに対するリプレイ攻撃。
+TSX ベースのリプレイ フレームワークである TMPlayerを作成してPowSpectreを検証。
+
+*[Support Remote Attestation for Decentralized Robot Operating System using Trusted Execution Environment [IEEE International Conference on Blockchain and Cryptocurrency (ICBC24)]](https://www.researchgate.net/profile/Qian-Wang-242/publication/381144090_Support_Remote_Attestation_for_Decentralized_Robot_Operation_System_ROS_using_Trusted_Execution_Environment/links/6672f3141dec0c3c6f91d5f9/Support-Remote-Attestation-for-Decentralized-Robot-Operation-System-ROS-using-Trusted-Execution-Environment.pdf)
+Robot Operating System (ROS2)をSCONEに入れてSGXで守る話。
+
+*[MultiTEE: Distributing Trusted Execution Environments [AsiaCC24]](https://dl.acm.org/doi/abs/10.1145/3634737.3637675)
+異種デバイスクラスター用の分散 TEE アーキテクチャであるMultiTEEを提案。
+欧州デジタル ID (EUDI) ウォレットを部分的に実装。
+TrustZone用teaclaveを使って実装
+https://github.com/apache/incubator-teaclave-trustzone-sdk
+
+*[TeeFilter: High-Assurance Network Filtering Engine for High-End IoT and Edge Devices based on TEEs [AsiaCCS24]](https://dl.acm.org/doi/abs/10.1145/3634737.3637643)
+Arm TrustZoneを使ったネットワーク フィルタリング エンジンである TeeFilter
+https://github.com/TeeFilter/TeeFilter
+
+*[Delegating FIDO Credentials Using Single-use ECDSA Signatures [AsiaCCS24]](https://dl.acm.org/doi/abs/10.1145/3634737.3657004)
+使い捨ての委任可能な署名は安全なハードウェアを想定しているが、これにArm TrustZoneとStrongbox(Secure Element)で対応してFIDO Credentialを委任する
+
+*[Standards-based Remote Attestation for Internet-of-Things Swarms [IEEE International Conference on Robotics and Automation (ICRA), Breaking Swarm Stereotypes workshop 2024]](https://inria.hal.science/hal-04630429/document)
+EPHEMERAL DIFFIE-HELLMAN OVER COSE (EDHOC)プロトコルとRATSのSwam Attestation
+
+### 2024/06/29
 *[Morpheus: An efficient timing-based attestation framework for safeguarding hypervisor integrity with dynamic trust [Computers & Security 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824002712)
 時間ベースアテステーションに興味があるが、論文詳細が分からない。
 
