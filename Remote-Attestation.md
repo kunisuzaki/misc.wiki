@@ -32,6 +32,9 @@
 
 ### AMD SEV
 * [Insecure until proven updated: analyzing AMD SEV's remote attestation[CCS'19]](https://dl.acm.org/doi/pdf/10.1145/3319535.3354216?casa_token=_vzI-oSroM8AAAAA:rA4Z50bxvlaHwotkJ8ysKct0DGhi2_lEY_2jqvg7Gy3IQAlYj0Gx20TC4p0KY2Em7uuAtpXiy_l0rQE)
+* [VirTEE/SEV](https://www.amd.com/ja/developer/sev.html)
+* [SNP-Guard](https://github.com/SNPGuard/snp-guard), [SNPGuard: Remote Attestation of SEV-SNP VMs Using Open Source Tools [SysTex24]](https://arxiv.org/pdf/2406.01186)
+
 
 ### Arm CCA (Confidential Computing Architecure)
 
