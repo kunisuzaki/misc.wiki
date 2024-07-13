@@ -1,3 +1,34 @@
+### 2024/07/13
+*[SEDCPT: A secure and efficient Dynamic Searchable Encryption scheme with cluster padding assisted by TEE, [Journal of Systems Architecture, 2024]](https://www.sciencedirect.com/science/article/abs/pii/S1383762124001589)
+動的検索可能対称暗号化 (DSSE)の前方および後方プライバシー セキュリティを確保するためにTEE(SGX)を活用する
+
+*[Integrating a RISC-V Secure Firmware into RIOT [ハンブルク応用科学大学のレポート2024]](https://inet.haw-hamburg.de/teaching/ss-2024/project-class/pr2_lars_pfau.pdf)
+組込みOSであるRIOTにRISC-V Secure Firmwareを統合する。
+RIOT githubのPULL Request
+
+*[Co-designing Trusted Execution Environment and Model Encryption for Secure High-Performance DNN Inference on FPGAs [IEEE International Symposium on Circuits and Systems (ISCAS24)]](https://ieeexplore.ieee.org/abstract/document/10558579)
+AI処理ユニット(APU)をTEEで実行するため暗号処理改善。電通大の山本先生
+
+*[Trusted Execution Environment With Rollback Protection for Smart Contract-Based IoT Data Trading [IEEE Internet of Things Journal 24]](https://ieeexplore.ieee.org/abstract/document/10584087)
+SGX にはスマートコントラクトのチェックサムメカニズムがないためロールバック攻撃の脆弱性に対する防御技術。
+
+*[Cabin: Confining Untrusted Programs within Confidential VMs [EasyChair 24]](https://easychair.org/publications/preprint/MDGr)
+Confidential VMのOSが信頼できないため、AMD SEV-SNP テクノロジを利用したゲスト VM 内の分離された実行フレームワークである Cabin を提案。
+これは面白そう。
+
+*[SRAS: Self-governed Remote Attestation Scheme for Multi-party Collaboration [arXiv 24]](https://arxiv.org/pdf/2407.03745)
+SRASでは信頼する第三者エンクレーブを設計し、他の参加者の信頼する第三者に代わってローカルで検証を行うことができる。
+
+*[Multi-user privacy-preserving image search in distributed cloud computing [Computers and Electrical Engineering 2024]](https://www.sciencedirect.com/science/article/abs/pii/S0045790624003628)
+Intel SGXを使って分散クラウド コンピューティング環境でのマルチユーザー プライバシー保護画像検索スキームを提案
+
+*[VeriSMo: A Verified Security Module for Confidential VMs [OSDI24]](https://www.usenix.org/conference/osdi24/presentation/zhou)
+機密 VM (AMD SEV-SNP、Intel TDX、Arm CCA) を導入にはハイパーバイザーへの信頼を確保するAMD Secure VMService Module (SVSM) が必要であるため、Rust実装のVERISMOを提案
+
+*[CPC: Flexible, Secure, and Efficient CVM Maintenance with Confidential Procedure Calls [USENIX ATC 24]](https://www.usenix.org/conference/atc24/presentation/chen-jiahao)
+機密VMでマイグレーションを行うため、ゲスト内から CVMメンテナンス モジュールを安全に実行する機密プロシージャコール (CPC)の提案。
+上海交通大学のHaibo Chen研究室
+
 ### 2024/07/06
 *[Trusted Execution Environments [Springer 2024]Authors: Carlton Shepherd , Konstantinos Markantonakis](https://link.springer.com/book/10.1007/978-3-031-55561-9)
 SpringerからTEEの本が出ている。
