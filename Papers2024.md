@@ -5,8 +5,7 @@ TEEメモリアクセスパターンで機密情報を推測する攻撃に対�
 *[Mon CHÈRI ♡ Adapting Capability Hardware Enhanced RISC with Conditional Capabilities [arXiv 24]](https://arxiv.org/pdf/2407.08663)
 CHERI設計は初期化されていない変数による未定義の動作を処理ないため、CHERIのケーパビリティモデルを「条件付きケーパビリティ」を含むように拡張
 
-*[Oblivious Demand Paging with Ring ORAM in RISC-V Trusted Execution Environments [IEEE  Computer Supported Cooperative Work in Design (CSCWD)]](
-ttps://ieeexplore.ieee.org/abstract/document/10580198)
+*[Oblivious Demand Paging with Ring ORAM in RISC-V Trusted Execution Environments [IEEE Computer Supported Cooperative Work in Design (CSCWD)]](https://ieeexplore.ieee.org/abstract/document/10580198)
 ページ アクセスパターンから漏洩する危険性を防ぐoblivious demand pagingをRISC-V Keystoneに入れる話。
 
 *[μBPF: Using eBPF for Microcontroller Compartmentalization [eBPF 24]](https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/computing/public/2324-ug-projects/Kubica,-Szymon-Using-eBPF-for-Microcontroller-Compartmentalization.pdf)
