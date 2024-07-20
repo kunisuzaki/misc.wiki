@@ -1,3 +1,42 @@
+### 2024/07/20
+*[Ensuring End-to-End IoT Data Security and Privacy Through Cloud-Enhanced Confidential Computing [ Data and Applications Security and Privacy XXXVIII 2024]](https://link.springer.com/chapter/10.1007/978-3-031-65172-4_5)
+TEEメモリアクセスパターンで機密情報を推測する攻撃に対してdata oblivious executionを行うSecIOTT
+
+*[Mon CHÈRI ♡ Adapting Capability Hardware Enhanced RISC with Conditional Capabilities [arXiv 24]](https://arxiv.org/pdf/2407.08663)
+CHERI設計は初期化されていない変数による未定義の動作を処理ないため、CHERIのケーパビリティモデルを「条件付きケーパビリティ」を含むように拡張
+
+*[Oblivious Demand Paging with Ring ORAM in RISC-V Trusted Execution Environments [IEEE  Computer Supported Cooperative Work in Design (CSCWD)]](
+ttps://ieeexplore.ieee.org/abstract/document/10580198)
+ページ アクセスパターンから漏洩する危険性を防ぐoblivious demand pagingをRISC-V Keystoneに入れる話。
+
+*[μBPF: Using eBPF for Microcontroller Compartmentalization [eBPF 24]](https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/computing/public/2324-ug-projects/Kubica,-Szymon-Using-eBPF-for-Microcontroller-Compartmentalization.pdf)
+Arm Cortex-M用組込みOSのRIOTにBPFを入れてコンパートメント化できる。
+eBPF github
+https://github.com/SzymonKubica/micro-bpf
+
+*[On the Design and Security of Collective Remote Attestation Protocols [arXiv24]](https://arxiv.org/pdf/2407.09203)
+40のCollective remote attestation (CRA)を評価したフレームワークCATTの紹介。
+コレクティブリモートアテステーションの比較が面白い。
+
+*[TensorTEE: Unifying Heterogeneous TEE Granularity for Efficient Secure Collaborative Tensor Computing [arXiv24]](https://arxiv.org/pdf/2407.08903)
+NPU(Neural network Processing Unit)とCPUを用いた異種協調計算の安全のためにTEEを使うTensorTEE。
+ CPU SGX + NPU MGX らしい。
+
+*[TME-Box: Scalable In-Process Isolation through Intel TME-MK Memory Encryption [arXiv 24]](https://arxiv.org/pdf/2407.10740)
+Intelのtotal memory encryption multi-key (TME-MK)を使ったプロセス内隔離実行。TME-Boxの設計は最大32Kの同時サンドボックスを効率的に分離する。
+隔離実行にも色々ある
+
+*[eSilo: Making Silo Secure with SGX [International Journal of Networking and Computing 2024]](https://cir.nii.ac.jp/crid/1390300755743608064)
+データベースにSGX Enclaveを適用し、且つSilo トランザクション処理システムを可能にするeSilo。
+慶応の川島先生
+
+*[LSKV: A Confidential Distributed Datastore to Protect Critical Data in the Cloud [arXiv 24]](https://arxiv.org/pdf/2407.12623)
+TEEを使ったデータストレージシステム。
+Ledger-backed Secure Key-Value datastore（LSKV）
+github
+https://github.com/microsoft/LSKV
+
+
 ### 2024/07/13
 *[SEDCPT: A secure and efficient Dynamic Searchable Encryption scheme with cluster padding assisted by TEE, [Journal of Systems Architecture, 2024]](https://www.sciencedirect.com/science/article/abs/pii/S1383762124001589)
 動的検索可能対称暗号化 (DSSE)の前方および後方プライバシー セキュリティを確保するためにTEE(SGX)を活用する
