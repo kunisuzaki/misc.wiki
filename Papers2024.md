@@ -1,3 +1,31 @@
+### 2024/07/27
+*[SecScale: A Scalable and Secure Trusted Execution Environment for Servers [arXiv 24]](https://arxiv.org/pdf/2407.13572)
+Intel SGXの欠点であった小さいメモリを拡張する提案。ハードウェアも改良するためエミュレータで評価。
+
+*[TEEm: Supporting Large Memory for Trusted Applications in ARM TrustZone [IEEE Access 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10604871)
+Arm TrustZoneは小容量メモリしか提供しない。
+TAがTEEからより多くの信頼できるメモリを要求できるパラメータベースのメモリ割り当てメカニズムであるTEEmをOP-TEEで実装
+
+*[Honest Computing: Achieving demonstrable data lineage and provenance for driving data and process-sensitive policies [arXiv 24]](https://arxiv.org/pdf/2407.14390)
+Honest Computing（正直コンピューティング）のタイトルに惹かれた。実装は無いが、データの系統と由来を示す参照フレームワークが気になる
+
+*[InvesTEE: A TEE-supported Framework for Lawful Remote Forensic Investigations [ACM Digit. Threat. Res. Pract. 24]](https://dl.acm.org/doi/pdf/10.1145/3680294)
+TEEベースのリモートフォレンジック。
+捜査行動を実行するために法執行機関が設計したフォレンジックと裁判所の令状によるフォレンジック
+
+*[PACCOR4ESP: Embedded Device Security Attestation using Platform Attribute Certificates [arXiv24]](https://arxiv.org/pdf/2407.14286)
+マイクロコントローラESP32向けにNSAサイバーセキュリティ局のプラットフォーム属性証明書作成ツール(PACCOR:Platform Attribute Certificate Creator)の拡張を提案
+https://github.com/nsacyber/paccor
+
+*[AGORA: Open More and Trust Less in Binary Verification Service [arXiv24]](https://arxiv.org/pdf/2407.15062)
+オープンで信頼性のあるバイナリ検証サービスのAGORA
+
+*[
+
+*[
+
+
+
 ### 2024/07/20
 *[Ensuring End-to-End IoT Data Security and Privacy Through Cloud-Enhanced Confidential Computing [ Data and Applications Security and Privacy XXXVIII 2024]](https://link.springer.com/chapter/10.1007/978-3-031-65172-4_5)
 TEEメモリアクセスパターンで機密情報を推測する攻撃に対してdata oblivious executionを行うSecIOTT
