@@ -20,11 +20,14 @@ https://github.com/nsacyber/paccor
 *[AGORA: Open More and Trust Less in Binary Verification Service [arXiv24]](https://arxiv.org/pdf/2407.15062)
 オープンで信頼性のあるバイナリ検証サービスのAGORA
 
-*[
+*[Secure Boot Design for a RISC-V Based SoC and Implementation on an FPGA [IEEE  Signal Processing and Communications Applications Conference (SIU24)]](https://ieeexplore.ieee.org/abstract/document/10600837/)
+RISC-VにTPM 2.0モジュールを使用してセキュアブートプロセスを実装するらしい。
 
-*[
+*[ASTER: Fixing the Android TEE Ecosystem with Arm CCA [arXiv 24]](https://arxiv.org/pdf/2407.16694)
+Arm CCAはサーバ系と思っていたど、モバイル系のAndroid携帯でも活用することを考えているらしい。
 
-
+*[CrudiTEE: A Stick-and-Carrot Approach to Building Trustworthy Cryptocurrency Wallets with TEEs [Advances in Financial Technologies (AFT24)]](https://arxiv.org/pdf/2407.16473)
+TEEベースの暗号通貨ウォレットはサイドチャネルが心配。ペナルティ(stick)と報酬(carrot)を考慮して署名鍵漏洩抑止
 
 ### 2024/07/20
 *[Ensuring End-to-End IoT Data Security and Privacy Through Cloud-Enhanced Confidential Computing [ Data and Applications Security and Privacy XXXVIII 2024]](https://link.springer.com/chapter/10.1007/978-3-031-65172-4_5)
