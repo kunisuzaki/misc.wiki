@@ -29,6 +29,32 @@ Arm CCAはサーバ系と思っていたど、モバイル系のAndroid携帯で
 *[CrudiTEE: A Stick-and-Carrot Approach to Building Trustworthy Cryptocurrency Wallets with TEEs [Advances in Financial Technologies (AFT24)]](https://arxiv.org/pdf/2407.16473)
 TEEベースの暗号通貨ウォレットはサイドチャネルが心配。ペナルティ(stick)と報酬(carrot)を考慮して署名鍵漏洩抑止
 
+*[Comparative Analysis and Implementation of Jump Address Masking for Preventing TEE Bypassing Fault Attacks [ARES '24]](https://dl.acm.org/doi/abs/10.1145/3664476.3664477)
+RISC-VのTEE (Keystone)バイパス攻撃対策であるJump Address Masking(JAM)を既存のメモリ暗号化、ランダム遅延、命令重複などと比較。三菱電機の梨本さん。
+
+*[An Implementation of Private Function Evaluation Using FHE and TEE for Smart Computing Systems [IEEE Smart Computing (SMARTCOMP24)]](https://www.computer.org/csdl/proceedings-article/smartcomp/2024/499400a231/1YQ8pfo3F6w)
+完全準同型暗号化 (FHE) と信頼できる実行環境 (TEE) を備えたプライベート関数評価システム。早稲田の山名研。
+
+*[Enhancing paillier to fully homomorphic encryption with semi-honest TEE [Peer-to-Peer Networking and Applications 2024]](https://link.springer.com/article/10.1007/s12083-024-01752-5)
+TEE を使用して加法 Paillier HE を拡張して乗算演算をサポート。TEE を半正直(semi-honest)と仮定するが面白い。
+
+*[Provably Secure Communication Protocols for Remote Attestation [ARES '24]](https://dl.acm.org/doi/abs/10.1145/3664476.3664485)
+この研究では関係するエージェントの信頼性に焦点を当ててリモート認証に必要なセキュリティ特性の詳細な分析。
+これは面白そう。
+
+*[Extending the Authentication Hierarchy with One-Way Agreement [IEEE Computer Security Foundations Symposium (CSF23)]](https://ieeexplore.ieee.org/document/10221910)
+上記の著者の論文。一方向認証を持つプロトコルの解析。Remote Attestationに適用しているのに興味がある。
+Gavin LoweのAuthentication Hierarchyがベース。
+
+*[DDS Security+: Enhancing the Data Distribution Service With TPM-based Remote Attestation [ARES 24]](https://dl.acm.org/doi/abs/10.1145/3664476.3670442)
+データ配信サービス (DDS)を強化するためにTPMベースのリモートアテステーションを加える研究。
+Tamarin定理証明器を使用してリモート認証プロトコルを正式に検証
+
+*[The State of Boot Integrity on Linux - a Brief Review [ARES 24]](https://dl.acm.org/doi/abs/10.1145/3664476.3670910)
+TPM サポート ソフトウェアの最新のレビュー論文。
+セキュア ブート、整合性評価の測定チェーン、リモート認証の課題をサポートするソフトウェア エコシステムに焦点。
+この著者はSecuring the Linux Boot Process From Start to Finish[Information Systems Security and Privacy (ICISSP 2021)]やA Brief Reflection on Trusted Platform Module Support [Information Systems Security and Privacy (ICISSP 2024),]などもあり。
+
 ### 2024/07/20
 *[Ensuring End-to-End IoT Data Security and Privacy Through Cloud-Enhanced Confidential Computing [ Data and Applications Security and Privacy XXXVIII 2024]](https://link.springer.com/chapter/10.1007/978-3-031-65172-4_5)
 TEEメモリアクセスパターンで機密情報を推測する攻撃に対してdata oblivious executionを行うSecIOTT
