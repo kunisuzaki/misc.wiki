@@ -8,7 +8,7 @@ TEE のTrusted OS (TOS) にも多くの脆弱性がある。LightArmorはTOS か
 *[Rusty Linux: Advances in Rust for Linux Kernel Development [arXiv 24]](https://arxiv.org/pdf/2407.18431)
 Linuxで使われているRustの状況解析論文
 
-*[Interoperable node integrity verification for confidential machines based on AMD SEV-SNP [JOURNAL OF INTERNET SERVICES AND APPLICATIONS 2023](https://journals-sol.sbc.org.br/index.php/jisa/article/view/3905)
+*[Interoperable node integrity verification for confidential machines based on AMD SEV-SNP [JOURNAL OF INTERNET SERVICES AND APPLICATIONS 2023]](https://journals-sol.sbc.org.br/index.php/jisa/article/view/3905)
 Confidential Computingのリモートアテステーションにオープンソース標準であるCloud Native FoundationのSecure Production Identity Framework for Everyone（SPIFFE）を使う話。興味深い。
 
 *[Blockchain Query Framework Based on Trusted Execution Environment [ACM CNIOT '24]](https://dl.acm.org/doi/abs/10.1145/3670105.3670135)
@@ -22,7 +22,7 @@ VM型TEE(Intel TDX, AMD SEV)とプロセス型TEE(IntelのSGX)を組み合わせ
 SGXを使ってデータセットの所有者が機密データセットを公開することなく、そのデータセットが特定のプロパティを満たすことを検証可能にする。
 
 *[RISC-V Virtualization: Exploring Virtualization in an Open Instruction Set Architecture [CNIOT '24]](https://dl.acm.org/doi/pdf/10.1145/3670105.3670188)
-ISC-V 仮想化テクノロジについて検討し、その概念、課題、および将来の展望を調査
+RISC-V 仮想化テクノロジについて検討し、その概念、課題、および将来の展望を調査
 
 ### 2024/07/27
 *[SecScale: A Scalable and Secure Trusted Execution Environment for Servers [arXiv 24]](https://arxiv.org/pdf/2407.13572)
