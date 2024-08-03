@@ -14,14 +14,15 @@ Confidential Computingのリモートアテステーションにオープンソ�
 *[Blockchain Query Framework Based on Trusted Execution Environment [ACM CNIOT '24]](https://dl.acm.org/doi/abs/10.1145/3670105.3670135)
 ブロックチェーンアプリケーション中にデータプライバシーが漏洩するという課題に直面があるため、TEE based Blockchain Query Framework (TEEBQF)の提案。
 
-*[
+*[duet: Combining a Trustworthy Controller with a Confidential Computing Environment [SysTex 2024](https://iakkus.github.io/papers/2024-systex-akkus-duet.pdf)
+VM型TEE(Intel TDX, AMD SEV)とプロセス型TEE(IntelのSGX)を組み合わせたTrustworthy Controller。
+この組み合わせは面白そう。
 
-*[
+*[PraaS: Verifiable Proofs of Property as-a-Service with Intel SGX [SysTex 24]](https://iakkus.github.io/papers/2024-systex-akkus-praas.pdf)
+SGXを使ってデータセットの所有者が機密データセットを公開することなく、そのデータセットが特定のプロパティを満たすことを検証可能にする。
 
-*[
-
-*[
-
+*[RISC-V Virtualization: Exploring Virtualization in an Open Instruction Set Architecture [CNIOT '24]](https://dl.acm.org/doi/pdf/10.1145/3670105.3670188)
+ISC-V 仮想化テクノロジについて検討し、その概念、課題、および将来の展望を調査
 
 ### 2024/07/27
 *[SecScale: A Scalable and Secure Trusted Execution Environment for Servers [arXiv 24]](https://arxiv.org/pdf/2407.13572)
