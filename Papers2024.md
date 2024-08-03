@@ -1,11 +1,11 @@
 ### 2024/08/03
-*[Light Armor: A Lightweight Trusted Operating System Isolation Approach for Mobile Systems [IFIP ICT Systems Security and Privacy Protection2024](https://www.springerprofessional.de/lightarmor-a-lightweight-trusted-operating-system-isolation-appr/27395182)
+*[Light Armor: A Lightweight Trusted Operating System Isolation Approach for Mobile Systems [IFIP ICT Systems Security and Privacy Protection2024]](https://www.springerprofessional.de/lightarmor-a-lightweight-trusted-operating-system-isolation-appr/27395182)
 TEE のTrusted OS (TOS) にも多くの脆弱性がある。LightArmorはTOS からメモリ管理特権を奪い、特権操作を実行するTOSの能力を制限する保護メカニズムを提供
 
-*[Towerds Practical Hardware Fingerprinting for Remote Attestation [IFIP ICT Systems Security and Privacy Protection2024](https://www.springerprofessional.de/en/towards-practical-hardware-fingerprinting-for-remote-attestation/27395234)
+*[Towerds Practical Hardware Fingerprinting for Remote Attestation [IFIP ICT Systems Security and Privacy Protection2024]](https://www.springerprofessional.de/en/towards-practical-hardware-fingerprinting-for-remote-attestation/27395234)
 組み込みシステムにおけるTPMベースのリモートアテステーションにハードウェアフィンガープリントを加える話。
 
-*[Rusty Linux: Advances in Rust for Linux Kernel Development [arXiv 24](https://arxiv.org/pdf/2407.18431)
+*[Rusty Linux: Advances in Rust for Linux Kernel Development [arXiv 24]](https://arxiv.org/pdf/2407.18431)
 Linuxで使われているRustの状況解析論文
 
 *[Interoperable node integrity verification for confidential machines based on AMD SEV-SNP [JOURNAL OF INTERNET SERVICES AND APPLICATIONS 2023](https://journals-sol.sbc.org.br/index.php/jisa/article/view/3905)
