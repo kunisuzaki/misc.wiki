@@ -1,3 +1,45 @@
+### 2024/08/10
+*[Towards Practical Hardware Fingerprinting for Remote Attestation [IFIP ICT Systems Security and Privacy Protection (SEC 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-65175-5_8)
+Remote AttestationをハードウェアフィンガープリントとTPMの２通りで行う提案らしい。
+
+*[An Experimental Evaluation of TEE technology Evolution: Benchmarking Transparent Approaches based on SGX, SEV, and TDX [arXiv 2024]](https://arxiv.org/pdf/2408.00443)
+TDX、SEV、Gramine-SGX、およびOcclum-SGXの比較評価。
+
+*[RISC-V SoC における Secure Boot 高速化及び Keystone Enclave における大規模データ授受手法の改善[早稲田,2024]](https://waseda.repo.nii.ac.jp/records/2001365)
+ハッシュ計算並列化によるSecure Boot 高速化を提案
+と
+専用メモリによるKeystone での効率的でセキュアなデータ授受手法
+
+*[sNPU: Trusted Execution Environments on Integrated NPUs [ISCA 24]](https://ieeexplore.ieee.org/abstract/document/10609716)
+Neural Processing Units (NPUs)のためのTEE 設計である sNPUの提案。
+FPGAで実装。TrustZone NPUと比較。
+
+*[COMURICE: Closing Source Code Leakage in Cloud-Based Compiling via Enclave [IEEE Cyber Security and Cloud Computing (CSCloud24)]](https://ieeexplore.ieee.org/abstract/document/10605138)
+TEEを使用してコンパイル中のコードやデータ盗難をブロックするCOMURICEの提案。nativeLLVM、SCONELLVM、GrapheneLLVM と性能比較
+
+*[TVRAVNF: an efficient low-cost TEE-based virtual remote attestation scheme for virtual network functions [Cybersecurity24]](https://link.springer.com/article/10.1186/s42400-024-00235-7)
+VNF(Virtual Network Functions)用の効率的で低コストの TEE ベースの仮想リモート認証スキームである TVRAVNF の提案
+
+*[Efficient and Privacy-Preserving Collective Remote Attestation for NFV [ePrint 24]](https://eprint.iacr.org/2024/1232.pdf)
+仮想化されたネットワークコンポーネント（VNF(Virtual Network Functions)やハイパーバイザー）を検証するCollective Remote Attestation（cRA）
+
+*[Sharing is leaking: blocking transient-execution attacks with core-gapped confidential VMs [2024]](https://ab.id.au/papers/coregapvm-asplos24.pdf)
+Sepctre脆弱性を回避するコアギャップ型コンフィデンシャルVM (core-gapped confidential VM)の提案。
+実装はArm CCA
+
+*[Demystifying AMD SEV Performance Penalty for NFV Deployment [arXiv2024]](https://arxiv.org/pdf/2408.02212)
+SEV-SNPでネイティブなネットワーク機能（NF）実装を実行する際の実用性とパフォーマンスへの影響を調査
+
+*[Elevating Security in Migration: An Enhanced Trusted Execution Environment-Based Generic Virtual Remote Attestation Scheme [Information2024]](https://www.mdpi.com/2078-2489/15/8/470)
+異種マルチクラウド環境で信頼チェーンの確立の課題に対処するために仮想ルート オブ トラスト (VRoT) を確立する
+
+*[HARDENING AND ADAPTING TRUSTED EXECUTION ENVIRONMENTS FOR EMERGING PLATFORMS [Georgia Institute of Technology 2024]](https://gts3.org/assets/papers/2024/sang:thesis.pdf)
+TEEでサイドチャネル攻撃から最適に防御するためフレームワークPRIDWENの提案。
+Arm CCAメモリ分離機構を活用したPORTALでアクセス制御
+
+*[A Hardware Implementation of DICE on a RISC-V Processor [IEEE  International Conference on Circuit, Systems and Communication (ICCSC24)]](https://ieeexplore.ieee.org/abstract/document/10616834)
+RISC-VでのDevice Identifier Composition Engine (DICE)実装に興味あり。
+
 ### 2024/08/03
 *[Light Armor: A Lightweight Trusted Operating System Isolation Approach for Mobile Systems [IFIP ICT Systems Security and Privacy Protection2024]](https://www.springerprofessional.de/lightarmor-a-lightweight-trusted-operating-system-isolation-appr/27395182)
 TEE のTrusted OS (TOS) にも多くの脆弱性がある。LightArmorはTOS からメモリ管理特権を奪い、特権操作を実行するTOSの能力を制限する保護メカニズムを提供
