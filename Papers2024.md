@@ -1,3 +1,73 @@
+### 2024/08/17
+*[HyperWallet: cryptocurrency wallet as a secure hypervisor-based application [EURASIP Journal on Information Security volume 2024]](https://jis-eurasipjournals.springeropen.com/articles/10.1186/s13635-024-00159-2)
+セキュア I/Oを備えたTEEを作成できる小型ハイパーバイザのVirtSecIO。
+SGXIOはVirtSecIOに似た小さなTCBを持つ薄いハイパーバイザ
+
+*[Secure Prefetching for Secure Cache Systems [MICRO 2024]](https://www.cse.iitb.ac.in/~biswa/MICRO24.pdf)
+Spectre的なTransient execution attackの対処にはdelay-basedかinvisible speculationがある。提案はinvisible speculationであるGhostMinion [MICRO 21]を超える。
+
+*[Automated Intel SGX Integration for Enhanced　Application Security [IEEE ACCESS 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10632129)
+既存のC/C++アプリケーションからIntel SGXのEnclaveを自動的に生成する研究。Frama-Cを使ってCall Graphを生成して区別するらしい
+
+*[SGX Based Cloud-Edge Collaborative Secure Deduplication [ICPP Workshops '24]](https://dl.acm.org/doi/pdf/10.1145/3677333.3678271)
+Memory Deduplicationではなく、Clould StorageのDeduplicationに注意。
+
+*[Performance Overheads of Confidential Virtual Machines [IEEE MASCOTS'23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10387607)
+CPU集約型ワークロードは非機密VMでも大きなパフォーマンス差がないが、キャッシュ/メモリのレイテンシーに敏感な一部のワークロードではパフォーマンス低下が見られる。
+
+*[How to Explain Trusted Execution Environments (TEEs)? [USENIX SOUPS 24, Poster]](https://www.usenix.org/system/files/soups2024_poster36_abstract-carreira_final.pdf)
+タイトルが面白い。「どのようにTEEを説明するか」
+RQ1: TEE説明にはどのようなコンポーネントが含まれるべきか
+RQ2: TEEの理解を向上させるためにはどのコンポーネントが含まれるか
+
+*[SecuDB: An In-enclave Privacy-preserving and Tamper-resistant Relational Database [VLDB 2024]](https://www.comp.nus.edu.sg/~ooibc/secudb.pdf)
+Intel TDXにRDBMS全体を配置することで、マルチグラニュラリティのプライバシー保護および改ざん耐性を備えたリレーショナルデータベース"SecuDB"
+
+*[DEVLORE: Extending Arm CCA to Integrated Devices A Journey Beyond Memory to Interrupt Isolation [arXiv 24]](https://arxiv.org/pdf/2408.05835)
+Arm CCAのレルムVMが統合された周辺機器に直接アクセスできるようにするDEVLOREの提案。
+割り込み管理をハイパーバイザーにオフロードし正確性チェック。
+
+*[Control-Flow Attestation: Concepts, Solutions, and Open Challenges [arXiv 24]](https://arxiv.org/pdf/2408.06304)
+制御フローアテステーション（Control-flow Attestation）のサーベイ。2016年から2024年の間に発表された30以上の論文を調査。
+
+*[Swarm-Net: Firmware Attestation in IoT Swarms using Graph Neural Networks and Volatile Memory [arXiv24]](https://arxiv.org/pdf/2408.05680)
+メモリに保存されたランタイム情報を活用し、悪意のあるファームウェアとその下流への影響を検出するスウォームアテステーション技術”Swarm-Net”
+
+*[CRISP: Confidentiality, Rollback, and Integrity Storage Protection for Confidential Cloud-Native Computing [arXiv 24]](https://arxiv.org/pdf/2408.06822)
+TEEのMonotonic Counterのために
+TPMやeMMCのReplay Protected Memory Block (RPMB) 
+を使う所が面白い。
+
+*[Spill the TeA: An Empirical Study of Trusted Application Rollback Prevention on Android Smartphones [USENIX Sec 24]](https://www.usenix.org/system/files/usenixsecurity24-busch-tea.pdf)
+AndroidスマホのTEE実装脆弱性調査。
+CPUはQualcomm, Mediatek, Exynos 、
+TEE OSとしてはQSTEE, BeanPod, Kinibi, TEEGRIS
+を調査。
+
+*[GlobalConfusion: TrustZone Trusted Application 0-Days by Design [USENIX Sec 24]](https://usenix.org/conference/usenixsecurity24/presentation/busch-globalconfusion)
+TEEのアプリで使われるGlobalPlatform Internal Core APIの設計上脆弱性とその実装調査。
+対象TEE OSは
+BeanPod,
+MiTEE,
+QSEE,
+Kinibi,
+TEEGRIS
+
+*[00SEVen – Re-enabling Virtual Machine Forensics: Introspecting Confidential VMs Using Privileged in-VM Agents [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/schwarz)
+AMD SEV-SNPのVM内権限ドメイン(VMPL:Virtual Machine Privilege Level)を活用し、VM内のフォレンジックを可能にする00SEVen
+
+*[ACAI: Protecting Accelerator Execution with Arm Confidential Computing Architecture [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/sridhara)
+Arm CCA (Confidential Computing Architecture) ではGPUなどを安全に利用できないので設計を再検討したACAIの提案。
+PCI SIGのTDISP(TEE Device Interface Security Protocol)に言及がない？
+
+*[HECKLER: Breaking Confidential VMs with Malicious Interrupts [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/schl%C3%BCter)
+ハイパーバイザーが悪意のある非タイマー割り込みを挿入して CVM (AMD SEV or Intel TDX)の機密性と整合性を破る新しい攻撃である HECKLER。
+github https://ahoi-attacks.github.io/heckler/
+
+
+*[
+
+
 ### 2024/08/10
 *[Towards Practical Hardware Fingerprinting for Remote Attestation [IFIP ICT Systems Security and Privacy Protection (SEC 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-65175-5_8)
 Remote AttestationをハードウェアフィンガープリントとTPMの２通りで行う提案らしい。
