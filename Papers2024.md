@@ -64,10 +64,6 @@ PCI SIGのTDISP(TEE Device Interface Security Protocol)に言及がない？
 ハイパーバイザーが悪意のある非タイマー割り込みを挿入して CVM (AMD SEV or Intel TDX)の機密性と整合性を破る新しい攻撃である HECKLER。
 github https://ahoi-attacks.github.io/heckler/
 
-
-*[
-
-
 ### 2024/08/10
 *[Towards Practical Hardware Fingerprinting for Remote Attestation [IFIP ICT Systems Security and Privacy Protection (SEC 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-65175-5_8)
 Remote AttestationをハードウェアフィンガープリントとTPMの２通りで行う提案らしい。
