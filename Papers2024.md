@@ -1,4 +1,39 @@
 ### 2024/08/17
+*[A Hardware-Based Correct Execution Environment Supporting Virtual Memory [IEEE Access, 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10636152)
+検証可能計算(Verifiable Copmputation)を保証する[CEEv1](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9273052)は仮想メモリを提供していないかったため、それを改良したCEEv2。
+逆ページテーブルメカニズムでページマッピングの違法な変更を検出・防止
+
+*[SentinelBoot: A demonstrative, maximally memory safe, cryptographically secure bootloader for RISC-V written in Rust [University of Manchester, 2024]](https://lawrencehunter.github.io/SentinelBoot-Thesis/SentinelBoot.pdf)
+RustベースのRISC-V ブートローダ。ベクトル暗号拡張を使ったセキュアブート。github 
+https://github.com/LawrenceHunter/SentinelBoot
+
+*[MaTEE: Efficiently Bridging the Semantic Gap in TrustZone via Arm Pointer Authentication [IEEE Tras. Dependable and Secure Computing 24]](https://ieeexplore.ieee.org/abstract/document/10638181)
+MaTEEはArmのポインタ認証(PA)を利用して、TAからCAのアイデンティティに紐付け、悪意のあるリクエストの偽装を防ぐ。
+
+*[On Kernel’s Safety in the Spectre Era (And KASLR is Formally Dead) [CCS 24]](https://www-sop.inria.fr/members/Martin.Avanzini/publications/DAR:CCS:24.pdf)
+ASLRは投機的実行やサイドチャネルができる攻撃者に対しては弱いことを示し、Spectre時代においてカーネルの安全性を強制するための十分な条件を規定。
+さすがCSCS。面白そう。
+
+*[SoK: Runtime Integrity [arXiv 24]](https://arxiv.org/pdf/2408.10200)
+ランタイム整合性メカニズムである制御フロー整合性（CFI: Control Flow Integrity）と制御フロー証明（CFA: Control Flow Attestation）を体系的に整理。
+
+*[Confidential Computing on Heterogeneous Systems: Survey and Implications [arXiv 24]](https://arxiv.org/pdf/2408.11601)
+TEEとGPU, FPGA, ニューラルプロセッシングユニット(NPU),特定用途向け集積回路(ASIC)を組み合わせたシステムのサーベイ。
+これはこれから来るConfidential Computingだと思う。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+### 2024/08/17
 *[HyperWallet: cryptocurrency wallet as a secure hypervisor-based application [EURASIP Journal on Information Security volume 2024]](https://jis-eurasipjournals.springeropen.com/articles/10.1186/s13635-024-00159-2)
 セキュア I/Oを備えたTEEを作成できる小型ハイパーバイザのVirtSecIO。
 SGXIOはVirtSecIOに似た小さなTCBを持つ薄いハイパーバイザ
