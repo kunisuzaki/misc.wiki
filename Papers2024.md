@@ -21,17 +21,23 @@ ASLRは投機的実行やサイドチャネルができる攻撃者に対して�
 TEEとGPU, FPGA, ニューラルプロセッシングユニット(NPU),特定用途向け集積回路(ASIC)を組み合わせたシステムのサーベイ。
 これはこれから来るConfidential Computingだと思う。
 
-*[
+*[BarriCCAde: Isolating Closed-Source Drivers with ARM CCA [SysTEX 24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10628727)
+Arm CCAを使ってクローズドソースドライバーをカーネルから分離するための新しい設計である BarriCCAde。
+eBPFベースのフィルターでどのカーネルレベルのリソースにアクセスできるかを細かく指定
 
-*[
+*[Minimal Partitioning Kernel with Time Protection and Predictability [SysTEX 24]](https://ieeexplore.ieee.org/abstract/document/10628641)
+RISC-VのPMP (Physical Memory Protection)を用いたカーネルパーティションニング。
+MutiZoneベースのOpenMCZ。
 
-*[
+*[SyncEmu: Enabling Dynamic Analysis of Stateful Trusted Applications [SysTEX24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10628764)
+Androidデバイスにある独自のTAの動的分析を可能にするSyncEmu。
+Huaweiデバイスにあるクローズド ソースのTEE 実装である TrustedCore を正常にリホスト。
+https://github.com/syncemu/syncemu
 
-*[
-
-*[
-
-
+*[Conditional Network Availability: Enhancing Connectivity Guarantees for TEE-Based Services [SysTEX 24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10628610)
+TEEベースのネットワーキングである「条件付きネットワーク可用性(CNA)」の提案。
+Arm TrustZoneベースソースコード。Nitrogen8M用
+https://github.com/conditional-network-availability/src
 
 ### 2024/08/17
 *[HyperWallet: cryptocurrency wallet as a secure hypervisor-based application [EURASIP Journal on Information Security volume 2024]](https://jis-eurasipjournals.springeropen.com/articles/10.1186/s13635-024-00159-2)
