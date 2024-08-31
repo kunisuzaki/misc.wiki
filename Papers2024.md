@@ -1,3 +1,12 @@
+### 2024/08/31
+*[
+
+*[
+
+*[
+
+*[
+
 ### 2024/08/24
 *[A Hardware-Based Correct Execution Environment Supporting Virtual Memory [IEEE Access, 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10636152)
 検証可能計算(Verifiable Copmputation)を保証する[CEEv1](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9273052)は仮想メモリを提供していないかったため、それを改良したCEEv2。
