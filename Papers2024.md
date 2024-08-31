@@ -1,11 +1,36 @@
 ### 2024/08/31
-*[
+*[SoK: An Introspective Analysis of RPKI Security [arXiv24]](https://arxiv.org/pdf/2408.12359)
+Resource Public Key Infrastructure; RPKIのセキュリティ解析論文.
+参考記事.[RPKIとは何か ～起源といま～](https://blog.nic.ad.jp/2022/7714/)
 
-*[
+*[A Comprehensive Survey of TPM for Defense Systems[KSII Transactions on Internet and Information Systems2024]](https://itiis.org/digital-library/100960)
+TPMサーベイ論文。韓国のETRIによる。DHA: Device Health Attestationの話は興味がある。TXTについてはSecured-Core PCでも使われている。
 
-*[
+*[AMD Trusted Execution Environment on the PSP/ASP [2023]](https://community.amd.com/t5/processors/amd-trusted-execution-environment-on-the-psp-asp/td-p/576024)
+AMD-TEE (AMD’s Trusted Execution Environment)はAMDのPSP(Arm Cortex-Aベース)で実行されるTEE。[Linux Kerenl対応状況](https://docs.kernel.org/tee/amd-tee.html)
 
-*[
+*[PreSIT: Predict Cryptography Computations in SGX-Style Integrity Trees [IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 2024]](https://ieeexplore.ieee.org/abstract/document/10643555)
+SGXのメモリ暗号・完全性はオーバーヘッドが大きいのでッシュや復号化の部分的な事前計算をする提案
+
+*[ZipChannel: Cache Side-Channel Vulnerabilities inCompression Algorithms [DSN 24]](https://dsn2024uq.github.io/Proceedings/pdfs/DSN2024-6rvE3SSpzFYmysif75Dkid/410500a223/410500a223.pdf)
+SGX内の圧縮アルゴリズムもサイドチャネル攻撃できるらしい。
+
+*[Mind Your Roots of Trust! [MIT 2024]](https://d197for5662m48.cloudfront.net/documents/publicationstatus/219370/preprint_pdf/9de2bae60ec727136dadac9c834b4c05.pdf)
+MITのGuy Fedorkowと Thomas HardjonoによるIoTセキュリティでRoot of Trustが必要な解説。
+
+*[TCEC: Integrity Protection for Containers by Trusted Chip on IoT Edge Computing Nodes [IEEE Sensors Journal2024]](https://ieeexplore.ieee.org/abstract/document/10645734)
+Trusted Container for Edge Computing (TCEC)はTrusted Agent (TA) と Virtual Trusted Platform Module (vTPM) Manager で構成。
+ソース　https://github.com/chrisli1995/paper/tree/main/TCEC
+
+*[Security Enhancement of an Authentication Scheme Based on DAC and Intel SGX in WSNs[ISeCure, 2024]](https://openurl.ebsco.com/EPDB%3Agcd%3A8%3A30391912/detailv2?sid=ebsco%3Aplink%3Ascholar&id=ebsco%3Agcd%3A179095371&crl=c)
+既にdynamic authentication credentials (DACs)とIntel SGXを組み合わせた wireless sensor networks (WSNs) の認証技術はあるが、その脆弱性を示し、改良案の提案。
+
+*[ParTEETor: A System for Partial Deployments of TEEs within Tor [arXiv 2024]](https://arxiv.org/pdf/2408.14646)
+既にTorでSGXを使う研究はSGX-Tor[Transactions on Networking 2018]があるが、ネットワーク内のすべてのリレーがTEEベースは非現実的。リレーを選択的にSGXで実行するParTEETorの提案。
+
+*[ZT-OTA Update Framework for IoT Devices Toward Zero Trust IoT[COMPSAC 24]](https://www.computer.org/csdl/proceedings-article/compsac/2024/769600c195/1ZIULg1DkgU)
+ゼロトラストIOTのためのソフトウェアを更新すOTA(Over The Air)技術の提案。更新ばかりでなく、脆弱性が見つかった場合の対応なども含まれている。NIIの研究。
+
 
 ### 2024/08/24
 *[A Hardware-Based Correct Execution Environment Supporting Virtual Memory [IEEE Access, 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10636152)
