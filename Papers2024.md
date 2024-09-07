@@ -1,3 +1,20 @@
+### 2024/09/07
+*[One System Call Hook to Rule All TEE OSes in the Cloud [CLOUD 24]](https://ieeexplore.ieee.org/abstract/document/10643906)
+TEE OSを拡張するためのバイナリ書き換えxpoline++の提案。
+TEE OSと言っているがターゲットはSGXで
+Graphene-SGX (現在のGramine), Occlum, SGX-LKL,　MystikOS
+が対象。
+
+*[S2TAR: Shared Secure Trusted Accelerators with Reconfiguration for Machine Learning in the Cloud [CLOUD 24]](https://ieeexplore.ieee.org/abstract/document/10643939)
+TEEからTPUを共有するために動的パーティショニングに対応したTPU。
+パーティショニングは面白いけどマイグレーションに対応できるのかな。
+
+*[SCAFinder: Formal Verification of Cache Fine-grained Features for Side Channel Detection [IEEE Tras. Information Forensics and Security 24]](https://ieeexplore.ieee.org/abstract/document/10658991)
+キャッシュの動作とレイテンシ特性を抽象化したモデル検査技術によってキャッシュ サイドチャネル攻撃を識別
+
+*[AGATE: Augmented Global Attested Trusted Execution in the Universal Composability framework [ePrint Archive 2024]](https://eprint.iacr.org/2024/1369.pdf)
+ユニバーサルコンポーザビリティ(Universal Composability：UC)をTEEで使うためにTEEがどのような前提条件に基づいているのかを明確にする論文
+
 ### 2024/08/31
 *[SoK: An Introspective Analysis of RPKI Security [arXiv24]](https://arxiv.org/pdf/2408.12359)
 Resource Public Key Infrastructure; RPKIのセキュリティ解析論文.
