@@ -28,7 +28,7 @@ NVIDIA H100 コンフィデンシャル コンピューティングのオーバ�
 *[Unleashing OpenTitan’s Potential: a Silicon-Ready Embedded Secure Element for Root of Trust and Cryptographic Offloading [arXiv24]](https://arxiv.org/pdf/2406.11558)
 これもOpenTitanをRoot of Trustとして活用した論文。
 
-*[Confidential Computing Proofs: An alternative to cryptographic zero-knowledge [ACM Queue 24](https://dl.acm.org/doi/pdf/10.1145/3689949)
+*[Confidential Computing Proofs: An alternative to cryptographic zero-knowledge [ACM Queue 24]](https://dl.acm.org/doi/pdf/10.1145/3689949)
  Microsoft AzureのCTOであるMark Russinovichによる機密計算(Confidential Computing: CC)とゼロ知識証明(Zero-Knowledge Proof: ZKP)を活用する方法について説明
 
 *[CacheWarp: Software-based Fault Injection using Selective State Reset [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-ruiyi)
