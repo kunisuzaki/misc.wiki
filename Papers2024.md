@@ -1,3 +1,50 @@
+### 2024/09/14
+*[On CHERIfying Linux 5.15 [2024]](https://git.codeproxy.net/cheri-linux/.github/files/13544238/CHERI_White_Paper_v3.pdf)
+この論文は
+Cherifying Linux: A Practical View on using CHERI [EuroSec '24]
+https://dl.acm.org/doi/pdf/10.1145/3642974.3652282
+と同じ著者による詳細版。
+これを動かすためのXilinx VCU118が欲しい。
+
+*[Confidential Computing: A Security Overview and Future Research Directions. [Italian Conference on Cyber Security (ITASEC 2024)]](https://re.public.polimi.it/bitstream/11311/1272466/1/CC_Survey_ITASEC%20%283%29.pdf)
+コンフィデンシャルコンピューティングのサーベイ論文。
+Intel TDX, AMD SEV, Arm CCA, IBM PEF の比較表がおもしろい。
+
+*[Confidential Computing Transparency [arXiv24]](https://arxiv.org/pdf/2409.03720)
+ケンブリッジとGoogleによる
+機密計算の透明性フレームワーク(Confidential Computing Transparency framework)
+の提案。
+
+*[PeTAL: Ensuring Access Control Integrity against Data-only Attacks on Linux [CCS24]](https://compsec.snu.ac.kr/papers/juhee-petal.pdf)
+データのみの攻撃(Data-only Attacks)によるメモリ破壊に対するARMベースLinuxカーネルの実践的なアクセス制御の整合性ソリューションであるPeTALを提案
+
+*[Confidential Computing on nVIDIA H100 GPU: A Performance Benchmark Study [arXiv 24]](https://arxiv.org/pdf/2409.03992)
+NVIDIA H100 コンフィデンシャル コンピューティングのオーバーヘッド調査。
+大規模言語モデル)LLM)の推論タスクのパフォーマンスへの影響を評価。5％未満らしい。
+
+*[TitanSSL: Towards Accelerating OpenSSL in a Full RISC-V Architecture Using OpenTitan Root-of-Trust [International Conference on Computer Safety, Reliability, and Security 24]](https://link.springer.com/chapter/10.1007/978-3-031-68606-1_11)
+システムオンチップ上でOpenTitanと統合した RISC-V CVA6 でTitanSSLを実現
+
+*[Unleashing OpenTitan’s Potential: a Silicon-Ready Embedded Secure Element for Root of Trust and Cryptographic Offloading [arXiv24]](https://arxiv.org/pdf/2406.11558)
+これもOpenTitanをRoot of Trustとして活用した論文。
+
+*[Confidential Computing Proofs: An alternative to cryptographic zero-knowledge [ACM Queue 24](https://dl.acm.org/doi/pdf/10.1145/3689949)
+ Microsoft AzureのCTOであるMark Russinovichによる機密計算(Confidential Computing: CC)とゼロ知識証明(Zero-Knowledge Proof: ZKP)を活用する方法について説明
+
+*[CacheWarp: Software-based Fault Injection using Selective State Reset [USENIX Sec 24]](https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-ruiyi)
+タイトルから分かり難いがAMD SEV-SNP に対するソフトウェアベースの攻撃である CacheWarp。
+ゲスト VM の変更されたキャッシュ ラインを以前の (古い) 状態に戻す機能を悪用
+
+*[Spill the TeA: An Empirical Study of Trusted Application Rollback Prevention on Android Smartphones [USENIX Sec 24]](https://www.usenix.org/system/files/usenixsecurity24-busch-tea.pdf)
+スマホベンダー５社のArm Trustzoneで動くTAに対して、ロールバック防止の状態を評価
+
+*[GlobalConfusion: TrustZone Trusted Application 0-Days by Design [USENIX Sec 24]](https://www.usenix.org/system/files/usenixsecurity24-busch-globalconfusion.pdf)
+GlobalPlatformが定義するInternal Core APIの実装脆弱性調査し、仕様の拡張を提案。
+ツールも公開
+https://github.com/HexHive/GlobalConfusion
+
+
+
 ### 2024/09/07
 *[One System Call Hook to Rule All TEE OSes in the Cloud [CLOUD 24]](https://ieeexplore.ieee.org/abstract/document/10643906)
 TEE OSを拡張するためのバイナリ書き換えxpoline++の提案。
