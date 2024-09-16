@@ -25,6 +25,9 @@ https://www.acsac.org/2023/workshops/pavetrust/PAVeTrust2023-program.pdf
 - IEEE Secure Development Conference 2023
 https://secdev.ieee.org/2023/home
 
+- Principles of Secure Compilation Workshop (PriSC 2024)
+https://popl24.sigplan.org/home/prisc-2024
+
 # Community Conference
 - Confidential Computing Summit (2023/June/9)
 https://confidentialcomputingsummit.com/
