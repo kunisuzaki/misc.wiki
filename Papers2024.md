@@ -1,3 +1,16 @@
+*[Beyond Isolation: OS Verification as a Foundation for Correct Applications[HotOS23]](https://research.vmware.com/publications/beyond-isolation-os-verification-as-a-foundation-for-correct-applications)
+形式検証されたシステムソフトとして
+[seL4[SOSP'09]](https://dl.acm.org/doi/proceedings/10.1145/1629575),
+[Verve[PLDI'10]](https://dl.acm.org/doi/10.1145/1806596.1806610),
+[Hyperkernel[SOSP'17]](https://dl.acm.org/doi/pdf/10.1145/3132747.3132748),
+[CertiKOS[OSDI'16]](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/gu),
+[SeKVM[USENIX Sec21]](https://www.usenix.org/conference/usenixsecurity21/presentation/li-shih-wei)
+の比較が興味深い。
+
+*[Android Private Compute Core Architecture [arXiv 22]](https://arxiv.org/abs/2209.10317)
+Android のプライベートコンピューティングコア (PCC) は、オペレーティングシステム内の安全な分離された環境。参考資料
+[Private Compute Coreって何？ 安心してスマホを利用できる仕組みとは](https://www.android.com/intl/ja_jp/articles/280/)
+
 ### 2024/09/14
 *[On CHERIfying Linux 5.15 [2024]](https://git.codeproxy.net/cheri-linux/.github/files/13544238/CHERI_White_Paper_v3.pdf)
 この論文は
