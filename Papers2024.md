@@ -28,6 +28,17 @@ https://github.com/CCC-Attestation/formal-spec-TEE
 https://lorenzo.martinico.me/publications/papers/thesis.pdf)
 UC (universal composability)フレームワークによるTEEの形式化に興味あり。
 
+*[Confidential Computing and Related Technologies: A Critical Review [Cybersecurity23]](https://link.springer.com/content/pdf/10.1186/s42400-023-00144-1.pdf)
+条件
+Data integrity, confdentiality
+Code integrity, confdentiality
+Authenticated Launch
+Programmability
+Attestability
+Recoverability
+を比較。
+YouTube https://www.youtube.com/watch?v=NgV_xKbiylE
+
 *[Beyond Isolation: OS Verification as a Foundation for Correct Applications[HotOS23]](https://research.vmware.com/publications/beyond-isolation-os-verification-as-a-foundation-for-correct-applications)
 形式検証されたシステムソフトとして
 [seL4[SOSP'09]](https://dl.acm.org/doi/proceedings/10.1145/1629575),
