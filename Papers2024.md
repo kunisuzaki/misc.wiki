@@ -1,3 +1,28 @@
+### 2024/09/21
+*[FortifyPatch: Towards Tamper-Resistant Live Patching in Linux-Based Hypervisor [ACM ISSTA ’24]](https://dl.acm.org/doi/pdf/10.1145/3650212.3652108)
+Linuxのライブパッチシステム。
+ArmのCCAで導入されたGPT: Granule Protection Tablesを利用してパッチの整合性を確保する。
+ソース
+https://github.com/HammerSecurity-Lab/FortifyPatch
+
+*[ReminISCence: Trusted Monitoring Against Privileged Preemption Side-Channel Attacks [ESORICS 2024]](https://link.springer.com/chapter/10.1007/978-3-031-70903-6_20)
+TEEが直面する特権プリエンプションサイドチャネル攻撃に対して、タイマー割り込みの制御を強制するスケジューリングのReminISCenceを提案。
+RISC-V HPMを活用する
+
+*[Beyond the Surface: Validation Challenges and Opportunities for Confidential Computing[4th Program Analysis and Verification on Trusted Platforms (PAVeTrust) Workshop]](https://vanbulck.net/files/pavetrust24.pdf)
+Jo Van Bulck先生のTEE関連研究が網羅されている！
+
+*[Presentation: Comprehensive Specification and Formal Analysis of Attestation Mechanisms in Confidential Computing [2023]](https://www.researchgate.net/publication/371948775_Presentation_Comprehensive_Specification_and_Formal_Analysis_of_Attestation_Mechanisms_in_Confidential_Computing)
+PAVeTrust2024で類似の発表あり。
+これをベースしていると予想。
+Intel TDXについての
+TCB Claimed by Intel
+が興味深い。
+
+*[Trusted Execution for Private and Secure Computation: a Composable Approach [Ph.D Thesis, University of Edinburgh 2024]](
+https://lorenzo.martinico.me/publications/papers/thesis.pdf)
+UC (universal composability)フレームワークによるTEEの形式化に興味あり。
+
 *[Beyond Isolation: OS Verification as a Foundation for Correct Applications[HotOS23]](https://research.vmware.com/publications/beyond-isolation-os-verification-as-a-foundation-for-correct-applications)
 形式検証されたシステムソフトとして
 [seL4[SOSP'09]](https://dl.acm.org/doi/proceedings/10.1145/1629575),
