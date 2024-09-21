@@ -19,6 +19,11 @@ Intel TDXについての
 TCB Claimed by Intel
 が興味深い。
 
+*[Formal Specification and Verification of Architecturally-Defined Attestation Mechanisms in Arm CCA and Intel TDX [IEEE Access 23]](https://ieeexplore.ieee.org/document/10373038)
+ProVerifを使ったArm CCA と Intel TDX のAttestionの形式検証。
+ソースコード
+https://github.com/CCC-Attestation/formal-spec-TEE
+
 *[Trusted Execution for Private and Secure Computation: a Composable Approach [Ph.D Thesis, University of Edinburgh 2024]](
 https://lorenzo.martinico.me/publications/papers/thesis.pdf)
 UC (universal composability)フレームワークによるTEEの形式化に興味あり。
