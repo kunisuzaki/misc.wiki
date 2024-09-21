@@ -39,6 +39,14 @@ Recoverability
 を比較。
 YouTube https://www.youtube.com/watch?v=NgV_xKbiylE
 
+*[Embedded Elapsed Time Techniques in Trusted Execution Environment for Lightweight Blockchain [IEEE Blockcahin 24]](https://www.computer.org/csdl/proceedings-article/blockchain/2024/515900a081/20l5jchmsec)
+コンセンサスプロトコルの経過時間を証明する証明メカニズム”Proof of Hardware Time (PoHT)"の提案。
+ARM Cortex-A7のTEE(TrustZone)とTPMで実装
+
+*[TEE-MR: Developer-friendly data oblivious programming for trusted execution environments [Computers & Security 24]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824004243)
+TEEに対するサイドチャネル攻撃を防ぐアクセス パターン保護が入った
+oblivious TEE with MapReduce (TEE-MR)
+
 *[Beyond Isolation: OS Verification as a Foundation for Correct Applications[HotOS23]](https://research.vmware.com/publications/beyond-isolation-os-verification-as-a-foundation-for-correct-applications)
 形式検証されたシステムソフトとして
 [seL4[SOSP'09]](https://dl.acm.org/doi/proceedings/10.1145/1629575),
