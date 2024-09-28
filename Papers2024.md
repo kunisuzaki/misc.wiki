@@ -1,3 +1,34 @@
+### 2024/09/28
+*[Automated Side-Channel Analysis of ARM TrustZone-M Programs [Security of Industrial Control Systems & of Cyber-Physical Systems (CyberICPS 2024)]](https://conferences.ds.unipi.gr/cybericps2024/assets/papers/8.pdf)
+タイミングサイドチャネルを検出するためのシンボリック実行と静的解析を使用するツールSCFARM
+
+*[TeeRollup: Efficient Rollup Design Using Heterogeneous TEE [arXiv24]](https://arxiv.org/pdf/2409.14647)
+ブロックチェーンのスケーラビリティを向上させるRollupは高いガスコストや遅延などの問題がある。TEEを活用したTeeRollupではゼロ知識ロールアップ(zk-rollups)に比べ、検証コストを約86%削減
+
+*[Confidential Container Groups: Implementing Confidential Computing on Azure Container Instances [CACM 2024]](https://dl.acm.org/doi/full/10.1145/3686261)
+Microsoftが提供するAzureで提供するConfidential ContainerのParma。
+https://www.microsoft.com/en-us/research/publication/confidential-container-groups/
+
+*[Parma: Confidential Containers via Attested Execution Policies [arXiv 23]](https://arxiv.org/abs/2302.03976)
+証明された実行ポリシーに基づいてConfidential Containerの証明と実行の整合性を提供するマイクロソフトのParma。
+ソースはhcsshimの一部にあるらしい。
+https://github.com/microsoft/hcsshim/tree/main/pkg/securitypolicy
+
+*[MECURY: Practical Cross-Chain Exchange via Trusted Hardware [arXiv24]](https://arxiv.org/abs/2409.14640)
+ブロックチェーンはオンチェーン検証コストが高いなどの問題がある。信頼できる実行環境 (TEE) を活用して参加者を悪意のある行為から保護し、オンチェーン検証を効率的にするMECURY
+
+*[DITTO: Elastic Confidential VMs with Secure and Dynamic CPU Scaling [arXiv 24]](https://arxiv.org/pdf/2409.15542)
+ワークロードに俊敏性に対応するElastic CVMであるDITTOの提案。
+Worker vCPUにより、ハイパーバイザによるCPUリソースのランタイム調整が可能。
+オハイオ州立大学Zhiqiang Lin先生
+
+*[TEE-based designs for network gateways, web authentication, and VM introspection [Saarland Univ 24]](https://publikationen.sulb.uni-saarland.de/bitstream/20.500.11880/38473/1/ffschwarz-dissertation-2024.pdf)
+SGX-Enforcing Network Gateway ]USENIX Security 20],
+FeIDo [CCS22],
+00SEVen [USENIX Security 24]
+を通したFabian Frank Schwarzさんの博論。
+
+
 ### 2024/09/21
 *[FortifyPatch: Towards Tamper-Resistant Live Patching in Linux-Based Hypervisor [ACM ISSTA ’24]](https://dl.acm.org/doi/pdf/10.1145/3650212.3652108)
 Linuxのライブパッチシステム。
