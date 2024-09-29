@@ -1,4 +1,15 @@
 ### 2024/09/28
+*[Teamwork Makes TEE Work: Open and Resilient Remote Attestation on Decentralized Trust [arXiv24]](https://arxiv.org/abs/2402.08908)
+新しいリモートアテステーション”JANUS”提案。Universal Composability (UC) をベース。
+1) 物理的に複製できないPUFを固有の信頼のルートとして導入。
+2) ブロックチェーンとスマートコントラクトを使用した分散型
+3) ソースコード [JANUS Remote Attestation](https://sites.google.com/view/janus-ra)
+
+* 類似のブロックチェインベースリモートアテステーション RAVe
+1) リモートアテステーション"RAVe"のソース[On-Chain Remote Attestation Verification](https://github.com/PufferFinance/rave)
+2) [RAVeの解説](https://docs.puffer.fi/technology/RAVe/)
+3) [Demystifying remote attestation by taking it on-chain](https://collective.flashbots.net/t/demystifying-remote-attestation-by-taking-it-on-chain/2629)
+
 *[Automated Side-Channel Analysis of ARM TrustZone-M Programs [Security of Industrial Control Systems & of Cyber-Physical Systems (CyberICPS 2024)]](https://conferences.ds.unipi.gr/cybericps2024/assets/papers/8.pdf)
 タイミングサイドチャネルを検出するためのシンボリック実行と静的解析を使用するツールSCFARM
 
