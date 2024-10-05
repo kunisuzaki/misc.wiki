@@ -28,7 +28,8 @@ JANUS https://sites.google.com/view/janus-ra との比較もあり。
 *[The Sting Framework: Proving the Existence of Superclass Adversaries [2024]](https://www.cs.cornell.edu/~mahimna/pdf/sting.pdf)
 従来のAccountabilityはセキュリティの敵対的なプレイヤーを特定することを目的。
 Superclass Accountabilityはセキュリティの仮定を破る敵対者の存在を証明する。
-SGX  Gramineを活用。
+SGX  Gramineを活用。SGXベースのFlashbots (Ethereum address: 0xc83dad...0965D6) https://etherscan.io/address/0xc83dad6e38bf7f2d79f2a51dd3c4be3f530965d6
+を活用している。
 
 *[ZKSA: Secure mutual Attestation against TOCTOU Zero-knowledge Proof based for IoT Devices [Computers & Security 25]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824004413)
 Time-Of-Check-Time-Of-Use (TOCTOU) 攻撃に対するゼロ知識証明に基づくセキュア相互認証 (ZKSA)
