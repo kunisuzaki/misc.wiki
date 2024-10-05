@@ -1,3 +1,49 @@
+### 2024/10/05
+*[SecureExecutor: An Automated Way to Leverage SCONE to Enhance Application Security [IEEE International Conference on Cyber Security and Resilience (CSR24)]](https://ieeexplore.ieee.org/abstract/document/10679349)
+SCONE の活用を簡素化および自動化することを目的とした Linux ユーティリティである SECUREExECUTOR
+
+*[Enhancing Healthcare Data Confidentiality through Decentralized TEE Attestation [IEEE International Conference on Cyber Security and Resilience (CSR24)]](https://ieeexplore.ieee.org/abstract/document/10679402)
+Remote AttestationとBlockChainを組み合わせた
+Decentralized Attestation Mechanism
+
+*[ROT: Retention and Operation Limitation Using TEE [IEEE International Conference on Cyber Security and Resilience (CSR24)]](https://ieeexplore.ieee.org/abstract/document/10679459)
+自分のデータが他の当事者と共有されず、一定期間後に削除されるという保証を提供するTEE。
+データ保存のTEEだけだと無理だと思う。
+
+*[Elevating Security with Arm CCA [CACM 24]](https://dl.acm.org/doi/pdf/10.1145/3685700)
+Armv9-Aアーキテクチャから導入される
+CCA (Confidential Computing Architecutre)の解説。
+
+*[DMA: Mutual Attestation Framework for Distributed Enclaves [International Conference on Information and Communications Security (ICICS 2024)]](https://icics2024.aegean.gr/wp-content/uploads/2024/08/150560135.pdf)
+Attestation Evidenceの鮮度を保証し、信頼を確保に合意アルゴリズムを使うDMA (Decentralised Mutual Attestation)。
+DMA (Decentralised Mutual Attestation)のソースコード
+https://github.com/Seix61/DMA
+論文を読むとSGXがベースとしているが、
+SGX1 (i7-7700 or i5-8300H)
+と
+SGX2 (Xeon Platinum 8369B)
+で試しているらしい。
+JANUS https://sites.google.com/view/janus-ra との比較もあり。
+
+*[The Sting Framework: Proving the Existence of Superclass Adversaries [2024]](https://www.cs.cornell.edu/~mahimna/pdf/sting.pdf)
+従来のAccountabilityはセキュリティの敵対的なプレイヤーを特定することを目的。
+Superclass Accountabilityはセキュリティの仮定を破る敵対者の存在を証明する。
+SGX  Gramineを活用。
+
+*[ZKSA: Secure mutual Attestation against TOCTOU Zero-knowledge Proof based for IoT Devices [Computers & Security 25]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824004413)
+Time-Of-Check-Time-Of-Use (TOCTOU) 攻撃に対するゼロ知識証明に基づくセキュア相互認証 (ZKSA)
+
+*[End-to-End Trusted Computing Architecture for Vehicular Over-the-Air Updates [Techical Report, Universidade Federal do Rio de Janeiro 2024]](https://www.gta.ufrj.br/ftp/gta/TechReports/TBS24.pdf)
+Gramine-SGXとCACIC-DevKit (Trusted Access Control for IoT Data in Cloud using Enclaves)による車載用OTA。
+私のTrustCom20論文が参照されている。
+
+*[SHELTER: Extending Arm CCA with Isolation in User Space [USENIX Sec 23]](https://www.usenix.org/conference/usenixsecurity23/presentation/zhang-yiming)
+Arm CCAが提供するVMベースTEEを拡張してユーザ空間のアプリ隔離でも使えるようにするSHELTERの提案。
+ https://github.com/Compass-All/SHELTER
+
+*[SpecCFA: Enhancing Control Flow Attestation/Auditing via Application-Aware Sub-Path Speculation [ACSAC 24]](https://arxiv.org/pdf/2409.18403)
+ARM Cortex-M33 TrustZoneで使えるControl Flow Attestation (CFA)を有効にするSpecCFA
+
 ### 2024/09/28
 *[Teamwork Makes TEE Work: Open and Resilient Remote Attestation on Decentralized Trust [arXiv24]](https://arxiv.org/abs/2402.08908)
 新しいリモートアテステーション”JANUS”提案。Universal Composability (UC) をベース。
