@@ -1,3 +1,38 @@
+### 2024/10/12
+*[A Comprehensive, Automated Security Analysis of the Uptane Automotive Over-the-Air Update Framework [RAID 24]](https://dl.acm.org/doi/pdf/10.1145/3678890.3678927)
+車載OTAとして標準のUptaneに対する形式検証。
+無限状態モデルチェッカーと暗号プロトコル検証器を適用して脆弱性を見つけた
+https://github.com/lorchrob/UptaneModels
+
+*[TRACES: TEE-based Runtime Auditing for Commodity Embedded Systems [ACSAC24]](https://arxiv.org/pdf/2409.19125)
+ARM Cortex-M33ベース(STM32L552ZE)のTEEを活用したControl Flow Attestation (CFA)を提供するTRACES。
+これをRapsberry Pi Pico2(RP2040)に使えないかな。
+https://github.com/RIT-CHAOS-SEC/TRACES/
+
+*[Securing Cloud File Systems with Trusted Execution [IEEE Trans Dependable and Secure Computing 2024]](https://ieeexplore.ieee.org/abstract/document/10704991)
+TEE(Intel Core SGX)を活用したファイルシステムBFS
+
+*[Impact of Memory Hierarchy on Memory Encryption Performance [IEEE Access 24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10703037)
+認証付きメモリ暗号化のアクセスの遅延を抑制するメタデータキャッシュの提案。
+Intel SGXで使われているのはPAT: Parallelizable Authentication Trees
+
+*[DORAMI: Privilege Separating Security Monitor on RISC-V TEEs [arXiv 24]](https://arxiv.org/pdf/2410.03653)
+RISC-VのM-modeで実行するSM(Security Monitor)をファームウェアから分離し、TEEの攻撃対象領域を減少させるDORAMIの提案。
+Shweta Shinde(ETH)先生。
+https://dorami-riscv.github.io/
+
+*[TEE-Receipt: A TEE-based Non-repudiation Framework for Web Applications [SecureComm24]](https://users.encs.concordia.ca/~mmannan/publications/tee-receipt-SecureComm24.pdf)
+Web Appは法的責任を回避するための否認に対して脆弱なのでTEEを活用した非対称の否認防止フレームワークTEE-Receiptを提案。
+https://github.com/TEE-Receipt
+Mannan＠Concordia先生
+
+*[Revisiting SGX-based Encrypted Deduplication via PoW-Before-Encryption and Eliminating Redundant Computations [IEEE Trans Dependable and Secure Computing 24]](https://ieeexplore.ieee.org/abstract/document/10707301)
+TEEによって暗号化されたメモリ重複排除。暗号化前の PoW (PbE) と呼ばれる新しいパラダイム。
+
+*[Testing the limits of SPDM: Authentication of intermittently connected devices [Computers & Security 24]](https://www.sciencedirect.com/science/article/abs/pii/S0167404824004474)
+DMTFのSecurity Protocol and Data Model (SPDM)の継続接続が想定されているが、接続が失われ際のプロトコル全体の再実行調査。
+
+
 ### 2024/10/05
 *[SecureExecutor: An Automated Way to Leverage SCONE to Enhance Application Security [IEEE International Conference on Cyber Security and Resilience (CSR24)]](https://ieeexplore.ieee.org/abstract/document/10679349)
 SCONE の活用を簡素化および自動化することを目的とした Linux ユーティリティである SECUREExECUTOR
