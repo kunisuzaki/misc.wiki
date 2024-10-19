@@ -1,3 +1,57 @@
+### 2024/10/19
+*[MuEOC: Efficient SGX-based Multi-key Homomorphic Outsourcing Computation for E-health System [IEEE Trans. Dependable and Secure Computing 2024]](https://ieeexplore.ieee.org/abstract/document/10711299)
+信頼できる第三者を必要としない SGX ベースのマルチキー準同型アウトソーシング計算スキームである MuEOC
+
+*[Remote attestation for autonomous vehicle fleets [escar Europe 2024]](https://hss-opus.ub.ruhr-uni-bochum.de/opus4/frontdoor/index/index/year/2024/docId/12714)
+信頼できるマスターECU のない自動運転車用のリモート認証プロトコルを開発。
+TPMベースらしい。
+
+*[FIDO2: A NEW ERA IN SECURE WEB AUTHENTICATION [International Journal of Computer Engineering and Technology (IJCET24)]](https://iaeme.com/MasterAdmin/Journal_uploads/IJCET/VOLUME_15_ISSUE_4/IJCET_15_04_074.pdf)
+FIDO2の技術的アーキテクチャ、セキュリティ機能、実装の課題、そしてサイバーセキュリティへの潜在的な影響について包括的な解説。
+
+*[TDXdown: Single-Stepping and Instruction Counting Attacks against Intel TDX [CCS24]](https://uzl-its.github.io/tdxdown/tdxdown_preprint.pdf)
+gihub 
+https://github.com/UzL-ITS/tdxdown
+Intel TDXはシングルステッピング攻撃対策があるが、検出ヒューリスティックと防止メカニズムの両方回避可能
+Intel's TDXdown
+https://www.intel.com/content/www/us/en/security-center/announcement/intel-security-announcement-2024-10-08-001.html
+
+*[Gramine-TDX: A Lightweight OS Kernel for Confidential VMs [CSS 24]](https://zenodo.org/records/12779161)
+confidentil VM は小規模セキュリティクリティカルなワークロードには適してない。
+単一目的でセキュアな未変更Linux ワークロードを実行する Gramine-TDX OS カーネル
+https://github.com/gramineproject/gramine-tdx
+
+*[Confidential VMs Explained: An Empirical Analysis of AMD SEV-SNP and Intel TDX [SIGMETRICS ‘25]](https://dimstav23.github.io/publications/)
+まだ論文が出てないが、これは読みたい。
+
+*[Confidential VMs Explained: An Empirical Analysis of AMD SEV-SNP and Intel TDX [SIGMETRICS ‘25]](https://dimstav23.github.io/publications/)
+まだ論文が出てないが、これは読みたい。
+
+*[SoK: Software Compartmentalization [arXiv 24]](https://arxiv.org/pdf/2410.08434)
+Compartmentalization(区画化)は歴史が長い技術の割には実用化されていない。
+61のCompartmentalizationシステムを分析し、限界を調査した論文。
+
+*[Sharing without Showing: Secure Cloud Analytics with Trusted Execution Environments [IEEE SecDev 24]](https://arxiv.org/pdf/2410.10574)
+データは所有者のキーで暗号化され、SGXのみで処理されることで元データが漏れない方式らしい。
+元同僚のCyrille Arthoのチーム。ソースコードではattested_tlsが使われている。
+https://github.com/marbirg/sharing-without-showing
+
+*[RISC-V Needs Secure “Wheels”: the MCU Initiator-Side Perspective [arXiv 24]](https://arxiv.org/pdf/2410.09839)
+車載セキュリティ認証規格であるISO21434に対応するためにRISC-VのWorldGuardを適用する話。
+WorldGuradに興味あり！
+@sandro2pinto 先生の論文。
+RISC-V WorldGuardの情報。
+QEMUでのパッチが上がっている。
+https://lists.nongnu.org/archive/html/qemu-riscv/2024-06/msg00206.html
+WorldGuard Specification
+https://lists.riscv.org/g/security/attachment/711/0/worldguard_rvia_spec-v0.4.pdf
+
+*[Specification and Verification of Strong Timing Isolation of Hardware Enclaves [CCS 24]](https://people.csail.mit.edu/stellal/papers/isolation-CCS24.pdf)
+TEEの隔離実行はマイクロアーキテクチャレベルのタイミングサイドチャネル攻撃が可能である。
+タイミング隔離を実装するアーキテクチャを仕様化。
+https://github.com/mit-plv/isolation
+
+
 ### 2024/10/12
 *[A Comprehensive, Automated Security Analysis of the Uptane Automotive Over-the-Air Update Framework [RAID 24]](https://dl.acm.org/doi/pdf/10.1145/3678890.3678927)
 車載OTAとして標準のUptaneに対する形式検証。
