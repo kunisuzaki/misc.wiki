@@ -14,7 +14,10 @@ https://www.haspworkshop.org/2024/index.html
 
 - 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8)
 https://systex24.github.io/ 
- 
+
+- IEEE Secure Development Conference (SecDev)  (October 7 - 9, 2024)
+https://secdev.ieee.org/2024/home
+
 - Zero Trust Hardware Architectures Workshop (ZTHA) 2023 (2023/November/2) In person workshop
 https://zerotrustworkshopiccad.github.io/
 Co-located with 2023 [International Conference on Computer-Aided Design (ICCAD)](https://iccad.com/)
