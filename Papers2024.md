@@ -1,4 +1,7 @@
 ### 2024/10/19
+*[An Experimental Evaluation of TEE technology Evolution: Benchmarking Transparent Approaches based on SGX, SEV, and TDX[arXiv24]](https://arxiv.org/pdf/2408.00443v1)
+Linuxアプリを実行できるVM型TEEのIntelTDX、AMDSEVとランタイム付のGramine-SGX、Occlum-SGXの性能比較する論文
+
 *[MuEOC: Efficient SGX-based Multi-key Homomorphic Outsourcing Computation for E-health System [IEEE Trans. Dependable and Secure Computing 2024]](https://ieeexplore.ieee.org/abstract/document/10711299)
 信頼できる第三者を必要としない SGX ベースのマルチキー準同型アウトソーシング計算スキームである MuEOC
 
