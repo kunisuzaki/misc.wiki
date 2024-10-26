@@ -1,3 +1,29 @@
+### 2024/10/26
+*[Enhancing IoT Security Through Trusted Execution Environments [International Conference on Image, Algorithms and Artificial Intelligence (ICIAAI 2024)]](https://www.atlantis-press.com/proceedings/iciaai-24/126004083)
+論文にある
+Qualcomm Secure Processing Unit (SPU)
+はFIPS 140-2 (2019)あり。
+https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp3549.pdf
+
+*[Toleo: Scaling Freshness to Tera-scale Memory using CXL and PIM [arXiv 24]](https://arxiv.org/pdf/2410.12749)
+TEE内メモリの完全性を保証するMerkle ツリーアプローチではテラスケールは難しいので、CXLとPIM (Processing-in-Memory)を活用したスマートメモリの提案。
+このTEEメモリ管理は興味深い。
+
+*[Automating IETF Insights generation with AI [arXiv24]](https://arxiv.org/pdf/2410.13301)
+IETFワーキンググループの活動に関する包括的なレポートの生成を自動化する「IETF Insights」プロジェクトの紹介。
+但し、このレポートでも132ページもある。
+関係しそうなところだけ読めばよいか。
+
+*[STASE: Static Analysis Guided Symbolic Execution for UEFI Vulnerability Signature Generation [Automated Software Engineering (AES24)]](https://dl.acm.org/doi/abs/10.1145/3691620.3695543)
+UEFIをシンボリック実行で解析するSTatic Analysis guided Symbolic Execution (STASE)の提案。
+
+*[Fastrack: Fast IO for Secure ML using GPU TEEs [arXiv24]](https://arxiv.org/pdf/2410.15240)
+Nvidia H100のTEEを使った機械学習高速化の論文。
+H100 TEEは使ってみたい。どこかで提供してくれないかな。【緩募】
+
+*[DataSeal: Ensuring the Verifiability of Private Computation on Encrypted Data [arXiv24]](https://arxiv.org/pdf/2410.15215)
+完全同型暗号で低オーバーヘッドの整合性と検証可能性を確保することは未解決。アルゴリズムベースのフォールトトレランス(ABFT)を組み合わせ、高効率で検証可能な計算を提案
+
 ### 2024/10/19
 *[An Experimental Evaluation of TEE technology Evolution: Benchmarking Transparent Approaches based on SGX, SEV, and TDX[arXiv24]](https://arxiv.org/pdf/2408.00443v1)
 Linuxアプリを実行できるVM型TEEのIntelTDX、AMDSEVとランタイム付のGramine-SGX、Occlum-SGXの性能比較する論文
