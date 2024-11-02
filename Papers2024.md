@@ -1,3 +1,48 @@
+### 2024/11/02
+*[FuzzWiz - Fuzzing Framework for Efficient Hardware Coverage [ International Symposium on Electronics and Telecommunications (ISETC’24)]](https://arxiv.org/pdf/2410.17732)
+ハードウェアファジングでカバレッジを考慮した論文。
+RTL設計モジュールのパースから行う。
+OpenTitanに適用が素晴らしい。
+
+*[HyperTheft: Thieving Model Weights from TEE-Shielded Neural Networks via Ciphertext Side Channels [CCS 24]](https://yuanyuan-yuan.github.io/files/ccs24-HyperTheft.pdf)
+TEE内処理のDeep Learning Netwrokの重みを推定するサイドチャネル攻撃。
+AMD SEVの脆弱性CipherLeak[USENIX Sec21]とSEV-Step[IEEE SP22]を活用。
+HyperTheft [CCS24]のソースコード
+論文用のAnonymous Artifact公開の参考になるが、肝心の最後のanonymous.4open.scienceが見えない。
+https://github.com/Yuanyuan-Yuan/HyperTheft
+https://sites.google.com/view/hyper-theft
+https://anonymous.4open.science/r/hyper-theft-7F20/
+
+*[CIPHERSTEAL: Stealing Input Data from TEE-Shielded Neural Networks with Ciphertext Side Channels [IEEE SP25]](https://yuanyuan-yuan.github.io/files/sp25-Cipher-Steal.pdf
+AMD SEVに対するNeural Networkのサイドチャネル攻撃を拡張して暗号化した画像入力を再現する。
+ソース　https://github.com/Yuanyuan-Yuan/CipherSteal
+
+*[SemPat: From Hyperproperties to Attack Patterns for Scalable Analysis of Microarchitectural Security [CSS 24]](https://people.eecs.berkeley.edu/~sseshia/pubdir/ccs24.pdf)
+マイクロアーキテクチャにおけるセキュリティ検証を組み合わせて脆弱性を自動的に見つける提案。
+
+*[Cubevisor: A Multi-Realm Architecture Design For Running Vm With Arm Cca [ACSAC 24]](https://www.openconf.org/acsac2024/modules/request.php?module=oc_program&action=summary.php&id=93)
+ARM CCA (Confidentail Comuter Architecutre)に基づく新しい安全な仮想化アーキテクチャのCubeVisor。
+ハイパーバイザと VM を組み合わせた Cube を単位にするらしい。
+
+*[Confidential Computing With Heterogeneous Devices At Cloud-Scale [ACSAC 24]](https://openconf.org/acsac2024/modules/request.php?module=oc_program&action=summary.php&id=297)
+GPU、NPU、FPGA などのドメイン固有アクセラレータ (DSA)をTEEプロキシとして機能するセキュリティ コントローラー (SC) を仲介して使えるようにする提案。
+これも興味あり。
+
+*[T-Edge: Trusted Heterogeneous Edge Computing [ACSAC 24]](https://www.openconf.org/acsac2024/modules/request.php?module=oc_program&action=summary.php&id=282)
+Arm Cortex-Aを含むSoC-FPGAでTrustZoneを有効にして、TEEのみが使えるFPGAとするものらしい。
+Proverifで検証する部分にも興味あり。
+
+*[Routee: Secure, Scalable, and Efficient Off-Chain Payments Using Trusted Execution Environments [ACSAC24]](https://www.openconf.org/acsac2024/modules/request.php?module=oc_program&action=summary.php&id=161)
+同じ著者論文がarXiv2020にある。苦労！
+[RouTEE: A Secure Payment Network Routing Hub using Trusted Execution Environments [arXiv 20]](https://arxiv.org/abs/2012.04254)
+
+*[Kicking the Firmware Out of the TCB with the Miralis Virtual Firmware Monitor [2nd Workshop on Kernel Isolation, Safety and Verification (KISV 2024)] SOSP併設](https://charlycst.github.io/papers/miralis-kisv.pdf)
+ファームウェアをTCBから除外し、仮想マシン内に隔離するアーキテクチャを提案。
+RISC-Vで実装。
+
+*[An eDRAM-Based In-Situ-Computing Processor for Homomorphic Encryption Evaluation on the Edge [European Solid-State Electronics Research Conference (ESSERC24)]](https://ieeexplore.ieee.org/abstract/document/10719576)
+データが生成される場所(センサorメモリ)で直接計算を行うin-situ computingに準同型暗号を付加。
+
 ### 2024/10/26
 *[Enhancing IoT Security Through Trusted Execution Environments [International Conference on Image, Algorithms and Artificial Intelligence (ICIAAI 2024)]](https://www.atlantis-press.com/proceedings/iciaai-24/126004083)
 論文にある
