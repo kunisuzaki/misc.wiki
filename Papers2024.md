@@ -1,3 +1,44 @@
+### 2024/11/09
+*[From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride [HASP24]](https://dl.acm.org/doi/pdf/10.1145/3696843.3696848)
+Confidential Computingを回路設計ツール
+Electronic Design Automation (EDA)から考える論文。
+スライドではGPUの話が面白い。
+https://haspworkshop.org/2024/assets/Keynote%202.pdf
+
+*[Device Assignment in Arm CCA [Zero Trust Hardware Architectures Workshop (ZTHA24)]](https://zerotrustworkshop.github.io/file/ZTHA_2024_Miller-Slides.pdf)
+CHES併設ワークショップ。
+Arm CCAでのMMUによるプロテクションのスライドに興味あり。
+Granule Protection Check
+https://developer.arm.com/documentation/den0126/0101/Granule-Protection-Checks
+
+*[ock: A Safe and Secure Operating System for Root-of-Trust Hardware [ZTHA24]](https://zerotrustworkshop.github.io/file/ZTHA_2024_Campbell-Slides.pdf)
+Rustで書かれた組込みOSのTock。
+試した人の記事 https://zenn.dev/hiyashiame/articles/rust-embedded-tock_1
+
+*[FHE for hardware, hardware for FHE and beyond [ZTHA24]](https://zerotrustworkshop.github.io/file/ZTHA_2024_Mukherjee-Slides.pdf)
+完全準同型暗号のハードウェアサーベイ
+
+*[Towards Validation of TLS 1.3 Formal Model and Vulnerabilities in Intel's RA-TLS Protocol [IEEE Access 24]](https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/385384309_Towards_Validation_of_TLS_13_Formal_Model_and_Vulnerabilities_in_Intel's_RA-TLS_Protocol/links/67229338db208342dede7158/Towards-Validation-of-TLS-13-Formal-Model-and-Vulnerabilities-in-Intels-RA-TLS-Protocol.pdf)
+IntelのRemote Attestation TLSの論文
+
+*[ShieldCXL: A Practical Obliviousness Support with Sealed CXL Memory [ACM Trans. Arch. Code Optim. 2024]](https://dl.acm.org/doi/pdf/10.1145/3703354)
+ CXL (Compute Express Link) ＋ RAM (Oblivious RAM) の論文。
+
+*[RA-WEBs: Remote Attestation for WEB services [arXiv 24]](https://arxiv.org/pdf/2411.01340)
+ブラウザでのRemote Attestation検証するためのプロトコルの提案。
+@_akakou さんの論文
+github https://github.com/akakou/ra-webs/tree/release/achive-for-paper-v1
+Azure SGXでデモできるらしい。
+
+
+*[SoK: Integrity, Attestation, and Auditing of Program Execution [IEEE SP 2025]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a077/21B7RkMetUI)
+Control Flow Integrity (CFI) とControl Flow Attestation (CFA)のメカニズムの体系的に調査
+
+*[PORTAL: Fast and Secure Device Access with Arm CCA for Modern Arm Mobile System-on-Chips (SoCs) [IEEE SP 2025]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a013/21B7Q5c3ZHq)
+モバイルArm SoC上のArm CCA 向けの安全で効率的なデバイス I/O インターフェイスである PORTAL。
+Arm CCAのSoCは既にあるのかな。
+
+
 ### 2024/11/02
 *[FuzzWiz - Fuzzing Framework for Efficient Hardware Coverage [ International Symposium on Electronics and Telecommunications (ISETC’24)]](https://arxiv.org/pdf/2410.17732)
 ハードウェアファジングでカバレッジを考慮した論文。
