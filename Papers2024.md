@@ -1,4 +1,21 @@
 ### 2024/11/09
+*[PEARTS: Provable Execution in Real-Time Embedded Systems[IEEE SP25]](computer.org/csdl/proceedings-article/sp/2025/223600a047/21B7QzkFmY8)
+MCUでもソフトウェアの実行証明Proofs of Execution (PoX)ができるが、証明された実行がアトミックに行われる必要があるので改善。
+ARM Cortex-M33＋FreeRTOSでPEARTSを実装。https://github.com/RIT-CHAOS-SEC/PEARTS
+
+*[Lockstep Vs Microarchitecture: A Comparison [SOCC 24]](https://ieeexplore.ieee.org/abstract/document/10737833)
+2つ以上のコアに同じ命令を同時に実行・比較して異常を検出するLockstepをHardisc RISC-V コアのマイクロアーキテクチャレベルの保護と比較。
+Hardisc (hardened RISC-V)
+https://github.com/janomach/the-hardisc
+
+*[Evaluating MPI Performance on SGX and Gramine [IEEE CLUSTER Workshop 2024]](https://www.computer.org/csdl/proceedings-article/cluster-workshops/2024/834500a172/21EtQ5v6BAk)
+Gramine+SGX の MPI パフォーマンスに関する分析。Gramine+SGX のネットワークパフォーマンスに対するオーバーヘッドは小さい。
+電通大本多先生の研究室
+
+*[Formal Verification of Virtualization-Based Trusted Execution Environments [IEEE Trans  Computer-Aided Design (2024/11)]](https://cise.ufl.edu/research/cad/Publications/tcad24tee.pdf)
+VMベースのTEEを表現および検証するための正式なフレームワークの提案。
+
+### 2024/11/09
 *[From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride [HASP24]](https://dl.acm.org/doi/pdf/10.1145/3696843.3696848)
 Confidential Computingを回路設計ツール
 Electronic Design Automation (EDA)から考える論文。
@@ -11,7 +28,7 @@ Arm CCAでのMMUによるプロテクションのスライドに興味あり。
 Granule Protection Check
 https://developer.arm.com/documentation/den0126/0101/Granule-Protection-Checks
 
-*[ock: A Safe and Secure Operating System for Root-of-Trust Hardware [ZTHA24]](https://zerotrustworkshop.github.io/file/ZTHA_2024_Campbell-Slides.pdf)
+*[Tock: A Safe and Secure Operating System for Root-of-Trust Hardware [ZTHA24]](https://zerotrustworkshop.github.io/file/ZTHA_2024_Campbell-Slides.pdf)
 Rustで書かれた組込みOSのTock。
 試した人の記事 https://zenn.dev/hiyashiame/articles/rust-embedded-tock_1
 
