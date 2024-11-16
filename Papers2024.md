@@ -1,4 +1,4 @@
-### 2024/11/09
+### 2024/11/16
 *[PEARTS: Provable Execution in Real-Time Embedded Systems[IEEE SP25]](computer.org/csdl/proceedings-article/sp/2025/223600a047/21B7QzkFmY8)
 MCUでもソフトウェアの実行証明Proofs of Execution (PoX)ができるが、証明された実行がアトミックに行われる必要があるので改善。
 ARM Cortex-M33＋FreeRTOSでPEARTSを実装。https://github.com/RIT-CHAOS-SEC/PEARTS
@@ -14,6 +14,20 @@ Gramine+SGX の MPI パフォーマンスに関する分析。Gramine+SGX のネ
 
 *[Formal Verification of Virtualization-Based Trusted Execution Environments [IEEE Trans  Computer-Aided Design (2024/11)]](https://cise.ufl.edu/research/cad/Publications/tcad24tee.pdf)
 VMベースのTEEを表現および検証するための正式なフレームワークの提案。
+
+*[Controlled Copying of Persistent Data Between end Users' SGX Enclaves over an Untrusted Network [IEEE PCDS2024]](https://ieeexplore.ieee.org/abstract/document/10743591)
+筑波大新城先生の論文。
+SGXを用いてデジタル著作権を保護しながら、集中サーバーを使用せずにエンド ユーザPC 間で永続データをコピーする方法
+
+*[Securing Confidential VMs in Public Clouds [IEEE CloudCom24]](https://a-s-m-asadujjaman.github.io/home/papers/asadujjaman2024securing.pdf)
+主要なクラウドプロバイダーによるIntel TDXサービスを分析・評価し、マルウェア注入攻撃の可能性を特定して検出するためのソリューションを設計
+
+*[Dep-TEE: Decoupled Memory Protection for Secure and Scalable Inter-enclave Communication on RISC-V [ASP-DAC 2025]](https://luhang-hpu.github.io/files/DepTEE-ASPDAC2025.pdf)
+RISC-V Penglai EnclaveのDep-TEEはメモリ保護をアドレス変換（ページテーブルへの変換）から分離する。
+ASP-DAC 2025は来年1月に日本未来科学館
+
+*[Attestation Proof of Association [ePrint 24]](https://eprint.iacr.org/2024/1444.pdf)
+ウォレットプロバイダーが発行する証明「Wallet Trust Evidence (WTE)」とEUDIウォレットの暗号化ハードウェアで使われる「Proof of Association (PoA)」に関する論文。
 
 ### 2024/11/09
 *[From Confidential Computing to Zero Trust, Come Along for the (Bumpy?) Ride [HASP24]](https://dl.acm.org/doi/pdf/10.1145/3696843.3696848)
