@@ -1,3 +1,27 @@
+### 2024/11/23
+*[ConMonitor: Lightweight Container Protection with Virtualization and VM Functions [SoCC 24]](https://dl.acm.org/doi/abs/10.1145/3698038.3698520)
+コンテナのセキュリティを保つために仮想化とVMFUNCを活用したConMonitorの提案。
+仮想化をベースとするコンテナにはKATA Conatinerが有名だけど論文にない。
+
+*[Democratizing Container Live Migration for Enhanced Future Networks - A Survey [ACM Computing Survey 24]](https://dl.acm.org/doi/pdf/10.1145/3704436)
+コンテナのライブマイグレーションのサーベイ。
+
+*[SAFE: A Scalable Homomorphic Encryption Accelerator for Vertical Federated Learning [IEEE Trans CADIC 24]](https://ieeexplore.ieee.org/abstract/document/10750502)
+スケーラブルな準同型行列ベクトル積 (HMVP) 用の HE アクセラレータである SAFE の提案。
+
+*[On the Verification of Control Flow Attestation Evidence [arXiv 24]](https://arxiv.org/pdf/2411.10855)
+Control Flow Attestation (CFA) と Data Flow Attestation (DFA)のEvidenceにからバイナリパッチを生成するSABRE: Security Analysis and Binary Repair Engine。これは面白い。
+https://github.com/AnonymousAuthors706/SABRE
+
+*[Hardware Security Attack Landscape and　Countermeasures [IEEE Standards Association 2024]](https://ieeexplore.ieee.org/abstract/document/10755998)
+ハードウェアセキュリティの攻撃と防御に関するIEEEのホワイトペーパー。
+教科書的に使えそう。
+
+*[TEEMATE: Fast and Efficient Confidential Container using Shared Enclave [arXiv 24]](https://arxiv.org/abs/2411.11423)
+Intel SGXベース機密コンテナーをTeeMate。
+SGX Enclaveを複数のプロセス間で共有するらしい。
+これは面白い。
+
 ### 2024/11/16
 *[PEARTS: Provable Execution in Real-Time Embedded Systems[IEEE SP25]](computer.org/csdl/proceedings-article/sp/2025/223600a047/21B7QzkFmY8)
 MCUでもソフトウェアの実行証明Proofs of Execution (PoX)ができるが、証明された実行がアトミックに行われる必要があるので改善。
