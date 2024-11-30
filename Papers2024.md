@@ -1,4 +1,30 @@
 ### 2024/11/23
+*[IlluminaTEE: Effective Man-At-The-End Attacks from within ARM TrustZone  [CheckMate 24, CSS併設WS]](https://dl.acm.org/doi/abs/10.1145/3689934.3690838)
+Man-At-The-End (MATE) 攻撃にTEE(TrustZone)からイントロスペクションするIlluminaTEEの提案。
+Signal メッセンジャーの暗号化キーを抽出で実証。
+面白い！
+
+*[SoK: MEV Countermeasures [DeFi ’24,CCS併設]](https://dl.acm.org/doi/pdf/10.1145/3689931.3694911)
+ブロックチェーンはトランザクションの順序を保護できず、ザクションを選択的に含めたり、除外したり、並べ替えたりすることで、大きな利益を得るMEV(Miner/Maximal Extractable Value)に対する防御。TEEが一つの対策。
+
+*[Confidential Computing with Trusted Execution Environments [The University of Texas at Dallas 2024]](https://utd-ir.tdl.org/server/api/core/bitstreams/fc701636-b9c2-4cf2-a3d6-cd1278b9c7a6/content)
+博士論文のタイトルの範囲がでかくてちょっとびっくりした。
+
+*[SECvma: Virtualization-based Linux Kernel Protection for Arm [ACSAC24]](https://shihweili.com/files/secvma-acsac2024.pdf)
+KVM-basedのConfidentail VM環境を活用してLinuxカーネルのコード整合性を保護するSECvma。
+Arm CCAは仮定していない？
+https://github.com/ae-acsac24-44/acsac24-paper240-ae
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+### 2024/11/23
 *[ConMonitor: Lightweight Container Protection with Virtualization and VM Functions [SoCC 24]](https://dl.acm.org/doi/abs/10.1145/3698038.3698520)
 コンテナのセキュリティを保つために仮想化とVMFUNCを活用したConMonitorの提案。
 仮想化をベースとするコンテナにはKATA Conatinerが有名だけど論文にない。
