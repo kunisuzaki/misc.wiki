@@ -1,4 +1,4 @@
-### 2024/11/23
+### 2024/11/30
 *[IlluminaTEE: Effective Man-At-The-End Attacks from within ARM TrustZone  [CheckMate 24, CSS併設WS]](https://dl.acm.org/doi/abs/10.1145/3689934.3690838)
 Man-At-The-End (MATE) 攻撃にTEE(TrustZone)からイントロスペクションするIlluminaTEEの提案。
 Signal メッセンジャーの暗号化キーを抽出で実証。
@@ -15,14 +15,30 @@ KVM-basedのConfidentail VM環境を活用してLinuxカーネルのコード整
 Arm CCAは仮定していない？
 https://github.com/ae-acsac24-44/acsac24-paper240-ae
 
-*[
+*[Capability-Aware Operating System Design and ZenOS [Arizona State University, 2024]](https://keep.lib.asu.edu/items/198277)
+ケーパビリティベースのZenOSの論文。
+arXivの
+[Zeno: A Scalable Capability-Based Secure Architecture [arXiv23]](https://arxiv.org/pdf/2208.09800)
+と関係ありそう。
+CHERIがライバル？
 
-*[
+*[BT2X: Multi-Leveled Binary Transparency to Protect the Software Supply Chain of Operational Technology [Workshop on CPS&IoT Security and Privacy, 2024]](https://dl.acm.org/doi/pdf/10.1145/3690134#page=48)
+盗まれた署名鍵を再利用する攻撃の検出およぼ抑止するBinary Transparency(BT)。
+Sigstoreに貢献あり。
 
-*[
+*[Physical and Software Based Fault Injection Attacks Against TEEs in Mobile Devices: A Systemisation of Knowledge [arXiv24]](https://arxiv.org/pdf/2411.14878)
+モバイルデバイスで使われるTEEに対するフォールトインジェクション攻撃のSoK論文。
+Case Studyが色々あり面白そう。
 
-*[
+*[SCRUTINIZER: Towards Secure Forensics on Compromised TrustZone [NDSS25]](https://research.polyu.edu.hk/en/publications/scrutinizer-towards-secure-forensics-on-compromised-trustzone)
+侵害された TrustZone システム向けの初の安全なフォレンジックソリューションである SCRUTINIZER。Arm CCAの最高権限ドメインを活用。
+TEE(TrustZone)の侵害を想定しているのが面白い。
 
+*[SelTZ: Fine-Grained Data Protection for Edge Neural Networks Using Selective TrustZone Execution [2024]](https://www.preprints.org/frontend/manuscript/b3bfa5966e2ffcd17bd4c13f28bb084a/download_pub)
+TrustZoneのセキュア環境内で全レイヤーを実行するのではなく、各レイヤーの中で最もセンシティブなデータのみを選択的に保護。
+
+*[Isolate and Detect the Untrusted Driver with a Virtual Box [CCS 24]](https://www.cs.nthu.edu.tw/~ychung/conference/2024-CSS.pdf)
+ソースコードがなくて信頼できないドライバーを分離して仮想化の中で実行させる「Dbox」の提案。
 
 ### 2024/11/23
 *[ConMonitor: Lightweight Container Protection with Virtualization and VM Functions [SoCC 24]](https://dl.acm.org/doi/abs/10.1145/3698038.3698520)
