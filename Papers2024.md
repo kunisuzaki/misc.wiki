@@ -1,3 +1,46 @@
+### 2024/12/07
+*[Privagic: automatic code partitioning with explicit secure typing [Middleware 24]](https://dl.acm.org/doi/abs/10.1145/3652892.3700759)
+マルチスレッドアプリケーションでIntel SGXのセキュアゾーンと非セキュアゾーン分けてくれるコンパイラPrivagicの提案。
+明示的なセキュアな型付けが原則。
+
+*[Trusted Container Extensions for Container-based Confidential Computing [arXiv 22]](https://arxiv.org/pdf/2205.05747)
+Trusted Container Extensions (TCX)を提案。2年前なのでAMD SEVベースだが、Intel TDXがArm CCAが出たらまた違ってきそう。
+
+*[Securing the Shared Kernel: Exploring Kernel Isolation and Emerging Challenges in Modern Cloud Computing [IEEE Access, 2024]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10769445)
+コンテナセキュリティのサーベイ。
+kernel isolation, container escape attacks, shared kernel vulnerabilitiesなど。
+
+*[zkStream: a Framework for Trustworthy Stream Processing [Middleware 24]](https://dl.acm.org/doi/abs/10.1145/3652892.3700763)
+ゼロ知識証明(ZKP)を活用してエッジクラウドで実行されるストリーミング実行にデータの機密性、出所、計算の整合性を保証するフレームワーク。
+ソースもあり面白そう
+https://github.com/Nokia-Bell-Labs/zkstream
+
+*[Enhancing Effective Bidirectional Isolation for Function Fusion in Serverless Architectures [Middleware 24]](https://dl.acm.org/doi/abs/10.1145/3652892.3654778)
+TEEを使ってテナントとクラウド間の双方向分離を備えたサーバーレスアーキテクチャ”Fundue”
+SGX-LKLベースのAccTEEと比較
+https://github.com/ibr-ds/AccTEE
+
+*[LightZone: Lightweight Hardware-Assisted In-Process Isolation for ARM64 [Middleware 24]](https://dl.acm.org/doi/abs/10.1145/3652892.3700786)
+ARM64プロセスを独自の仮想マシンのカーネルモードで実行する。
+LightZoneはプロセス内分離に特権メモリ分離機能を提供し安全かつ効率的
+https://github.com/hsyhhh/lightzone
+
+*[Decentralized FHE Computer [ePrint Archive, 2024]](https://eprint.iacr.org/2024/1917.pdf)
+タイトルがそそる。
+完全準同型暗号(Fully Homomorphic Encryption, FHE)を活用した分散型コンピュータのモデル
+
+*[Blindfold: Confidential Memory Management by　Untrusted Operating System [arXiv 24]](https://arxiv.org/pdf/2412.01059)
+Blindfoldはカーネルより高い特権レベルで動作するGuardianにより暗号化を必要としない機密メモリ管理のABIの提供。
+ARMv8-A/Linuxで実装。
+https://github.com/caihuali95/blindfold/
+
+*[The Forking Way: When TEEs Meet Consensus [NDSS25]](https://arxiv.org/pdf/2412.00706)
+ブロックチェーン合意形成層のフォーキング攻撃を防御するTEE (Intel SGX)
+https://cloning-tee-blockchains.github.io/
+
+*[HyperTEE: A Decoupled TEE Architecture with Secure Enclave Management [Micro 24]](https://www.computer.org/csdl/proceedings-article/micro/2024/505700a105/22nivCNbKiQ)
+HyperTEEではEnclaveは元のコンピューティングシステムから物理的に分離された専用のエンクレーブ管理サブシステム (EMS) に分離
+
 ### 2024/11/30
 *[IlluminaTEE: Effective Man-At-The-End Attacks from within ARM TrustZone  [CheckMate 24, CSS併設WS]](https://dl.acm.org/doi/abs/10.1145/3689934.3690838)
 Man-At-The-End (MATE) 攻撃にTEE(TrustZone)からイントロスペクションするIlluminaTEEの提案。
