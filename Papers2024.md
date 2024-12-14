@@ -1,4 +1,48 @@
 ### 2024/12/07
+*[Do Not Trust Power Management: A Survey on Internal Energy-based Attacks Circumventing Trusted Execution Environments Security Properties [2024]](https://hal.science/hal-04818136/)
+電源管理を使ったTEE攻撃
+VoltPillager [USENIX Sec 21], 
+CLKSCREW [USENIX Sec 17], 
+VoltJockey [CCS 19]
+
+*[CCxTrust: Confidential Computing Platform Based on TEE and TPM Collaborative Trust [arXiv24]](https://arxiv.org/pdf/2412.03842)
+CCxTrust (Confidential Computing with Trust)の提案。
+TEEとTPMからなる協調的ルートオブトラストの機密計算プラットフォーム。
+cTPM (confidentail TPM)が新しい？
+
+*[Teaching an Old Dog New Tricks: Verifiable FHE Using Commodity Hardware [arXiv24]](https://arxiv.org/pdf/2412.03550)
+TPMを使用して完全準同型暗号（FHE）スキームに検証可能性を追加する「Argos」。マイクロアーキテクチャのサイドチャネルを完全に軽減。
+MIT (Srini Devadas先生)とNVIDIAの論文。
+
+*[EAP-FIDO: A Novel EAP Method for Using FIDO2 Credentials for Network Authentication [arXiv24]](https://arxiv.org/pdf/2412.03277)
+WiFiの認証フレームワーク EAP (Extensible Authentication Protocol)にFIDOを連動させる提案EAP-FIDO。
+IETFでも議論があった。
+https://datatracker.ietf.org/doc/draft-janfred-eap-fido/
+FIDOのためのlibfido2ライブラリ
+https://github.com/Yubico/libfido2
+
+*[Parallel Byzantine fault tolerance consensus based on trusted execution environments [Peer-to-Peer Networking and Applications 2025]](http://xucheng.org.cn/pdf/2025_Wang_Parallel%20Byzantine%20fault%20tolerance%20consensus%20based%20on%20trusted%20execution%20environments.pdf)
+Intel SGXに基づく識別子生成器を利用してメッセージの単調性、一意性、順序性を確保した並列ビザンチン障害耐性プロトコル
+
+*[ポスターTrusted Execution Environments for Quantum Computers [CCS24]](https://dl.acm.org/doi/abs/10.1145/3658644.3690855)
+量子コンピュータの Trusted Execution Environment アーキテクチャの提案。
+これ画期的な気がするけど理解出ない。
+
+*[Veritas: Plaintext encoders for practical verifiable homomorphic encryption [CCS24]](https://dl.acm.org/doi/pdf/10.1145/3658644.3670282)
+既存の準同型暗号パイプラインは、悪意ある攻撃者の存在下で計算結果の正確性を保証することができない。このためのエンコード方式の提案。
+github https://github.com/ldsec/veritas
+
+*[RFC 9684 A YANG Data Model for Challenge-Response-Based Remote Attestation (CHARRA) Procedures Using Trusted Platform Modules (TPMs)](https://www.hjp.at/doc/rfc/rfc9684.pdf)
+TPMのRemote Attestationだが試せるコードが欲しい。
+
+*[RFC 9683 Remote Integrity Verification of Network Devices Containing Trusted Platform Modules](https://www.hjp.at/doc/rfc/rfc9683.pdf)
+こちらもTPMのRemote Attestationだがネットワークデバイス用の完全性検証
+
+*[A CHERI C memory model for verified temporal safety [ACM CPP '25]](https://www.research.ed.ac.uk/en/publications/a-cheri-c-memory-model-for-verified-temporal-safety)
+CHERIのメモリの安全性を体系的に検討する論文。
+CHERI 固有のポインター起源追跡(pointer provenance tracking)スキームに興味あり。
+
+### 2024/12/07
 *[Privagic: automatic code partitioning with explicit secure typing [Middleware 24]](https://dl.acm.org/doi/abs/10.1145/3652892.3700759)
 マルチスレッドアプリケーションでIntel SGXのセキュアゾーンと非セキュアゾーン分けてくれるコンパイラPrivagicの提案。
 明示的なセキュアな型付けが原則。
