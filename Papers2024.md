@@ -1,4 +1,4 @@
-### 2024/12/07
+### 2024/12/14
 *[Do Not Trust Power Management: A Survey on Internal Energy-based Attacks Circumventing Trusted Execution Environments Security Properties [2024]](https://hal.science/hal-04818136/)
 電源管理を使ったTEE攻撃
 VoltPillager [USENIX Sec 21], 
