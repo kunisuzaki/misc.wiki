@@ -1,3 +1,26 @@
+### 2024/12/21
+*[Modern Middlewares for Automated Vehicles: A Tutorial [arXiv24]](https://arxiv.org/pdf/2412.07817)
+車載ミドルウェアのチュートリアル論文。
+ ZCU (Zone Control Units)やAUTOSAR Adaptive Platform (AP)、ROS2などが出て来る。
+
+*[Multi-Platform and Vault-Free Attestation of Confidential VMs [ACM LADC '24]](https://dl.acm.org/doi/abs/10.1145/3697090.3698036)
+Intel TDXのConfidentail VMにSecure Production Identity Framework for Everyone (SPIFFE) の実装である SPIFFE Runtime Environment (SPIRE)を使ったRemote attesttionの提案
+
+*[IT-SPIRE: Improving the Resilience of the SPIFFE/SPIRE Architecture with an Intrusion-Tolerant Server[ACM LADC '24]](https://dl.acm.org/doi/full/10.1145/3697090.3697108)
+こちらもSPIFFE/SPIREの論文。
+ビザンチンフォールトトレラントに基づく侵入耐性のある SPIRE サーバーである IT-SPIRE
+
+*[Rapid Deployment of Confidential Cloud Applications with Gramine [ACSAC 24]](https://www.acsac.org/2024/program/artifacts_competition/comp-acsac24-final10.pdf)
+LinuxアプリケーションをIntel SGX上で安全に移植するためのオープンソースツールであるGramineの現状報告論文。
+
+*[ost-Quantum Algorithms on ARM Trusted Execution Environment (TEE): findings of this industrial challenge [ACM LADC '24]](https://dl.acm.org/doi/full/10.1145/3697090.3699864)
+耐量子暗号のArm Cortex-A TrustZone (OP-TEE)実装について。
+
+*[TZ-DATASHIELD: Automated Data Protection for Embedded Systems via Data-Flow-Based Compartmentalization [NDSS25]](https://chungkim.io/doc/ndss25-tzds.pdf)
+ARCortex-v8　Cortex-M TrustZoneを強化する新しいLLVMコンパイラツールTZ-DATASHIELDの論文。
+Sensitive Data Flow (SDF)のcompartmentalization。
+
+
 ### 2024/12/14
 *[Do Not Trust Power Management: A Survey on Internal Energy-based Attacks Circumventing Trusted Execution Environments Security Properties [2024]](https://hal.science/hal-04818136/)
 電源管理を使ったTEE攻撃
