@@ -1,3 +1,41 @@
+### 2024/12/28
+*[Perspective: A Principled Framework for Pliable and Secure Speculation in Operating Systems [ISCA 24]](https://ieeexplore.ieee.org/abstract/document/10609597)
+Transient Execution Attacks (過渡実行攻撃)に対するOSの対処フレームワーク。
+カーネル内の隔離実行に興味あり。
+CMU修論としても公開
+http://reports-archive.adm.cs.cmu.edu/anon/2024/CMU-CS-24-161.pdf
+
+*[CoPrIME: Complete Process Isolation Using Memory Encryption [Security, Privacy, and Applied Cryptography Engineering (SPACE 2024)]](https://link.springer.com/chapter/10.1007/978-3-031-80408-3_7)
+概要からTEEを使わないように読める。
+TEEを以外でメモリ暗号によるプロセス隔離ができれば面白いが、共有メモリなどの扱いは？
+
+*[“You do understand that people don’t trust technology?”: Explaining Trusted Execution Environments to Non-Experts [???]](https://www.andrew.cmu.edu/user/mckennak/files/tee-explainability.pdf)
+Under Reviewで、どこかに出している論文。
+TEEを知らないユーザに解説した文の評価。
+TEEが防止できる具体的な脅威を強調したものがよい。
+
+*[KernelSnitch: Side-Channel Attacks on Kernel Data Structures [NDSS25]](https://pure.tugraz.at/ws/portalfiles/portal/87336719/ndss25-kernelsnitch.pdf)
+カーネルデータ構造(ハッシュテーブルやツリー)を標的とするソフトウェアサイドチャネル攻撃である「KernelSnitch」の提案。
+可変サイズという特性から来る時間差を利用。
+Daniel Gruss先生
+
+*[The Vesper Protocol Leveraging Zero-Knowledge Proofs and SGX Enclaves in Hyperledger Fabric Smart Contracts [TU Delft, Master thesis (2024)]](https://repository.tudelft.nl/record/uuid:24932463-ea3d-449e-b04f-03e381da80f3)
+ゼロ知識証明とSGXを組み合わせたスマートコントラクト。
+
+*[Leveraging remote attestation APIs for secure image sharing in messaging apps [ePrint 24]](https://eprint.iacr.org/2024/2057.pdf)
+Snapchatの1回表示スナップのような一時的機能を回避する攻撃に対してRemote Attestationを使うEnhanced-Messageの提案。
+AndroidとiOS用
+https://github.com/sam-maverick/enhanced-messageme
+
+*[RAKIS: Secure Fast I/O Primitives Across Trust Boundaries on Intel SGX [EuroSys 25]](https://sang.fan/assets/papers/rakis_eurosys25.pdf)
+Intel SGX GramineでApplicationを変更することなく、高速 IO Linux カーネル プリミティブを安全に活用できるようにするRAKIS
+ソース
+https://github.com/sslab-gatech/RAKIS
+
+*[Portal: Fast and Secure Device Access with Arm CCA for Modern Arm Mobile System-on-Chips (SoCs) [IEEE S&P 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a013/21B7Q5c3ZHq)
+モバイルArm SoCs上でArm CCA向けに設計された安全で効率的なデバイスI/OインターフェースのPORTAL
+
+
 ### 2024/12/21
 *[Modern Middlewares for Automated Vehicles: A Tutorial [arXiv24]](https://arxiv.org/pdf/2412.07817)
 車載ミドルウェアのチュートリアル論文。
