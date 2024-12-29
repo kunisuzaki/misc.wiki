@@ -2,6 +2,10 @@
 https://github.com/kunisuzaki/misc/wiki/Papers2025
 です。
 
+2023年版は
+https://github.com/kunisuzaki/misc/wiki/Papers
+です。
+
 ### 2024/12/28
 *[Perspective: A Principled Framework for Pliable and Secure Speculation in Operating Systems [ISCA 24]](https://ieeexplore.ieee.org/abstract/document/10609597)
 Transient Execution Attacks (過渡実行攻撃)に対するOSの対処フレームワーク。
