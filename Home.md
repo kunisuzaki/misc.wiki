@@ -1,3 +1,4 @@
+### [TEE Papers2025](https://github.com/kunisuzaki/misc/wiki/Papers2025)
 ### [TEE: Trusted Execution Environment](https://github.com/kunisuzaki/misc/wiki/TEE)
 ### [TEE Conference (Academic and Community)](https://github.com/kunisuzaki/misc/wiki/TEE-conference-(Academic-and-Community))
 ### [Remote Attestation](https://github.com/kunisuzaki/misc/wiki/Remote-Attestation)
