@@ -59,7 +59,7 @@ Intel TDXのConfidentail VMにSecure Production Identity Framework for Everyone 
 *[Rapid Deployment of Confidential Cloud Applications with Gramine [ACSAC 24]](https://www.acsac.org/2024/program/artifacts_competition/comp-acsac24-final10.pdf)
 LinuxアプリケーションをIntel SGX上で安全に移植するためのオープンソースツールであるGramineの現状報告論文。
 
-*[ost-Quantum Algorithms on ARM Trusted Execution Environment (TEE): findings of this industrial challenge [ACM LADC '24]](https://dl.acm.org/doi/full/10.1145/3697090.3699864)
+*[Post-Quantum Algorithms on ARM Trusted Execution Environment (TEE): findings of this industrial challenge [ACM LADC '24]](https://dl.acm.org/doi/full/10.1145/3697090.3699864)
 耐量子暗号のArm Cortex-A TrustZone (OP-TEE)実装について。
 
 *[TZ-DATASHIELD: Automated Data Protection for Embedded Systems via Data-Flow-Based Compartmentalization [NDSS25]](https://chungkim.io/doc/ndss25-tzds.pdf)
