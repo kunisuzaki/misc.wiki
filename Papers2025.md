@@ -14,3 +14,10 @@ PQC鍵カプセル化機構(Key Encapsulation Mechanism: KEM)をOP-TEEに組み�
 https://github.com/SvTPM-impl/SvTPM
 arXivの同名論文も2019
 https://arxiv.org/pdf/1905.08493#page=3.09
+
+*[eTPM: A trusted cloud platform enclave TPM scheme based on intel SGX technology [Sensors 2018]](https://www.mdpi.com/1424-8220/18/11/3807)
+これもSGXベースのTPM論文。ここからダウンロードできる。
+https://www.researchgate.net/publication/328787871_eTPM_A_trusted_cloud_platform_enclave_TPM_scheme_based_on_intel_SGX_technology
+
+*[A Practical Intel SGX Setting for Linux Containers in the Cloud [CODASPY '19]](https://dl.acm.org/doi/abs/10.1145/3292006.3300030)
+これもSGXベースのTPM論文。名称はtpmsgx
