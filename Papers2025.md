@@ -9,4 +9,8 @@ PQC鍵カプセル化機構(Key Encapsulation Mechanism: KEM)をOP-TEEに組み�
 *[Enhancing the Availability and Security of Attestation Scheme for Multiparty-involved DLaaS: A Circular Approach [IEEE Transactions on Cloud Computing 2025]](https://ieeexplore.ieee.org/abstract/document/10816556)
 複数の検証者に基づくRemote Attestationである”CARE”を提案。Linux-IMAの不正確さに対処する
 
-
+*[SvTPM: SGX-Based Virtual Trusted Platform Modules for Cloud Computing [IEEE Transactions on Cloud Computing 2023]](https://www.computer.org/csdl/journal/cc/2023/03/10042000/1KEted58q8U)
+ソースがあるけど6年前と古い。
+https://github.com/SvTPM-impl/SvTPM
+arXivの同名論文も2019
+https://arxiv.org/pdf/1905.08493#page=3.09
