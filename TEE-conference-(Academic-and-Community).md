@@ -32,14 +32,19 @@ https://secdev.ieee.org/2023/home
 https://popl24.sigplan.org/home/prisc-2024
 
 # Community Conference
-- Confidential Computing Summit (2023/June/9)
-https://confidentialcomputingsummit.com/
 
-- FOSDEM2023 Confidential Computing devroom (2024/Feb/3,4)
-https://falder.org/fosdem24-cfp (Submission deadline: December 1st 2023)
+- FOSDEM2025 Attestation devroom (2025/Feb/1)
+https://fosdem.org/2025/schedule/track/attestation/
 
-- OC3: Open Confidential Computing Conference (2024/March/13)
-https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
+- FOSDEM2025 Confidential Computing devroom (2025/Feb/2)
+https://fosdem.org/2025/schedule/track/confidential/
+
+- OC3: Open Confidential Computing Conference (2025/March/27)
+https://www.oc3.dev/
+
+- Confidential Computing Summit (2025/June/17,18) San Franciso Marriot Marques
+https://www.confidentialcomputingsummit.com/e/ccs25
+
 
 # Past Academic Coference
 -  HOST https://www.computer.org/csdl/proceedings/1001776
@@ -108,16 +113,22 @@ https://www.oc3.dev/ (Submission deadline December 3rd, 2023)
 <br>
 
 # Past Community Coference
+* FOSDEM2025 Confidential Computing devroom 2025/Feb/2 https://fosdem.org/2025/schedule/track/confidential/
+* FOSDEM 2024 Confidential Computing devroom 2024/Feb/5 https://archive.fosdem.org/2024/schedule/track/confidential-computing/
 * FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
 * FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5 https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
 * FOSDEM 2021 Hardware-Aided Trusted Computing devroom  2021/Feb/6 https://archive.fosdem.org/2021/schedule/track/hardware_aided_trusted_computing/
 <br>
 
+* Confidential Computing Summit 2024/June/5,6 https://confidentialcomputing.io/event/confidential-computing-summit-2024/
+* Confidential Computing Summit 2023/June/9 https://confidentialcomputing.io/event/confidential-computing-summit-2023/
+
 * OPEN-SOURCE ENCLAVES WORKSHOP 2019 https://keystone-enclave.org/open-source-enclaves-workshop/
 * OPEN-SOURCE ENCLAVES WORKSHOP 2018 https://keystone-enclave.org/workshop-website-2018/
 <br>
 
-* OC3: Open Confidential Computing Conference 2023 https://www.oc3.dev/
+- OC3: Open Confidential Computing Conference (2024/March/13) https://www.youtube.com/watch?v=u1tiPWWmOJg&list=PLEhAl3D5WVvQkacQjSrdmGPdX21ruGVSN&ab_channel=EdgelessSystems
+* OC3: Open Confidential Computing Conference 2023 https://www.youtube.com/playlist?list=PLEhAl3D5WVvRm-U0mUK_Z7WLW_hbW9jdX
 * OC3: Open Confidential Computing Conference 2022 https://web.archive.org/web/20230315022047/https://2022.oc3.dev/
 * OC3: Open Confidential Computing Conference 2021 https://web.archive.org/web/20230315011855/https://2021.oc3.dev/
 
