@@ -40,7 +40,7 @@ https://github.com/TeeFilter/TeeFilter
 *[Kubernetes Pods Remote Attestation [Master Thesis, POLITECNICO DI TORINO 2024]](https://webthesis.biblio.polito.it/secure/34093/1/tesi.pdf)
 TPMをベースにKubernetes内の最小実行単位であるPodに対するアテステーション機能を提供する。
 
-*[From hardware to software: An end-to-end side-channel attack surface analysis [Ph.D Thesis, Vrije Universiteit Amsterdam 2025](https://research.vu.nl/ws/portalfiles/portal/387724786/phdthesis-alyssa-23dec-ver2+-+67693df1dda73.pdf)
+*[From hardware to software: An end-to-end side-channel attack surface analysis [Ph.D Thesis, Vrije Universiteit Amsterdam 2025]](https://research.vu.nl/ws/portalfiles/portal/387724786/phdthesis-alyssa-23dec-ver2+-+67693df1dda73.pdf)
 RIDL (Rogue In-flight Data Load)[IEEE SP 2019],CrossTalk [IEEE SP 21]の著者による博士論文
 
 ### 2025/01/04
