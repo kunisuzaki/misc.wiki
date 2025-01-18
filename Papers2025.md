@@ -2,6 +2,18 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/01/18
+*[Modern Hardware Security: A Review of Attacks and Countermeasures [arXiv25]](https://arxiv.org/pdf/2501.04394)
+ハードウェアセキュリティのサーベイ論文。
+Spectreなどのキャッシュサイドチャネル攻撃、電力サイドチャネル攻撃など攻撃ばかりでなく、信頼の根幹（Root of Trust）メカニズムも解説
+
+*[Goldilocks Isolation: High Performance VMs with Edera [arXiv25]](https://arxiv.org/pdf/2501.04580)
+Kubernetesと互換性があるType IのEdera ハイパーバイザであるEdera。
+会社HP https://edera.dev/
+日本語解説。
+コンテナーの保護にVM関連技術を応用--「Rust」ベースの新ソリューション「Edera」https://japan.zdnet.com/article/35217807/
+
+
 ### 2025/01/11
 *[Building Your Own Trusted Execution Environments Using FPGA [AsiaCCS 2024]](https://dl.acm.org/doi/pdf/10.1145/3634737.3637644)
 TEEをFPGA(Zynq-7000)で実装できる
