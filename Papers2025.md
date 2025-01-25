@@ -3,6 +3,48 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/01/18
+*[HA-CAAP: Hardware-Assisted Continuous Authentication and Attestation Protocol for IoT Based on Blockchain [IEEE Internet of Things Journal 25]](https://ieeexplore.ieee.org/document/10843712)
+PUFベースの定期的な認証メカニズムとブロックチェーンを通じてゲートウェイは接続状態を継続的に交換
+
+*[Automated Search of Instructions Vulnerable to Fault Injection Attacks in Command Authorization Checks of a TPM 2.0 Implementation [AsianHOST24]](https://ieeexplore.ieee.org/abstract/document/10838483)
+TPM 2.0仕様のリファレンス実装でフォールトによってスキップされた場合攻撃者が認証チェックをバイパスできる。
+
+*[Vulnerabilities in the TPM 2.0 reference implementation code [TROOPERS23]](https://troopers.de/troopers23/talks/swfcuf/)
+TPM 2.0のリファレンス実装には暗号化されたパラメータの処理に 2 つの脆弱性 (境界外書き込みと境界外読み取り) があり、CVE-2023-1017 と CVE-2023-1018が割り当て。
+
+*[Uncovering Security Vulnerabilities in Intel® Trust Domain Extensions [ePrint 25]](https://eprint.iacr.org/2025/079.pdf)
+Intel TDXでハイパーバイザーがコア競合(core contention)とパフォーマンスカウンターを悪用して、アイドル状態のTDとアクティブ状態のTDの活動を区別できることを示した。
+面白い。ハイパーバイザーとTDが同じコアで実行されると区別できるらしい。
+
+*[Security Assertions for Trusted Execution Environments [DATE25]](https://www.cise.ufl.edu/research/cad/Publications/date25.pdf)
+TEE特有のセキュリティプロパティの自動生成と検証のための効率的なフレームワークであるプロパティチェック(Property Checking)を提案し、Intel TDXで試用。
+
+*[zk-Database: Privacy-enabled Databases using Zero-Knowledge Proof [ACM International Conference on Blockchain Technology and Applications(ICBTA24)]](https://dl.acm.org/doi/full/10.1145/3708622.3708634)
+ゼロ知識証明 (ZKP)とブロックチェーンを活用してデータの整合性とプライバシーを保証するzk-Databaseを提案
+
+*[A performance analysis of VM-based Trusted Execution Environments for Confidential Federated Learning [arXiv25]](https://arxiv.org/pdf/2501.11558)
+連合学習をVM型TEEで実行した場合の性能解析
+
+*[ENOLA: Efficient Control-Flow Attestation for Embedded Systems [arXiv25]](https://arxiv.org/pdf/2501.11207)
+マイクロコントローラの組み込みシステムは制約により、制御フロー乗っ取り攻撃に対して脆弱のため、軽量なControl-Flow Attestationの提案。
+githubでの公開はまだ？
+https://github.com/CactiLab/ENOLA-Efficient-CFA-for-EmbeddedSystems
+
+*[SoK: Where’s the “up”?! A Comprehensive (bottom-up) Study on the Security of Arm Cortex-M Systems [USENIX WOOT 24]](https://cactilab.github.io/assets/pdf/tan2024sok.pdf)
+Arm Cortex-Mのセキュリティサーベイ論文。
+最近、Rasberry Pi Pico2を使っているので気になる。
+
+*[Characterization of GPU TEE Overheads in Distributed Data Parallel ML Training [arXiv25]](https://arxiv.org/pdf/2501.11771)
+GPU TEEを使用した分散データ並列(Distributed Data Parallel, DDP)MLトレーニングにおける性能オーバーヘッドを詳細に特性評価。
+暗号化とMAC認証通信が大きく影響する
+
+*[Trustformer: A Trusted Federated Transformer [arXiv25]](https://github.com/anonymoustrustformer/trustformer)
+Intel SGXを用いたTransformer
+
+*[Not eXactly Byzantine: Efficient and Resilient TEE-Based State Machine Replication [arXiv25]](https://arxiv.org/pdf/2501.11051)
+NxBFTは非同期プロトコルとTrusted Execution Environments の統合を通じて、効率的で耐障害性の高い状態機械レプリケーションを実現する新しいアプローチ
+
+### 2025/01/18
 *[Modern Hardware Security: A Review of Attacks and Countermeasures [arXiv25]](https://arxiv.org/pdf/2501.04394)
 ハードウェアセキュリティのサーベイ論文。
 Spectreなどのキャッシュサイドチャネル攻撃、電力サイドチャネル攻撃など攻撃ばかりでなく、信頼の根幹（Root of Trust）メカニズムも解説
