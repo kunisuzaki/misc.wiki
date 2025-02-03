@@ -14,7 +14,9 @@ NestedSGXは、AMD SEV-SNPに搭載された仮想マシン権限レベル(VMPL)
 *[Always by Your Side: Constructing Traceable Anonymous Credentials with Hardware-Binding [ePrint 25]](https://eprint.iacr.org/2025/126.pdf)
 ハードウェア結合型匿名認証(hbAC: hardware-binding anonymous credential)は追跡可能性に関してはまだ議論が進んでいないが、BBS+署名を活用して具体化
 
-*[
+*[Navigating secure storage requirements for EUDI Wallets: a review paper [EURASIP Journal on Information Security 2025]](https://jis-eurasipjournals.springeropen.com/articles/10.1186/s13635-025-00187-6)
+欧州デジタル ID ウォレット (EUDI ウォレット)のサーベイ。
+イタリアでeIDAS2 の厳格な要件に準拠しているのはわずか約 10.5% だそうだ。
 
 *[
 
