@@ -18,11 +18,16 @@ NestedSGXは、AMD SEV-SNPに搭載された仮想マシン権限レベル(VMPL)
 欧州デジタル ID ウォレット (EUDI ウォレット)のサーベイ。
 イタリアでeIDAS2 の厳格な要件に準拠しているのはわずか約 10.5% だそうだ。
 
-*[
+*[Attack analysis of an incomplete TrustZone implementation on the Raspberry Pi [Masaryk University 2024]](https://is.muni.cz/th/h2dxw/?vysl=21710;lang=en;id=239446)
+Raspberry Pi3 B+のArm TrustZoneに対するDMA Attackらしい。
 
-*[
+*[Modeling of micro-architecture for security with gem5 [Polytechnic Institute of Paris 2024]](https://theses.hal.science/tel-04913269/file/126758_FORCIOLI_2024_archivage.pdf)
+Arm TrustZoneをgem5でシミュレートする話らしい。
 
-*[
+*[Towards trustworthy TrustZone-assisted TEEs [Universidade do Minho 2024]](https://repositorium.sdum.uminho.pt/bitstream/1822/94667/1/David%20Martins%20Cerdeira.pdf)
+ReZone [USENIX Sec 22]やTrustZoneのSoCペーパー[IEEE SP 2020]の著者による博士論文。
+サーベイ論文としてまとまっている。
+Sandro Pinto先生の学生？
 
 *[
 
