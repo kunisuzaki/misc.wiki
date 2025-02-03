@@ -2,6 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/02/01
+
+*[A Container Security Survey: Exploits, Atacks, and Defenses [ACM Computing Survey 2025]](https://dl.acm.org/doi/pdf/10.1145/3715001)
+TEEによるコンテナセキュリティ技術の紹介もある。
+
+*[The Road to Trust: Building Enclaves within Confidential VMs [arXiv 24, NDSS25]](https://arxiv.org/pdf/2402.11438)
+NestedSGXは、AMD SEV-SNPに搭載された仮想マシン権限レベル(VMPL)を利用し、VM内にEnclaveを作成するらしい。これは興味深い。
+ソース https://github.com/NestedSGX/nestedsgx-ndss25-ae/
+
+*[Always by Your Side: Constructing Traceable Anonymous Credentials with Hardware-Binding [ePrint 25]](https://eprint.iacr.org/2025/126.pdf)
+ハードウェア結合型匿名認証(hbAC: hardware-binding anonymous credential)は追跡可能性に関してはまだ議論が進んでいないが、BBS+署名を活用して具体化
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 ### 2025/01/25
 *[HA-CAAP: Hardware-Assisted Continuous Authentication and Attestation Protocol for IoT Based on Blockchain [IEEE Internet of Things Journal 25]](https://ieeexplore.ieee.org/document/10843712)
 PUFベースの定期的な認証メカニズムとブロックチェーンを通じてゲートウェイは接続状態を継続的に交換
