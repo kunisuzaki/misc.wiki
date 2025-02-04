@@ -29,12 +29,11 @@ ReZone [USENIX Sec 22]やTrustZoneのSoCペーパー[IEEE SP 2020]の著者に�
 サーベイ論文としてまとまっている。
 Sandro Pinto先生の学生？
 
-*[
+*[SpecMPK: Efficient In-Process Isolation with Speculative and Secure Permission Update Instruction  [IEEE  HPCA25]](https://hzhou.wordpress.ncsu.edu/files/2025/01/SpecMPK.pdf)
+Memory Protection Keysでは権限昇格から推測的実行攻撃につながる。これを防ぐSpeculative Memory Protection Keys（SpecMPK）を提案。これは、権限変更を検証し、仮に一時的に昇格されたメモリ命令であっても、非スカッシュ状態（取消不能状態）になるまでブロックする軽量なマイクロアーキテクチャの改善。
 
-*[
-
-*[
-
+*[SoK: Unraveling the Veil of OS Kernel Fuzzing [arXiv25]](https://arxiv.org/pdf/2501.16165)
+カーネルファジングに関して、2017年から2024年にかけてのトップクラスの学術研究99件の進展を要約
 
 ### 2025/01/25
 *[HA-CAAP: Hardware-Assisted Continuous Authentication and Attestation Protocol for IoT Based on Blockchain [IEEE Internet of Things Journal 25]](https://ieeexplore.ieee.org/document/10843712)
