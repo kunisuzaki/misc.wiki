@@ -2,6 +2,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/02/08
+
+*[SP-IMPact: A Framework for Static Partitioning Interference Mitigation and Performance Analysis [arXiv 25]](https://arxiv.org/pdf/2501.16245)
+組込み時のSWAP-C(サイズ,重量,消費電力,コスト)制約に対して静的パーティショニングハイパーバイザを活用したSP-IMPactを提案。ソースコードがあるがメンテされていないようで、ターゲットデバイス(Xilinx ZCU104?)がよく分からない。静的パーティションのアイデアは面白い。Sandro Pinto先生の研究。
+https://gitlab.com/ESRGv3/sp-impact
+
+*[Breaking RSA with Overclocking-induced GPU Faults [ePrint25]](https://eprint.iacr.org/2025/145.pdf)
+オーバークロックされたGPU(Nvidia)では計算エラーが発生し、RSA実装に対する既知のフォールト攻撃を組み合わせることで、復号や署名の際にRSA秘密鍵が漏洩する。
+
+*[LWSEE: Lightweight Secured Software-Based Execution Environment [Internet of Things 25]](https://www.sciencedirect.com/science/article/pii/S2542660525000265)
+ソフトウェアによるセキュアな実行環境をRaspberry Pi 3で作った話。
+類似研究に[SofTEE [IEEE Access 20]](https://xplorestaging.ieee.org/ielx7/6287639/8948470/09131703.pdf)がある。こちらもRaspberry Pi 3で実装。　
+
+*[ROLQ-TEE: Revocable and Privacy-Preserving Optimal Location Query Based on Trusted Execution Environment [Applied Sciences 25]](https://www.mdpi.com/2076-3417/15/3/1641)
+Webクエリはサーバ負荷を減らすために端末でも行う最適ロケーションクエリ (OLQ)が重要。その際にプライバシー保護するTEEを入れる。この発想は面白い。
+
+*[A cluster of patterns for trusted computing [International Journal of Information Security 25]](https://link.springer.com/article/10.1007/s10207-024-00972-3)
+TPMセキュリティパターン調査論文。
+Rambus Hardware Toot of Trustや
+Cell Broadband Engine (Cell BE) processor
+の比較は面白い。
+PlayStationでどこまで使われていた？
+
+*[SoK: Understanding zk-SNARKs: The Gap Between Research and Practice [arXiv25]](https://arxiv.org/pdf/2502.02387)
+ゼロ知識簡潔非対話型知識証明(zk-SNARK)の本質的な複雑さによる研究者、開発者、ユーザーの間にギャップを埋める論文。2013年以降に提案された40以上のzk-SNARKを調査。
+
 ### 2025/02/01
 
 *[A Container Security Survey: Exploits, Atacks, and Defenses [ACM Computing Survey 2025]](https://dl.acm.org/doi/pdf/10.1145/3715001)
