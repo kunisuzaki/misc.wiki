@@ -8,27 +8,90 @@
 ハイパーバイザでメモリバンド幅を保証する研究。Pinto研究室。
 類似の論文に静的パーティショニングハイパーバイザ SP-IMPact[arXiv 25] https://arxiv.org/pdf/2501.16245
 
-*[EffTEE: Efficient Image Classification and Object Detection on Mobile Devices using Trusted Execution Environments [arXiv25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10870347)
+*[EffTEE: Efficient Image Classification and Object Detection on Mobile Devices using Trusted Execution Environments [25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10870347)
 IoTではARM TrustZoneで安全なDNN処理が求められるがメモリが小さい。
 動的スライシングと複合層統合・ロード戦略の提案。
 この方向は来る
 
-*[
+*[TLBlur: Compiler-Assisted Automated Hardening against Controlled Channels on Off-the-Shelf Intel SGX Platforms [USENIX Sec25]](https://vanbulck.net/files/usenix25-tlblur.pdf)
+最新の Intel SGX プロセッサに搭載された AEX-Notify ハードウェア拡張 を活用し、制御チャネル攻撃の帯域幅を最近使用されたページの匿名性セット（anonymity set）に制限する。ソースコード　https://github.com/TLBlur-SGX
+
+*[TNIC: A Trusted NIC Architecture [ASPLOS25]](https://arxiv.org/pdf/2502.05338
+TNICは、ネットワークインターフェースレベルで最小限かつ形式的に検証されたシリコン・ルート・オブ・トラスト(Root-of-Trust)を構築し、分散システムの信頼性向上を図る。
+ミュンヘン工科大学の小柴さん論文。NICにRoot of Trustを入れて信頼できる分散システムを作るTNICはソースコードある。
+https://github.com/TUM-DSE/TNIC-hw
+FPGAはUltraScale+ Integrated 100G Ethernet Subsystemを使って構築している。
+SGXとSEVとの比較も面白い。
+
+*[Secure Machine Learning Hardware: Challenges and Progress [IEEE Circuits and Systems Magazine 25]](https://ieeexplore.ieee.org/abstract/document/10876846)
+安全な機械学習のハードウェアサーベイ。
+類似論文
+Machine Learning and Hardware security: Challenges and Opportunities [ICCAD ’20]
+https://dl.acm.org/doi/pdf/10.1145/3400302.3416260
+
+*[Logical Maneuvers: Detecting and Mitigating Adversarial Hardware Faults in Space [arXiv25]](https://arxiv.org/pdf/2501.13894)
+ハードだけでなく、適応型ソフトウェア再コンパイルを使用して、影響を受けた命令を再合成し、まだ機能しているコンポーネントの命令に置き換えてタスクを実行。
+すごい！
+
+*[Trustformer: A Trusted Federated Transformer [arXiv 25]](https://arxiv.org/pdf/2501.11706)
+Intel SGXを活用して機械学習アルゴリズムTransformerを安全に処理する提案。
+問題点は
+1. 集約方法による機密情報漏洩のリスク。
+2. Transformerモデルのサイズが大きいために発生する高い通信オーバーヘッド
+
+*[A run-time framework for ensuring zero-trust state of client's machines in cloud environment [TCC25?]](https://dnjha.github.io/files/TCC_paperR1.pdf)
+クライアントのゼロトラストセキュリティを確保するフレームワークTrusted Public Cloud(TPC)の提案。
+TPCはAzureのSGXにSoftware TPMを用いる。
+
+*[Integrating Intel TDX remote attestation into the secure shell protocol [2025]](https://tufteddeer.github.io/remote-attestation-ssh-slides/TDX-remote-attestation-in-SSH.pdf)
+FOSDEM25 Confidential Computing devroomで発表されたIntel TDXでRemote AttestationしてSSHの正当性を確認する。
+コードも公開。Azure Attestationを使う
+https://github.com/tufteddeer/openssh-tdx-remote-attestation/
+
+*[LATTEO: A Framework to Support Learning Asynchronously Tempered with Trusted Execution and Obfuscation [arXiv25]](https://arxiv.org/pdf/2502.04601)
+Enclave Attestationの限界を克服するため、マルチオーソリティ属性ベース暗号(Multi-Authority Attribute-Based Encryption)を用いたアテステーション
+
+*[OBLIVIATOR: OBLIVIous Parallel Joins and other OperATORs in Shared Memory Environments [ePrint25]](https://eprint.iacr.org/2025/183.pdf)
+メモリアクセスパターンを観察できる環境でも、入出力サイズ以外のデータ情報が漏洩しない。
+SGX上で秘匿集約ツリーと秘匿展開アルゴリズムを活用。
+
+*[Automatic ISA analysis for Secure Context Switching [arXiv25]](https://arxiv.org/pdf/2502.06609)
+Context Switch時の命令の状態とセキュリティ脆弱性の検出ツール”Sailor”の提案。
+Confidential Computing(RISC-V Keystone, Komodo, Rivos’ Salus,IBM’s ACE)のコンテキストスイッチの脆弱性を確認。
+重要論文です。
+
+*[TruShare: Confidential Key-Value Store for Untrusted Environments [EDCC 25]](https://hal.science/hal-04935076/)
+分散型TEEのKVSはサイドチャネル攻撃に脆弱だが、Oblivious RAMはオーバーヘッドが大きい。
+Shamir Secret Sharing (SS)とIntel SGXを組み合わせたTruShareを提案。
+ソースコード　https://github.com/aghia98/TruShare
+
+*[SMaCk: Efficient Instruction Cache Attacks via Self-Modifying Code Conflicts [ASPLOS 25]](https://arxiv.org/pdf/2502.05429)
+自己書き換えコードが特定のx86命令が命令キャッシュラインに与える影響 を解析。
+キャッシュヒットとミスの間に発生する測定可能な時間差 を利用するキャッシュ攻撃が可能。
+ソースコード。
+https://github.com/hunie-son/SMaCk
+
+*[Phantom Trails: Practical Pre-Silicon Discovery of Transient Data Leaks [USENIX Sec 25]](https://download.vusec.net/papers/phantom-trails_sec25.pdf)
+Spectreなどのトランジェント実行攻撃を検出するファジング支援型検出モデル。RISC-V BOOMで24時間以内に既知のすべての投機的実行脆弱性を検出。
+ソースコード。https://zenodo.org/records/14726711
+
+*[Comprehensive Formal Verification of Observational Correctness for the CHERIoT-Ibex Processor [arXiv25]](https://arxiv.org/pdf/2502.04738)
+CHERIはハードウェアレベルでのメモリ保護とソフトウェアのコンパートメント化（分離）する。
+圧縮ケイパビリティ(Compressed Capabilities)の包括的な形式的検証
+
+*[OBIR-tree: An Efficient Oblivious Index for Spatial Keyword Queries on Secure Enclaves [ACM Management of Data 25]](https://dl.acm.org/doi/abs/10.1145/3709708)
+SGXを活用した空間キーワードクエリ用の新しいインデックス構造であるOBIRツリー
+
+*[TOCTOU Resilient Attestation for IoT Networks [arXiv25]](https://arxiv.org/pdf/2502.07053)
+ネットワークアテステーションではTOCTOU（Time-Of-Check-Time-Of-Use）脆弱性がある。
+この課題を解決するためにTRAIN（TOCTOU-Resilient Attestation for IoT Networks） を提案。
+UC IrvineのGene Tsudik研
+
+*[Zero-Knowledge Proof Frameworks: A Survey [arXiv25]](https://arxiv.org/pdf/2502.07063)
+一般用途向けの著名なZKPフレームワーク 25種を網羅的に調査し、それぞれの特性を比較。
+各フレームワークをSHA-256計算 および行列乗算 の2種類の実験でベンチマークし、性能評価。
 
 *[
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
 
 ### 2025/02/08
 
