@@ -2,6 +2,34 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/02/15
+
+*[H-MBR: Hypervisor-level Memory Bandwidth Reservation for Mixed Criticality Systems [arXiv 25]](https://arxiv.org/pdf/2502.02437)
+ハイパーバイザでメモリバンド幅を保証する研究。Pinto研究室。
+類似の論文に静的パーティショニングハイパーバイザ SP-IMPact[arXiv 25] https://arxiv.org/pdf/2501.16245
+
+*[EffTEE: Efficient Image Classification and Object Detection on Mobile Devices using Trusted Execution Environments [arXiv25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10870347)
+IoTではARM TrustZoneで安全なDNN処理が求められるがメモリが小さい。
+動的スライシングと複合層統合・ロード戦略の提案。
+この方向は来る
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 ### 2025/02/08
 
 *[SP-IMPact: A Framework for Static Partitioning Interference Mitigation and Performance Analysis [arXiv 25]](https://arxiv.org/pdf/2501.16245)
