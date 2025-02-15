@@ -91,7 +91,9 @@ UC IrvineのGene Tsudik研
 一般用途向けの著名なZKPフレームワーク 25種を網羅的に調査し、それぞれの特性を比較。
 各フレームワークをSHA-256計算 および行列乗算 の2種類の実験でベンチマークし、性能評価。
 
-*[
+*[NovaTEE: Private Clearing and Settlement on Trusted Execution Hardware [ePrint 25]](https://eprint.iacr.org/2025/209.pdf)
+TEEとしきい値暗号(Threshold Cryptography)を活用し、安全・プライベート・効率的な多国間決済システム NovaTEE を提案
+
 
 ### 2025/02/08
 
