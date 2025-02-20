@@ -1,19 +1,24 @@
 ### Survey paper
-* [Principles of remote attestation[International Journal of Information Security 2011]](https://link.springer.com/content/pdf/10.1007/s10207-011-0124-7.pdf)
-* [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf) Survey for hardware-based attestation, sostware-based attestation, and hybrid attestation.
-* [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf) Survey for  singular attestation and swarm Attestation.
-* [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
+* [Firmware Integrity Protection: A Survey　[arXiv23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10196361)
 * [Attestation Mechanisms for Trusted Execution Environments Demystified [arXiv22]](https://arxiv.org/pdf/2206.03780.pdf)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf) Survey for attestations of Intel SGX, Arm TrustZone, AMD SEV, RISC-V.
 * [Towards Interoperable Enclave Attestation: Learnings from Decades of Academic Work [FRUCT'22]](https://arxiv.org/pdf/2206.03780.pdf)
+* [Principles of remote attestation[International Journal of Information Security 2011]](https://link.springer.com/content/pdf/10.1007/s10207-011-0124-7.pdf)
+* [A Taxonomy and Review of Remote Attestation Schemes in Embedded Systems [arXiv21]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9565863)
+* [Remote Attestation: A Literature Review[arXiv'21]](https://arxiv.org/pdf/2105.02466.pdf) Survey for  singular attestation and swarm Attestation.
+* [A Survey of Remote Attestation in Internet of Things: Attacks, Countermeasures, and Prospects [Computers & Security21]](https://www.sciencedirect.com/science/article/pii/S0167404821003229)
+* [A Survey on Hardware Approaches for Remote Attestation in Network Infrastructures[arXiv 20]](https://arxiv.org/pdf/2005.12453.pdf) Survey for hardware-based attestation, sostware-based attestation, and hybrid attestation.
+
 
 ### Tutorial
 * [Remote Attestation ---Building trust in things you can’t see--- [Asia CCS'17]](https://asokan.org/asokan/research/AsiaCCS-Attestation_Tutorial_v7.pdf)
+* []()
 
 ### Imprtant paper
 * [Towards an Attestation Architecture for Vlockchain Networks [WWW'21]](https://arxiv.org/pdf/2005.04293.pdf) shows 2 types of attestation flows: passport flow and background flow.
 
 ### TPM (Trusted Platform Module)
+* [A Comprehensive Survey of TPM for Defense Systems[KSII Transactions on Internet and Information Systems2024]](https://itiis.org/digital-library/100960)
 * [tpm2-software community, Remote Attestation](https://tpm2-software.github.io/tpm2-tss/getting-started/2019/12/18/Remote-Attestation.html) Good explanation.
 * [TCG Trusted Attestation Protocol (TAP) Information Model for TPM Families 1.2 and 2.0 and DICE Family 1.0](https://trustedcomputinggroup.org/wp-content/uploads/TNC_TAP_Information_Model_v1.00_r0.29A_publicreview.pdf)
 * [TPM 2.0 Keys for Device Identity and Attestation](https://trustedcomputinggroup.org/wp-content/uploads/TPM-2p0-Keys-for-Device-Identity-and-Attestation_v1_r12_pub10082021.pdf) introduces IDevID(Initial Device ID)/IAK(Initial Attestation Key) and LDevID(Local Device ID)/LAK(Local Attestation Key)
