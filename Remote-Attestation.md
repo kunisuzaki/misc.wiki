@@ -1,5 +1,6 @@
 ### Survey paper
-* [Firmware Integrity Protection: A Survey　[arXiv23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10196361)
+* [Firmware Integrity Protection: A Survey [arXiv23]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10196361)
+* [CRC: Fully General Model of Confidential Remote Computing [arXiv23]](https://arxiv.org/abs/2104.03868)
 * [Attestation Mechanisms for Trusted Execution Environments Demystified [arXiv22]](https://arxiv.org/pdf/2206.03780.pdf)
 * [An Exploratory Study of Attestation Mechanisms for Trusted Execution Environments [SysTEX'22]](https://systex22.github.io/papers/systex22-final79.pdf) Survey for attestations of Intel SGX, Arm TrustZone, AMD SEV, RISC-V.
 * [Towards Interoperable Enclave Attestation: Learnings from Decades of Academic Work [FRUCT'22]](https://arxiv.org/pdf/2206.03780.pdf)
