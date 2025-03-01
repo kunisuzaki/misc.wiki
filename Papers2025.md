@@ -57,8 +57,24 @@ Arm TrustZoneのOP-TEEが対象。
 TEE Bad Partitioning Detection Tool
 https://github.com/CharlieMCY/PartitioningE-in-TEE
 
-*[
+*[Graph in the Vault: Protecting Edge GNN Inference with Trusted Execution Environment [arXiv25](https://arxiv.org/pdf/2502.15012)
+TEEを活用した安全なグラフニューラルネットワーク(GNN)。Intel SGXを用いた実装でリンク盗用攻撃(link stealing attacks[USENIX Sec21])に対してGNNの推論を保護。
 
+*[zk-DCIAExchange: SGX protected fair exchange with distributed zero knowledge proof for data confidentiality and authentication [The Computer Journal 25]](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxaf010/8037982)
+zk-STARKベースのプロトコルであるzk-DSTARK。
+SGXと組み合わせたオフチェーン検証用のzk-DCIAExchange
+
+*[THOR: A Non-Speculative Value Dependent Timing Side Channel Attack Exploiting Intel AMX [arXiv25]](https://arxiv.org/pdf/2502.17658)
+大規模行列積演算を高速に処理するIntelのAdvanced Matrix Extensions(AMX)に対する値依存型タイミングサイドチャネル脆弱性。
+AMXは第4世代Xeon(Sapphire Rapids)
+
+*[GPUArmor: A Hardware-Software Co-design for Efficient and Scalable Memory Safety on GPUs [arXiv25]](https://arxiv.org/pdf/2502.17780)
+NvidiaのGPUのメモリ安全性を向上させるGPUArmor。
+MLB (Memory Lookaside Buffer)と組み合わせて空間的・時間的メモリ違反を防止
+
+*[Formally-verified Security against Forgery of Remote Attestation using SSProve [arXiv25]](https://arxiv.org/pdf/2502.17653)
+RAのセキュリティ特性を厳密に検証するために、State-Separating Proofs (SSP)の概念を組み込んだRocq Proverを用いて初の定式化を行った。
+すごいのかすぐに判別できない。
 
 ### 2025/02/22
 
