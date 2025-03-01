@@ -78,6 +78,36 @@ RAのセキュリティ特性を厳密に検証するために、State-Separatin
 
 ### 2025/02/22
 
+*[Security and Privacy of Current and Emerging IoT Devices and Systems [Dagstuhl Seminar 24312 Report (2024)]](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue07/24312/DagRep.14.7.170/DagRep.14.7.170.pdf)
+Jul 28 – Aug 02, 2024のダグストゥールセミナーのレポート。
+Root of Trust, TEE, Attestationなど内容が濃い。
+[会議自体のHP](https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume14/issue07/24312/DagRep.14.7.170/DagRep.14.7.170.pdf)
+
+*[Recipe: Hardware-Accelerated Replication Protocols [arXiv25]](https://arxiv.org/pdf/2502.09251)
+TEE (SGX)を活用したレプリケーションプロトコル。
+従来のCrash Fault Tolerant(CFT)フェイルストップモデル前提のため、信頼できない環境には適さない所を改善。
+分散システムで一貫性、信頼性を確保
+
+*[SoK: State of the time: On Trustworthiness of Digital Clocks [arXiv25]](https://arxiv.org/pdf/2502.0983)
+時間管理とTEEの関係。
+「SGXのsgx_get_trusted_timeはOSによる遅延攻撃を受ける可能性がある」が興味深い。
+関連論文
+T3E: A Practical Solution to Trusted Time in Secure Enclaves [NSS23]
+
+*[Evaluating the Performance of the DeepSeek Model in Confidential Computing Environment [arXiv25]](https://arxiv.org/pdf/2502.11347)
+話題のDeepSeekをIntel TDXでの評価。(by University of California, Merced)
+CPUのみ、CPU-GPUハイブリッド、TEEベースの実装におけるDeepSeekの性能。
+
+*[TrustZero-open, verifiable and scalable zero-trust[arXiv25]](https://arxiv.org/pdf/[2502.10281](https://arxiv.org/pdf/2502.10281))
+ヨーロッパ向けのパスポートレベルのトラストトークンの提案。
+[PoCコード](https://github.com/AdiDumi/TrustZero)
+
+*[Authentication and Integrity of UEFI Capsule Updates[preprints2025]](https://www.preprints.org/manuscript/202502.1257/v1)
+UEFIカプセルアップデートに関する論文。
+関連論文
+Securing Firmware Updates: Addressing Security Challenges in UEFI Capsule Update Mechanisms [IJISAE 2024]
+https://ijisae.org/index.php/IJISAE/article/view/6378/5196
+
 ### 2025/02/15
 
 *[H-MBR: Hypervisor-level Memory Bandwidth Reservation for Mixed Criticality Systems [arXiv 25]](https://arxiv.org/pdf/2502.02437)
