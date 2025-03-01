@@ -24,15 +24,38 @@ https://www.usenix.org/system/files/sec21-li-mengyuan.pdf
 Cipherfixはコードあり。
 https://github.com/UzL-ITS/Cipherfix
 
-*[
+*[Secured and Privacy-Preserving GPU-Based Machine Learning Inference in Trusted Execution Environment: A Comprehensive Survey [IEEE COMSNETS 25]](https://ieeexplore.ieee.org/abstract/document/10885734)
+GPUベースの機械学習で使われるTEEのサーベイ
 
-*[
+*[MDPeek: Breaking Balanced Branches in SGX with Memory Disambiguation Unit Side Channels [ASPLOS25]](https://www.comp.nus.edu.sg/~tcarlson/pdfs/liu2025mbbbiswmdusc.pdf)
+SGX 内MDU (Memory Disambiguation Unit)による秘密依存分岐(secret-dependent branches)を標的 にした攻撃手法
+コード https://github.com/CPU-THU/MDPeek
 
-*[
+類似研究
+Leaky MDU: ARM Memory Disambiguation Unit Uncovered and Vulnerabilities Exposed [DAC23]
+https://ieeexplore.ieee.org/abstract/document/10247985
+Arm のMUD脆弱性
 
-*[
+SeMPE: Secure Multi Path Execution Architecture for Removing Conditional Branch Side Channels [DAC21]
+https://arxiv.org/pdf/2006.16345
+秘密依存分岐対策
 
-*[
+*[PortPrint: Identifying Inaccessible Code with Port Contention [uASC 25]](https://misc0110.net/files/portprint_uasc25.pdf)
+CPU内部の実行ユニット(ポート)に対するリソース競合(Port Contention)を利用したサイドチャネル攻撃。
+分離技術(TEE)だけでは命令ストリーム(Instruction Streams)の秘匿には不十分。
+面白い。類似研究　Port Contention for Fun and Profit [IEEE S&P 19]
+https://eprint.iacr.org/2018/1060.pdf
+
+*[MADEA: A Malware Detection Architecture for IoT blending Network Monitoring and Device Attestation [arXiv25]](https://arxiv.org/pdf/2502.15098)
+TA: Traffic AnalysisとRA: Remote Attestationを組み合わせたマルウェア検出。
+TAで異常な通信をリアルタイムで検出。
+RAでマルウェアの存在を確認
+
+*[DITING: A Static Analyzer for Identifying Bad Partitioning Issues in TEE Applications [arXiv25]](https://arxiv.org/pdf/2502.15281)
+TEEとREEの不適切なパーティショニングを検出するツール。
+Arm TrustZoneのOP-TEEが対象。
+TEE Bad Partitioning Detection Tool
+https://github.com/CharlieMCY/PartitioningE-in-TEE
 
 *[
 
