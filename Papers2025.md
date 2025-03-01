@@ -2,6 +2,43 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/03/01
+*[AutoTEE: Automated Migration and Protection of Programs in Trusted Execution Environments [arXiv25]](https://arxiv.org/pdf/2502.13379)
+大規模言語モデル (LLM) を使用して、JavaおよびPythonプログラムをTEEに自動的に適用させる AutoTEE。
+SGXは理解できるがSEVも？
+コード https://github.com/BlackJocker1995/autotee
+
+*[VIC: Evasive Video Game Cheating via Virtual Machine Introspection [arXiv25]](https://arxiv.org/pdf/2502.12322)
+仮想マシンを利用した新しいゲームチート”VIC: Virtual machine Introspection Cheats”
+Fortnite, Black Squad,Team Fortress に対してVICを適用
+Enclave (SGX,TDX, SEV)との比較が面白い
+
+*[CipherGuard: Compiler-aided Mitigation against Ciphertext Side-channel Attacks [arXiv25]](https://arxiv.org/pdf/2502.13401)
+TEEのメモリ暗号化では同じメモリアドレスに対して暗号文が逐次書き込まれる際に特定のパターンが現れ、サイドチャネルにより平文予測可能、と述べている。
+興味深い。
+CipherGuard [arXiv25]の類似研究。
+Cipherfix[USENIX 23]　https://www.usenix.org/system/files/usenixsecurity23-wichelmann.pdf
+CIPHERLEAKS [USENIX21]
+https://www.usenix.org/system/files/sec21-li-mengyuan.pdf
+どちらもAMD SEV-SNPの暗号メモリに対するサイドチャネル攻撃
+Cipherfixはコードあり。
+https://github.com/UzL-ITS/Cipherfix
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+### 2025/02/22
+
 ### 2025/02/15
 
 *[H-MBR: Hypervisor-level Memory Bandwidth Reservation for Mixed Criticality Systems [arXiv 25]](https://arxiv.org/pdf/2502.02437)
