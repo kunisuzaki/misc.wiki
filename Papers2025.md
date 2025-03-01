@@ -57,7 +57,7 @@ Arm TrustZoneのOP-TEEが対象。
 TEE Bad Partitioning Detection Tool
 https://github.com/CharlieMCY/PartitioningE-in-TEE
 
-*[Graph in the Vault: Protecting Edge GNN Inference with Trusted Execution Environment [arXiv25](https://arxiv.org/pdf/2502.15012)
+*[Graph in the Vault: Protecting Edge GNN Inference with Trusted Execution Environment [arXiv25]](https://arxiv.org/pdf/2502.15012)
 TEEを活用した安全なグラフニューラルネットワーク(GNN)。Intel SGXを用いた実装でリンク盗用攻撃(link stealing attacks[USENIX Sec21])に対してGNNの推論を保護。
 
 *[zk-DCIAExchange: SGX protected fair exchange with distributed zero knowledge proof for data confidentiality and authentication [The Computer Journal 25]](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxaf010/8037982)
