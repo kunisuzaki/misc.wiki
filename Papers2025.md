@@ -2,6 +2,38 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/03/08
+*[XpuTEE: A High-Performance and Practical Heterogeneous Trusted Execution Environment for GPUs [Computer Systems, 2025]](https://dl.acm.org/doi/pdf/10.1145/3719653)
+高性能な異種TEEシステム”XpuTEE”。
+CPU側の”CEnclave”とGPU側の”XEnclave”によるCPUとGPUを横断する統合TEEでCPU-GPU間暗号排除で高性能化。XpuTEEはIntel SGXv1 (i7)とNVIDIA GeForce RTX 3080で性能評価。
+
+*[Blurring Enclave Page Accesses in Spaceand Time with Compile-Time Instrumentation [uASC '25]](https://incs.ub.rub.de/index.php/uASC/article/view/12003/11878)
+中身はUSENIX Sec25に採択された
+TLBlur: Compiler-assisted automated hardening against con-trolled channels on off-the-shelf Intel SGX platforms
+のトーク
+
+*[A Tug-of-War Between Static and Dynamic Memory in Intel SGX [VLSID25]](https://ieeexplore.ieee.org/abstract/document/10900652)
+Xeon Sacalable SGXで入った動的にメモリを割り当てるEAUG命令と既存の静的に割り当てるEADD命令との比較。最適化するHarmonyの提案。
+
+*[Isolating PIM from OS Level Adversaries [uASC '25]](https://icscm.ub.rub.de/index.php/uASC/article/download/12017/11881)
+メモリ内で処理するPIM(process in memory)を信頼できるハイパーバイザーとTPMで守り、OSレベルの攻撃を防ぐ提案。
+
+*[SE-PIM: In-Memory Acceleration of Data-Intensive Confidential Computing [IEEE Transactions on Cloud Computing 23]](https://www.computer.org/csdl/journal/cc/2023/03/09906059/1H5EKqgVBJe)
+SGX内にPIM(Processing-In-Memory)を入れるSecure computation Extentesion for PIM (se-pim)。
+SGX内でPIMが守られている。
+
+PIM実装例。HBM-PIM（High Bandwidth Memory-PIM)
+SK Hynixが開発したHBM（高帯域幅メモリ）に演算機能を統合した技術。
+
+SamsungのPIM
+DRAMLPDDR5やHBM2メモリにPIM機能を追加し、AIワークロードの高速化を狙う
+
+UPMEMのProcessing-in-Memory
+DRAMにプロセッサを組み込み、CPU/GPUとの協調動作する
+
+*[Let’s Get Physical: Rethinking the Static Partitioning Hypervisor Architecture for an MMU-less Memory Model](https://d197for5662m48.cloudfront.net/documents/publicationstatus/247420/preprint_pdf/a40bb205293cf2340bc943fc12b38078.pdf)
+静的パーティショニングハイパーバイザである「Bao」 を、MMUがないArmv8-R (NXP S32Z270 SoC)向けに再設計。車載で使うことを想定。
+
 ### 2025/03/01
 *[AutoTEE: Automated Migration and Protection of Programs in Trusted Execution Environments [arXiv25]](https://arxiv.org/pdf/2502.13379)
 大規模言語モデル (LLM) を使用して、JavaおよびPythonプログラムをTEEに自動的に適用させる AutoTEE。
