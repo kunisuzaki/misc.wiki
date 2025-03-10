@@ -259,6 +259,10 @@ PlayStationでどこまで使われていた？
 *[SoK: Understanding zk-SNARKs: The Gap Between Research and Practice [arXiv25]](https://arxiv.org/pdf/2502.02387)
 ゼロ知識簡潔非対話型知識証明(zk-SNARK)の本質的な複雑さによる研究者、開発者、ユーザーの間にギャップを埋める論文。2013年以降に提案された40以上のzk-SNARKを調査。
 
+*[Navigating secure storage requirements for EUDI Wallets: a review paper [EURASIP Journal on Information Security 2025]](https://link.springer.com/content/pdf/10.1186/s13635-025-00187-6.pdf)
+欧州デジタル ID ウォレット (EUDI ウォレット)のサーベイ。
+イタリアでeIDAS2 の厳格な要件に準拠しているのはわずか約 10.5% だそうだ。
+
 ### 2025/02/01
 
 *[A Container Security Survey: Exploits, Atacks, and Defenses [ACM Computing Survey 2025]](https://dl.acm.org/doi/pdf/10.1145/3715001)
