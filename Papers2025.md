@@ -2,6 +2,48 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/03/15
+*[Approaches to Quantum Remote Memory Attestation [arXiv25]](https://arxiv.org/pdf/2503.04311)
+量子メモリは通常と異なり状態が安定しないのでハッシュによる整合性検証ができない。
+量子メモリのアテステーションの制約を述べるとともに、通常メモリ用の量子ベース認証システムを設計する。
+
+*[Towards High-performance and Trusted Cloud DBMSs [Datenbank-Spektrum 25]](https://link.springer.com/article/10.1007/s13222-025-00495-8)
+Intel SGXv2によりDBMS ワークロードが大幅に改善された。
+Remote SocketのEPC PageアクセスではUltra Path Interconnect(UPI)で転送する前データ暗号化するUPI Crypto Engine(UCE)を導入。
+
+*[Benchmarking the Second Generation of Intel SGX Hardware [ACM DaMoN22]](https://dl.acm.org/doi/pdf/10.1145/3533737.3535098)
+SGXv1とSGXv2を比較する論文。
+この論文でもSGXv2(Xeon Scalable)でのUltra Path Interconnect (UPI)とUPI Crypto Engine (UCE )の比較がある。
+
+*[SGX-PrivInfer: A Secure Collaborative System for Quantifying and Mitigating Attribute Inference Risks in Social Networks [ICISSP 2025]](https://publica.fraunhofer.de/entities/publication/7879d23e-f68f-4be8-8779-880f421e124c)
+プロバイダや法執行機関など敵対者がプラットフォームで無害な公開データを集約して相関させることを防ぐSGX-PrivInfer
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2025/03/08
 *[XpuTEE: A High-Performance and Practical Heterogeneous Trusted Execution Environment for GPUs [Computer Systems, 2025]](https://dl.acm.org/doi/pdf/10.1145/3719653)
 高性能な異種TEEシステム”XpuTEE”。
