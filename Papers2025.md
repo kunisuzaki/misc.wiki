@@ -18,19 +18,35 @@ SGXv1とSGXv2を比較する論文。
 *[SGX-PrivInfer: A Secure Collaborative System for Quantifying and Mitigating Attribute Inference Risks in Social Networks [ICISSP 2025]](https://publica.fraunhofer.de/entities/publication/7879d23e-f68f-4be8-8779-880f421e124c)
 プロバイダや法執行機関など敵対者がプラットフォームで無害な公開データを集約して相関させることを防ぐSGX-PrivInfer
 
-*[
+*[SEED: Speculative Security Metadata Updates for Low-Latency Secure Memory [ACM Trans. Arch. Code Optim 25]](https://dl.acm.org/doi/pdf/10.1145/3722111)
+TEEでも重要な技術のメモリ暗号の比較が良い。
+Bonsai Merkle Tree (BMT)
+SGX-style Integrity Tree (SIT)
 
-*[
+*[ASGARD: Protecting On-Device Deep Neural Networks with Virtualization-Based Trusted Execution Environments [NDSS 25]](https://www.ndss-symposium.org/wp-content/uploads/2025-449-paper.pdf)
+ASGARDはArmv8-A上のDNNを保護するVM型TEE。
+AMD SEV, Intel TDXではない。
+Armv8-AのVM型TEEはHafuminが有名
+https://github.com/TF-Hafnium/hafnium
 
-*[
+*[RContainer: A Secure Container Architecture through Extending ARM CCA Hardware Primitives [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-328-paper.pdf)
+制限されたOSと並行動作するmini-OS がOSとコンテナ間の制御フローを監視。Granule Protection Check で各コンテナに独立した物理アドレス空間conshimを提供。
 
-*[
+*[A Formal Approach to Multi-Layered Privileges for Enclaves [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-1301-paper.pdf)
+親エンクレーブが実行制御(Execution Control)と空間制御(Spatial Control)で子エンクレーブを管理できる親-子関係モデル。
+ネスト化で特権レイヤーで機能拡張を配置できる多層特権（MLP）。RISC-V TEE プラットフォーム「PENGLAI」 上に PALANTÍR のプロトタイプを実装。
 
-*[
+*[A Comprehensive Memory Safety Analysis of Bootloaders [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-330-paper.pdf)
+ブートローダーファジングフレームワークを設計・実装 し、9 種類のブートローダーから 39 件の脆弱性を発見
 
-*[
+*[WAVEN: WebAssembly Memory Virtualization for Enclaves [NDSS25]
+https://www.ndss-symposium.org/wp-content/uploads/2025-746-paper.pdf
+Wasmのリニアメモリモデルには、効率的なモジュール間のデータ共有機能や細粒度のメモリアクセス制御が欠如。
+Wasmモジュール間のメモリ共有とページ単位のアクセス制御を可能にするWAVEN
 
-*[
+*[WAVEN: WebAssembly Memory Virtualization for Enclaves [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-746-paper.pdf)
+Wasmのリニアメモリモデルには、効率的なモジュール間のデータ共有機能や細粒度のメモリアクセス制御が欠如。
+Wasmモジュール間のメモリ共有とページ単位のアクセス制御を可能にするWAVEN(SGX)
 
 *[
 
