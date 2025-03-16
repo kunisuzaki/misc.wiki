@@ -48,16 +48,45 @@ Wasmモジュール間のメモリ共有とページ単位のアクセス制御�
 Wasmのリニアメモリモデルには、効率的なモジュール間のデータ共有機能や細粒度のメモリアクセス制御が欠如。
 Wasmモジュール間のメモリ共有とページ単位のアクセス制御を可能にするWAVEN(SGX)
 
-*[
+*[Lixom: Protecting Encryption Keys with Execute-Only Memory [FC25]](https://cispa.de/en/research/publications/84586-lixom-protecting-encryption-keys-with-execute-only-memory)
+データとしてではなくコードとして格納するXOM: Execute-Only Memoryでアクセスを防止。
+Intel Extended Page Tables (EPT)かMemory Protection Keys (MPK) を活用。Spectreにも耐性あり。
 
-*[
+*[A blockchain-enabled secure searchable-encryption-based data transaction protocol [Blockchain 25](https://www.elspub.com/papers/j/1852246741285621760.html)
+ブロックチェーンと検索暗号を融合させた
+ secure searchable-encryption-based data transaction protocol (SDTP)
+の提案。
 
-*[
+*[GadgetMeter: Quantitatively and Accurately Gauging the Exploitability of Speculative Gadgets [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-1723-paper.pdf)
+Spectreタイプの脆弱なコードを特定するスキャナーは時間制約が厳密でないため、正確性に欠ける。
+GadgetMeter はタイミング特性に基づいて定量的に評価する。
 
-*[
+*[DUCEx: Enabling Efficient Deployment of the DUCE Data‐Sharing Model for IoT [Security and Communication Networks25]](https://onlinelibrary.wiley.com/doi/pdf/10.1155/sec/6427225)
+DUCE(Distributed Usage Control Enforcement)はブロックチェーンとTEEを活用しドメイン間でのデータ共有をする。DUCExはSGXを使って強化。
 
-*[
+*[ArmorVM: Virtual Machine Code-Obfuscation in the Arm TrustZone [Vienna University of Technology 25]](https://repositum.tuwien.at/bitstream/20.500.12708/212814/1/Hurbean%20Alexander%20-%202025%20-%20ArmorVM%20Virtual%20Machine%20Code-Obfuscation%20in%20the%20Arm...pdf)
+Arm Cortex-A TrustZoneで実行されるハイパーバイザーのArmorVM。OP-TEEがGuestOSになる。
+QEMU上に実装。
 
+
+*[Optimizing Confidential Deep Learning for Real-Time Systems [ACM Trans. Cyber-Phys. Syst. 25]](https://monowarhasan.info/papers/DeepTrust_TCPS25.pdf)
+Arm Cortex-A TrustZoneに作られたDeep Learning。
+実装はOP-TEE ＋DarkneTZ [MobiSys25] https://github.com/mofanv/darknetz
+を使っているらしい。
+
+*[Comparative Review of AWS and Azure Confidential Computing Systems [Journal of Information Systems Engineering and Management 25]](https://www.researchgate.net/profile/Shubham-Metha/publication/389658299_Comparative_Review_of_AWS_and_Azure_Confidential_Computing_Systems/links/67cb9c9b7c5b5569dcb83bc2/Comparative-Review-of-AWS-and-Azure-Confidential-Computing-Systems.pdf)
+AWS Nitro EnclavesとAzure Confidential VMs with Intel SGX Enclavesの比較レビュー。
+目を通しておこう。
+
+*[Integration of Intel SGX with Confidential Measurement Control for Enhanced Remote Attestation [techrxiv 25]]https://techrxiv.org/doi/full/10.36227/techrxiv.174119256.63803035/v1)
+Intel SGXと機密測定制御(CMC: Confidential Measurement Control)フレームワークの統合。
+CMCはFraunhoferは進めている？ https://github.com/Fraunhofer-AISEC/cmc
+
+*[Universal Remote Attestation for Cloud and Edge Platforms [ARES 2023]](https://dl.acm.org/doi/pdf/10.1145/3600160.3600171)
+Fraunhoferは進めている
+CMC Universal Remote Attestation Framework 
+の関連論文。
+異なる TEE の相互認証が目標。 https://github.com/Fraunhofer-AISEC/cmc
 
 
 ### 2025/03/08
