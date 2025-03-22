@@ -2,6 +2,31 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/03/22
+*[TLBshield: A Secure Reinforce on Translation Lookaside Buffer With Security and Performance Trade-Off to Mitigate the Speculative Attacks [IEEE Integrated Circuits and Systems, 2025]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10921682)
+XuanTie C910 (RISC-V)のSpectre-v1に対するTLB防御メカニズム
+
+*[SoK: A cloudy view on trust relationships of CVMs [arXiv25]](https://arxiv.org/pdf/2503.08256)
+サブタイトルがよい。
+How Confidential Virtual Machines are falling short in Public Cloud
+機密VMを通常クラウドに落とす方法！
+これは読もう。
+
+*[HyperHammer: Breaking Free from KVM-Enforced Isolation [ASPLOS25]](https://yuval.yarom.org/pdfs/ChenZZSYGYW25.pdf)
+Rowhammer が仮想化システムに与える影響について検討し、HyperHammer でハイパーバイザー自体を侵害
+
+*[RaceTEE: A Practical Privacy-Preserving Off-Chain Smart Contract Execution Architecture [arXiv 25]](https://arxiv.org/pdf/2503.09317)
+トランザクションの順序決定(オンチェーン)と 実行(オフチェーン)を分離し、TEE 内で機密性の確保とオーバーヘッドの最小化。
+Intel SGX と Ethereum で実装。
+
+*[AGORA: Trust Less and Open More in Verification for Confidential Computing [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-poster-44.pdf)
+Confidential Computingはコードのセキュリティ特性（例：データ漏洩なし） を保証できない。
+AGORA はCC 向けの検証プラットフォーム
+
+*[Enclaveアプリケーション実行端末を識別するTPMベース の端末認証方式 [CSEC 2025/03]](https://ipsj.ixsq.nii.ac.jp/records/2001512)
+TEEの実行端末を識別するためにTPMを使う話。
+TPMの操作するEnclaveアプリを導入し，Enclaveアプリを認証することでEnclaveアプリとTPMの紐づけを保証する
+
 ### 2025/03/15
 *[Approaches to Quantum Remote Memory Attestation [arXiv25]](https://arxiv.org/pdf/2503.04311)
 量子メモリは通常と異なり状態が安定しないのでハッシュによる整合性検証ができない。
