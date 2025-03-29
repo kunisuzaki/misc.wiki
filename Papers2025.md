@@ -2,6 +2,31 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/03/29
+*[Decentralized Data Usage Control with Confidential Data  Processing on Trusted Execution Environment and Distributed Ledger Technology [Network and System Security (NSS24)]](https://link.springer.com/chapter/10.1007/978-981-96-3531-3_7)
+SGXとHyperledger Fabricを使用したデータ処理フレームワーク(神戸大、名工大)
+
+*[Transparent Attested DNS for Confidential Computing Services [arXiv 25]
+https://arxiv.org/pdf/2503.14611
+Azureの研究者による
+attested DNS(aDNS)の提案。
+aDNSは機密サービスの認証済み実装(attested implementation)を、そのドメイン名に安全に結びつけるネームサービス。
+これは気になる。
+
+*[COoL-TEE: Client-TEE Collaboration for Resilient Distributed Search [arXiv 25]](https://arxiv.org/pdf/2503.19063)
+SGXベースの分散検索エンジン[Desearch[OSDI21]](https://github.com/SJTU-IPADS/DeSearch)
+は分散ガバナンスに有効だが情報先行攻撃(IHS: Information Head-Start Attacks)に弱い。
+
+*[Efficient Memory Side-Channel Protection for Embedding Generation in Machine Learning [HPCA25]](https://bearhw.ece.vt.edu/content/dam/bearhw_ece_vt_edu/publications/2025_HPCA_SecEmb.pdf)
+ORAM(Oblivious RAM)はサイドチャネル攻撃に強いが遅い。効率の良いDeep Hash Embedding(DHE)を改良してSGXに適用した機械学習。
+ソース https://github.com/bearhw/SecEmb_DHE
+
+*[SoK: Trusted Execution in SoC-FPGAs [arXiv25]](https://arxiv.org/pdf/2503.16612)
+FPGAベースのTEE のアプリケーションと特徴について、既存の文献を体系的分析。System-on-Chip(SoC)FPGAベースのTEE に関連する27件の主要研究のサーベイ
+
+*[Understanding and Mitigating Side and Covert Channel Vulnerabilities Introduced by RowHammer Defenses [arXiv 25]](https://arxiv.org/pdf/2503.17891)
+RowHammer対策のPRAC( Per Row Activation Counting)や RFM(refresh management)のアクセス遅延を使ったCovert Channelに対するLeakyHammerの提案
+
 ### 2025/03/22
 *[TLBshield: A Secure Reinforce on Translation Lookaside Buffer With Security and Performance Trade-Off to Mitigate the Speculative Attacks [IEEE Integrated Circuits and Systems, 2025]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10921682)
 XuanTie C910 (RISC-V)のSpectre-v1に対するTLB防御メカニズム
