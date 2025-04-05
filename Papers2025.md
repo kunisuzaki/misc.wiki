@@ -2,6 +2,66 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2025/04/05
+*[Activation Functions Considered Harmful: Recovering Neural Network Weights through Controlled Channels [arXiv25]](https://arxiv.org/pdf/2503.19142)
+SGX-Stepフレームワークを活用して命令単位のページアクセス痕跡を取得できる。
+活性化関数のメモリアクセスパターンを取得。
+
+*[SLAPP: Poisoning Prevention in Federated Learning and Differential Privacy via Stateful Proofs of Execution [IEEE Trans. Info Forensics 25]](https://ieeexplore.ieee.org/abstract/document/10942392) [arxiv版](https://arxiv.org/pdf/2404.06721)
+IoTで取集したデータの確かさを保障するためにProofs of Stateful Execution (PoSX)を提案。実現はArm Cortex-M trustzone。github https://github.com/norrathep/SLAPP
+
+*[A Hardware-Software Co-Design for Efficient Secure Containers [EuroSys25]](https://ipads.se.sjtu.edu.cn/_media/pub/members/paper.pdf)
+コデザインによるSecure Containersの提案。
+CKI(Container Kernel Isolation)はMPK: Memory Protection Keysを拡張したメモリ保護なのかな。EPYCで実装。
+ソース https://zenodo.org/records/14931956
+
+*[Achilles: Efficient TEE-Assisted BFT Consensus via Rollback Resilient Recovery [EuroSys25]](https://dl.acm.org/doi/abs/10.1145/3689031.3717457)
+Byzantine Fault Tolerant (BFT)とTEEを組み合わせたいがTEEではロールバックに問題がある。ロールバック耐性のある回復メカニズムのAchillesの提案。
+SGXで実装。
+
+*[Rakis: Secure Fast I/O Primitives Across Trust Boundaries on Intel SGX [EuroSys25]](https://dl.acm.org/doi/10.1145/3689031.3696090)
+SGXから高速 IO Linux カーネル プリミティブを安全に活用できるようにするRakis の提案。
+Graviton[OSDI 18]やHIX [ASPLOS19]が参考文献にない。
+ソース https://github.com/sslab-gatech/RAKIS
+
+*[Erebor: A Drop-In Sandbox Solution for Private Data Processing in Untrusted Confidential Virtual Machines [EuroSys25]](https://dl.acm.org/doi/10.1145/3689031.3717464)
+機密仮想マシン(CVM)のカーネル内権限分離(TDX Partitioning)を使ったSandbox機構。
+ソース https://github.com/Icegrave0391/Linux-KVM_Intel-TDX-PKS
+これは興味深い。
+
+*[A Decade in Software-Based Side and Covert Channel Attacks and Countermeasures: A Survey [IEEE Access 25]](https://ieeexplore.ieee.org/document/10942360)
+ソフトウェアベースのサイドチャネル攻撃と対処のサーベイ。SGX関連もある。
+
+*[FastIOV: Fast Startup of Passthrough Network I/O Virtualization for Secure Containers [EuroSys25]](https://dl.acm.org/doi/10.1145/3689031.3696066)
+Secure ContainersはConfidential Containersではなかった。
+Single Root I/O Virtualization (SR-IOV)の活用は興味深い。
+ソース https://github.com/AlibabaResearch/fastiov-eurosys25
+
+*[An Architecture for Shrinking the TCB of TEEs on Heterogeneous Systems [EuroSys 25 Poster]](https://2025.eurosys.org/posters/eurosys25posters-paper102.pdf)
+既存TEEは異種アーキテクチャで統一的なサポートを提供していない、は同意。
+最小限ハードによるTEE統合は面白い。
+M3[ASPLOS16]をベースらしい
+https://github.com/TUD-OS/M3
+
+*[A Novel Trusted Execution Environment for Next-Generation RISC-V MCUs [Embedded World 25]](https://crosscon.eu/sites/crosscon/files/public/content-files/2025-03/ewC2024.pdf)
+S-mode Physical Memory Protection (SPMP) for Hypervisorを適用したBA5X-HにオープンソースのBaoハイパーバイザを移植して仮想化ベースのTEEを実装。
+面白い！
+
+*[Toward Big-Data Sharing: A Unified Trusted Remote Attestation Scheme based on Blockchain [IEEE IoT Journal 25]](https://ieeexplore.ieee.org/abstract/document/10944709)
+IoT向けのブロックチェーンベースのリモートアテステーションスキーム(blockchain-based unified remote attestation scheme)の提案。
+
+*[Site Attestation: Browser-based Remote Attestation [EuroSys25]](https://dl.acm.org/doi/pdf/10.1145/3722041.3723095)
+ブラウザベースのRemote Attestation。
+NginxをAMD SEV-SNPのconfidential VMでホストしてNP-GuestでReportを作るらしい。
+https://github.com/i4/site-attestation
+
+*[Trustworthy confidential virtual machines for the masses [Middleware23]](https://dl.acm.org/doi/pdf/10.1145/3590140.3629124)
+1. 機密VMのワークロードをサービスプロバイダであっても改ざんできない形で設計・展開できる
+2. エンドユーザがその整合性を検証できる
+Revelioの提案。AMD SEV-SNPで実装。
+
+
 ### 2025/03/29
 *[Decentralized Data Usage Control with Confidential Data  Processing on Trusted Execution Environment and Distributed Ledger Technology [Network and System Security (NSS24)]](https://link.springer.com/chapter/10.1007/978-981-96-3531-3_7)
 SGXとHyperledger Fabricを使用したデータ処理フレームワーク(神戸大、名工大)
