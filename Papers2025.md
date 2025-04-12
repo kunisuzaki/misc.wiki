@@ -84,7 +84,7 @@ IoT向けのブロックチェーンベースのリモートアテステーシ�
 
 *[Site Attestation: Browser-based Remote Attestation [EuroSys25]](https://dl.acm.org/doi/pdf/10.1145/3722041.3723095)
 ブラウザベースのRemote Attestation。
-NginxをAMD SEV-SNPのconfidential VMでホストしてNP-GuestでReportを作るらしい。
+NginxをAMD SEV-SNPのconfidential VMでホストしてSNP-GuestでReportを作るらしい。
 https://github.com/i4/site-attestation
 
 *[Trustworthy confidential virtual machines for the masses [Middleware23]](https://dl.acm.org/doi/pdf/10.1145/3590140.3629124)
