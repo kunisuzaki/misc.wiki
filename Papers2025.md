@@ -3,6 +3,29 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 
+
+### 2025/04/12
+*[EnConvo: Secure End-to-End Encrypted Messaging Application [IEEE ICEARS25]](https://ieeexplore.ieee.org/abstract/document/10940216)
+①耐量子暗号(CRYSTALS-Kyber-1024)
+②ゼロ知識認証サービス(zk-SNARK)
+③TEEの鍵保護方式(Intel SGX, ARM TrustZone)
+を組み合わせたメッセージアプリEnConvo。
+ProVerifで形式検証もある
+
+*[Defeating AutoLock: From Simulation to Real-World Cache-Timing Exploits against TrustZone [ePrint 25]](https://eprint.iacr.org/2025/589.pdf)
+Arm CPUのキャッシュはAutolock[USENIX Sec17]で攻撃が難しいが、これを回避して、ARM TrustZoneに対する初のCross CoreのPrime+Probe攻撃の提案。
+
+*[FVM: Practical Feather-Weight Virtualization on Commodity Microcontrollers [IEEE Trans. on Computer 25]](http://www.runyupan.com/wp-content/uploads/2025/04/8-pan25fvm.pdf)
+Arm Cortex-Mなどで動く軽量ハイパーバイザの提案。
+ライバルは
+uVisor https://github.com/armmbed/uvisor
+f9Micro Kernel https://github.com/f9micro/f9-kernel
+など。
+
+*[SmartZone: Runtime Support for Secure and Efficient On-device Inference on ARM TrustZone [IEEE Trans. on Computers25]](https://www.computer.org/csdl/journal/tc/5555/01/10949698/25KD2srm7qo)
+ラズパイ3B+のTrustZoneでllama2 LLMなどを効率的に動かすためにCross World Thread Collaborationの提案
+https://github.com/nkicsl/SmartZone
+
 ### 2025/04/05
 *[Activation Functions Considered Harmful: Recovering Neural Network Weights through Controlled Channels [arXiv25]](https://arxiv.org/pdf/2503.19142)
 SGX-Stepフレームワークを活用して命令単位のページアクセス痕跡を取得できる。
