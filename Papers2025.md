@@ -26,6 +26,14 @@ f9Micro Kernel https://github.com/f9micro/f9-kernel
 ラズパイ3B+のTrustZoneでllama2 LLMなどを効率的に動かすためにCross World Thread Collaborationの提案
 https://github.com/nkicsl/SmartZone
 
+*[D3.1 CROSSCON Open Security Stack Documentation ‐ Draft[2025]](https://crosscon.eu/sites/crosscon/files/public/content-files/2025-03/D3.1%20CROSSCON%20Open%20Security%20Stack%20Documentation%20%E2%80%90%20Draft_v1.0.pdf)
+EU Horizonの一つであるCROSSCON (Cross‐platform Open Security Stack for Connected Device)のWhite Paper。
+TEEのサーベイ論文として読んでもよさそう。
+
+*[Secure and efficient ownership verification for deduplicated cloud computing systems [Journal of Cloud Computing 25]](https://link.springer.com/article/10.1186/s13677-025-00743-y)
+重複排除で共有が分かる問題に対してファイルの所有権証明(POW: proof of ownership)があるが効率的はないので改善。
+Google Firebaseでテスト
+
 ### 2025/04/05
 *[Activation Functions Considered Harmful: Recovering Neural Network Weights through Controlled Channels [arXiv25]](https://arxiv.org/pdf/2503.19142)
 SGX-Stepフレームワークを活用して命令単位のページアクセス痕跡を取得できる。
