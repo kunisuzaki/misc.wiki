@@ -2,6 +2,36 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/04/19
+*[TDXdown: Single-Stepping and Instruction Counting Attacks against Intel TDX [CCS24]](https://dl.acm.org/doi/pdf/10.1145/3658644.3690230)
+実行された命令数の漏洩するStumbleStepping攻撃がIntel TDXで可能であることを示した論文。
+TDX Moduleにheuristic  detectionがあるがそれもすり抜けるらしい。
+
+*[DOVE: A data-oblivious virtual environment [NDSS 21]](https://arxiv.org/pdf/2102.05195)
+データに依存して実行時間の変化するサイドチャネル攻撃がRにもある。
+影響が出ないDOT: Data-Oblivious TranscriptをSGXで実行するDOVE: Data-Oblivious Virtual Environmentの提案。
+https://github.com/dove-project
+
+*[QuanShield: Protecting against Side-Channels Attacks using Self-Destructing Enclaves [arXiv23]](https://arxiv.org/pdf/2312.11796)
+SGXは割込みによるサイドチャネル攻撃が可能。
+SGX専用のCore上に割り込みフリー環境を構築し、割り込み発生でエンクレーブを終了。
+Tickless Schedulingを利用。
+
+*[Practical Secure Aggregation by Combining Cryptography and Trusted Execution Environments [ACM  Distributed and Event-Based Systems (DEBS25)]](https://arxiv.org/pdf/2504.08325)
+完全準同型暗号(OpenFHE https://github.com/openfheorg)とTEE(SGX)をハイブリッドに活用するセキュアアグリゲーション
+
+*[Secure Attestation and Dynamic Load Balancing (SALB) for Optimized Container Management: Ensuring Integrity and Enhancing Resource Efficiency [Concurrency and Computation: Practice and Experience 25]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.70067)
+アテステーションを活用したロードバランス
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
 
 
 ### 2025/04/12
