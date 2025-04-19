@@ -23,16 +23,17 @@ Tickless Schedulingを利用。
 *[Secure Attestation and Dynamic Load Balancing (SALB) for Optimized Container Management: Ensuring Integrity and Enhancing Resource Efficiency [Concurrency and Computation: Practice and Experience 25]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.70067)
 アテステーションを活用したロードバランス
 
-*[
+*[DedupChain: A secure Blockchain-enabled Storage System with Deduplication for Zero-Trust Network [IEEE Journal on Selected Areas 25]](https://ieeexplore.ieee.org/abstract/document/10963981)
+SGXとOblivious RAM(ORAM)と組み合わせるoblivious data deduplicationを提案するらしい。
+全文が読めないので判別できない。
 
-*[
+*[Cohere+Reload: Re-enabling High-Resolution Cache Attacks on AMD SEV-SNP [DIMVA 2025]](https://ginerlukas.com/publications/papers/CohereReload.pdf)
+AMD SEV-SNPでは暗号化されたキャッシュラインと平文のキャッシュラインの整合性(oherency)のために、一方のキャッシュラインを削除する。この性質を使った攻撃。
+面白い。
 
-*[
-
-*[
-
-*[
-
+*[Enabling Security on the Edge: A CHERI Compartmentalized Network Stack [DATE25]](https://www.abastoni.eu/assets/pdf/2025_date.pdf)
+CHERIを活用したネットワークスタックのコンパートメント化。
+Arm Morello platform上のCheriBSDで実証。
 
 ### 2025/04/12
 *[EnConvo: Secure End-to-End Encrypted Messaging Application [IEEE ICEARS25]](https://ieeexplore.ieee.org/abstract/document/10940216)
