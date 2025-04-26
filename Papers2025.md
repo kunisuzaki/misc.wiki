@@ -2,6 +2,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/04/16
+*[The Pains of Hardware Security: An Assessment Model of Real-World Hardware Security Attacks [IEEE Open ICS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10966222)
+ハードウェアセキュリティのコストを関連付けて全体像を示示す論文。レギュレーションのCYBER RESILIENCE ACT (CRA)、EUROPEAN CHIPS ACT、IEC 62443、NIST HARDWARE SECURITY PROGRAM　説明あり。
+緩和戦略はサプライチェーンの透明化(demystification)
+
+*[Dissecting Performance Overheads of Confidential Computing on GPU-based Systems [IEEE ISPASS25]](https://adwaitjog.github.io/docs/pdf/dissectcc-ispass25.pdf)
+Intel TDX + Nvidia H100 の性能評価。
+unified virtual memory (UVM)を使うと性能劣化がある。
+カーネル融合(kernel fusion)、量子化(quantization)で最適化
+
+*[Enforcing RISC-V TEE Security Against Cache Timing Attacks [International Workshops on Cryptographic architectures embedded in logic devices 2025]](https://hal.science/hal-05041492/)
+残念だがアブストラクトしかない。
+RISC-V TEEは何を想定しているのだろう？
+
+*[Towards Fuzzing Zero-Knowledge Proof Circuits [arXiv25]](https://arxiv.org/pdf/2504.14881)
+ゼロ知識証明の回路に対するFuzzingは面白そう。
+ケーススタディで10件の新たなバグを発見！
+参考にあるツールも興味深い。
+zkbugs
+https://github.com/zksecurity/zkbugs
+zk-regex
+https://github.com/zkemail/zk-regex/
+
 ### 2025/04/19
 *[TDXdown: Single-Stepping and Instruction Counting Attacks against Intel TDX [CCS24]](https://dl.acm.org/doi/pdf/10.1145/3658644.3690230)
 実行された命令数の漏洩するStumbleStepping攻撃がIntel TDXで可能であることを示した論文。
