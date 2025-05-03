@@ -2,7 +2,74 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/04/16
+### 2025/05/02
+*[Half Spectre, Full Exploit: Hardening Rowhammer Attacks with Half-Spectre Gadgets [IEEE SP 25]](https://download.vusec.net/papers/halfspectre_sp25.pdf)
+Spectre+RowHammerの攻撃
+Half-Spectreガジェットを用いてPRELOAD+TIMEを構築し、キャッシュラインの粒度で被害者の物理メモリアクティビティを監視するProbleHammer
+
+*[Confidential Serverless Computing [arXiv25]](https://arxiv.org/pdf/2504.21518)
+サーバーレスコンピューティングと機密コンピューティングの融合。
+Confidential VM内にLibOSを入れたnested confidential executionを提供。AMD SEV-SNPで実装。システム名は"Hacher"
+これは面白い。
+
+*[Securing Nested Attestation of Confidential Serverless Computing without Intra-Enclave Isolation [ePrint 2025]](https://eprint.iacr.org/2025/727.pdf)
+Acomanyの百瀬さんと櫻井さん論文
+Serverless Computingとconfidential Computingの融合用のNested Attestationの提案。
+SGXでtpm-encalveが面白い
+
+*[Trusted Compute Units: A Framework for Chained Verifiable Computations [arXiv 25]](https://arxiv.org/pdf/2504.15717)
+ブロックチェーンにおける信頼性と機密性を両立するTCU: rusted Compute Unitsの提案。
+TEEやzkVM(ゼロ知識仮想マシン)を活用。
+TEEにはAWS Nitro Enclave
+https://github.com/ferjcast/TCU
+
+*[Guillotine: Hypervisors for Isolating Malicious AIs [ACM HotOS 25]](https://arxiv.org/pdf/2504.15499)
+TEEではないが、隔離ハイパーバイザアーキテクチャに関する論文。
+Microarchitectural Hypervisor,
+Software Hypervisor,
+Physical Hypervisor,
+Policy Hypervisor
+の分類が興味深い。
+
+*[TrustChain: A privacy protection smart contract model with Trusted Execution Environment [Blockchain: Research and Applications 25]](https://www.sciencedirect.com/science/article/pii/S2096720925000235)
+TEEに基づく高性能スマートコントラクトモデル TrustChainの提案。
+Arm TrustZone上の実装。
+
+*[Standard-Based Remote Attestation [POLITECNICO DI TORINO 2025]](https://webthesis.biblio.polito.it/secure/35312/1/tesi.pdf)
+ざっと見たところサーベイに使えそう。
+
+*[Quantum-safe Remote Attestation [POLITECNICO DI TORINO 2025]](https://webthesis.biblio.polito.it/secure/35304/1/tesi.pdf)
+TPMのRemote Attestationの耐量子計算対策の論文。
+Keylimeの解説もある。
+
+*[Adaptive and Efficient Dynamic Memory Managementfor Hardware Enclaves [arXiv25]](https://arxiv.org/pdf/2504.16251)
+Intel SGXv2 の EDMM (Enclave Dynamic Memory 
+Management) に関する技術文。
+SGXv2で実行時にメモリやスレッド数を増減できる仕組みの解説。Enclaveの起動時間を28%〜93%削減。
+
+*[Principled Symbolic Validation of Enclaves on Low-End Microcontrollers [SysTex 25]](https://vanbulck.net/files/systex25-pandora-sancus.pdf)
+PandoraというIntel SGX向けに開発されたシンボリック実行ベースの自動検証ツールを、Sancusという研究用TEE（16ビットのMSP430）に移植
+https://github.com/pandora-tee/
+
+*[Towards Efficient and Practical Multi-party Computation under Inconsistent Trust in TEEs [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600c662/26hiV3fqtzi)
+異種のTEEを活用して効率的＆汎用的なMPC( multi-party computation)プロトコルSwiftAgg+を提案。
+
+*[IncognitOS: A Practical Unikernel Design for Full-System Obfuscation in Confidential Virtual Machines [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600d860/26hiVMUi1MI)
+Confidential VMをサイドチャネル攻撃から保護するために難読化実行エンジンをいれたUnikernelであるIncognitOSの提案
+https://github.com/sslab-skku/incognitos
+
+*[Identifying Incoherent Search Sessions: Search Click Fraud Remediation Under Real-World Constraints [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a093/26hiTuB0GBi)
+TEEが侵害された際、安全な状態に復帰するPost-Compromise Security(PCS)が求められるがプライバシーが問題。Unlinkabilityを提供するTokenWeaver
+
+*[Wait a Cycle: Eroding Cryptographic Trust in Low-End TEEs via Timing Side Channels [SysTex 25]](https://vanbulck.net/files/systex25-wait.pdf)
+ローエンドデバイスのTEEの脆弱性調査。
+SancusなどのオープンソースTEEが対象でタイミングサイドチャネルのために一貫した定数時間(constant time)処理保証が必要。
+
+*[Lightweight Hypervisor Verification: Putting the Hardware Burger on a Diet [HostOS 25]](https://charlycst.github.io/papers/lightweight-hypervisor-verif.pdf)
+非専門家でも扱える軽量形式手法（lightweight formal methods）を用いてハイパーバイザを検証することを提案。
+是非とも。
+
+### 2025/04/26
 *[The Pains of Hardware Security: An Assessment Model of Real-World Hardware Security Attacks [IEEE Open ICS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10966222)
 ハードウェアセキュリティのコストを関連付けて全体像を示示す論文。レギュレーションのCYBER RESILIENCE ACT (CRA)、EUROPEAN CHIPS ACT、IEC 62443、NIST HARDWARE SECURITY PROGRAM　説明あり。
 緩和戦略はサプライチェーンの透明化(demystification)
