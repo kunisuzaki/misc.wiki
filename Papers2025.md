@@ -69,6 +69,10 @@ SancusなどのオープンソースTEEが対象でタイミングサイドチ�
 非専門家でも扱える軽量形式手法（lightweight formal methods）を用いてハイパーバイザを検証することを提案。
 是非とも。
 
+*[BadRAM: Practical Memory Aliasing Attacks on Trusted Execution Environments [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a104/22K50zzAVNe)
+TEEの物理アクセスに対するアドレスエイリアス攻撃。
+Oour findings dismantle security guarantees in the SEV-SNP ecosystem とあるのが怖い。
+
 ### 2025/04/26
 *[The Pains of Hardware Security: An Assessment Model of Real-World Hardware Security Attacks [IEEE Open ICS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10966222)
 ハードウェアセキュリティのコストを関連付けて全体像を示示す論文。レギュレーションのCYBER RESILIENCE ACT (CRA)、EUROPEAN CHIPS ACT、IEC 62443、NIST HARDWARE SECURITY PROGRAM　説明あり。
