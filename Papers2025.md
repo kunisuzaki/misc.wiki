@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/05/02
+### 2025/05/03
 *[Half Spectre, Full Exploit: Hardening Rowhammer Attacks with Half-Spectre Gadgets [IEEE SP 25]](https://download.vusec.net/papers/halfspectre_sp25.pdf)
 Spectre+RowHammerの攻撃
 Half-Spectreガジェットを用いてPRELOAD+TIMEを構築し、キャッシュラインの粒度で被害者の物理メモリアクティビティを監視するProbleHammer
@@ -72,6 +72,14 @@ SancusなどのオープンソースTEEが対象でタイミングサイドチ�
 *[BadRAM: Practical Memory Aliasing Attacks on Trusted Execution Environments [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a104/22K50zzAVNe)
 TEEの物理アクセスに対するアドレスエイリアス攻撃。
 Oour findings dismantle security guarantees in the SEV-SNP ecosystem とあるのが怖い。
+
+*[SoK: Integrity, Attestation, and Auditing of Program Execution [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a077/21B7RkMetUI)
+制御フロー整合性(CFI: Control Flow Integrity)と制御フローアテステーション(CFA: Control Flow Attestatoin)のメカニズムを体系的に考察し、両者の相違点と関連性を検証
+
+*[SoK: Software Compartmentalization [IEEE SP 25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a075/21B7Rj8C5lC)
+小さなコンポーネントに分解することは攻撃の影響を最小限に抑えることができるが普及していない。
+①区画化は全体的に解決する必要があること、②区画化ポリシーの定義を簡素化すること、が必要であることを提言
+
 
 ### 2025/04/26
 *[The Pains of Hardware Security: An Assessment Model of Real-World Hardware Security Attacks [IEEE Open ICS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10966222)
