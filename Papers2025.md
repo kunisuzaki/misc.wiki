@@ -2,6 +2,66 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/05/10
+*[Wait a Cycle: Eroding Cryptographic Trust in Low-End TEEs via Timing Side Channels [SysTex25]](https://vanbulck.net/files/systex25-wait.pdf)
+オープンソースTEE(Sancus, VRASED)におけるタイミングサイドチャネルを体系的に検証。
+C/C++標準ライブラリが定数時間で動作しないなど。
+github公開
+https://github.com/dnet-tee/wait-a-cycle
+
+*[Enhancing Property-Based Token Attestation With Homomorphic Encryption (PTA-HE) for Secure Mobile Computing [IEEE Acess 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10981763)
+準同型暗号を統合したプロパティベーストークンアテステーション。
+Pythonのコードがある
+https://github.com/thinhle269/PTA_HE_Python_Scyther
+
+*[Secure Caches for Compartmentalized Software [USENIX Sec 25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-225-arikan.pdf)
+ソフトウェアコンポーネント間を論理的な分離するCompartmentalizationでもサイドチャネル攻撃が可能なためSCC(Side-Channel Compartmentalization)で検証
+Artifact
+https://zenodo.org/records/14736160
+
+*[Flexway O-Sort: Enclave-Friendly and Optimal Oblivious Sorting [USENIX Sec25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-486-gu-tianyao.pdf)
+Intel SGX のようなハードウェアエンクレーブへの実装に適しているオブリビアスソートアルゴリズムflexway o-sortを提案。
+Artifact
+https://zenodo.org/records/14629454
+
+*[Phantom: Privacy-Preserving Deep Neural Network Model Obfuscation in Heterogeneous TEE and GPU System [USENIX Sec25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-1136-bai.pdf)
+異種TEEとGPUを活用するディープニューラルネットワーク(DNN)モデルを難読化し、プライバシー保護する。
+SGXv2+NVIDIA A600とSGXv1+GTX 1080Tで評価。
+
+*[Serverless Functions Made Confidential and Efficient with Split Containers [USENIX Sec25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-121-shi-jiacheng.pdf)
+現在のConfidential VMとサーバーレス関数の要件との間にミスマッチある。スプリットコンテナ(split container)を提案。Haibo Chen先生
+Artifact https://figshare.com/articles/software/CoFunc_Artifacts/28234346?file=53238575
+
+*[CoVault: Secure, Scalable Analytics of Personal Data [USENIX Sec25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-657-de-viti.pdf)
+MPC(multi-party computation)+TEEを使ったパーソナルデータの分析。
+Artifact
+https://zenodo.org/records/14736568
+
+*[V-ORAM: A Versatile and Adaptive ORAM Framework with Service Transformation for Dynamic Workloads [USENIX Sec25]](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-425-zhang-bo.pdf)
+V-ORAMと呼ばれる異なるORAM(Oblivious RAM)サービス間を安全に切り替える汎用的なORAMフレームワークを提案
+artifact
+https://github.com/BoZhangCS/V-ORAM
+
+*[Attestable builds: compiling verifiable binaries on untrusted systems using trusted execution environments [arXiv25]](https://arxiv.org/pdf/2505.02521)
+ソフトウェア成果物におけるソースコードとバイナリの対応関係を強力に保証するattestable builds
+https://github.com/lambdapioneer/attestable-builds
+
+*[CONFBENCH: A Tool for Easy Evaluation of Confidential Virtual Machines [DSN 25]](https://www.diag.uniroma1.it/~delia/papers/dsn25.pdf)
+機密仮想マシンの性能評価を容易に行うためのツールCONFBENCHの提案。
+TDX, SEV, CCA (Emulation)で比較。Attestationの比較が興味深い。
+Artifact 
+https://zenodo.org/records/14277979
+
+*[Proving Attributes about Confidential Compute Services with Validation and Endorsement Services [SysTex25]](https://masomel.github.io/static/pubs/systex25-ves.pdf)
+ワークロード属性や属性を満たすサービスの検索を可能にするValidation and Endorsement Services(VES)提案
+
+*[Rollbaccine: Herd Immunity against Storage Rollback Attacks in TEEs [arXiv25]](https://arxiv.org/pdf/2505.04014)
+VM型TEEではDisk Replay攻撃に脆弱であるため、ロールバック耐性を提供するDeviceMapper使うRollbaccineを提案。
+VM型TEEでディスクイメージの攻撃は面白い。
+
+*[IoTCloak: Practical Integrity Checks of Machine Learning Inference Code and Models on Tiny IoT Devices [Sensors S&P '25]](https://dl.acm.org/doi/abs/10.1145/3722566.3727630)
+Arm Cortex-Mのcryptographic　accelerators,TrustZone,debug watchpointsを活用してML推論コードやモデルの整合性を確保するIoTCloak
+
 ### 2025/05/03
 *[Half Spectre, Full Exploit: Hardening Rowhammer Attacks with Half-Spectre Gadgets [IEEE SP 25]](https://download.vusec.net/papers/halfspectre_sp25.pdf)
 Spectre+RowHammerの攻撃
