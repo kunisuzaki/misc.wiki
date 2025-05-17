@@ -15,18 +15,18 @@ IBMのInagakiさん
 *[Future-proofing Trusted Execution Environments Against the Emerging Threats of Speculative Execution [University of Michigan 2025]](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/197224/stephvs_1.pdf)
 Micro-architectural Data Sampling (MDS) 攻撃に対するSGX対策
 
-*[
+*[TEE Time at P4—Performance Analysis of Trusted Execution Environments for Packet Processing [IEEE Netsoft 2025]](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/2025-simon-netsoft.pdf)
+タイトルが面白い。
+Intel SGXおよびAMD SEV-SNPの性能をDPDKおよびP4言語を用いたパケット処理の文脈で分析
+https://github.com/manuel-simon/netsoft25-results
 
-*[
+*[Large-Scale Private Computation for Real-World Applications via Trusted Hardware and Obliviousness [IEEE ICDE25]](https://www.computer.org/csdl/proceedings-article/icde/2025/360300e483/26FZCEGYkgg)
+オブリビアス プリミティブ(Oblivious primitives)のサーベイチュートリアル。
+GoogleのPrivacy Sandbox,FLEDGE,Titan,Asyloなども。
 
-*[
-
-*[
-
-*[
-
-
-
+*[Integrating OpenTitan as a Security Controller for Cryptographic Tasks in RISC-V SoCs [ITASEC & SERICS 2025]](https://ceur-ws.org/Vol-3962/paper68.pdf)
+OpenTitanはRoot-of-Trustして最高だが回路面積が大きい。暗号処理をOpenTitanにオフロードする安全なソフトウェアスタックTitanSSLの提案。
+面白い！
 
 ### 2025/05/10
 *[Wait a Cycle: Eroding Cryptographic Trust in Low-End TEEs via Timing Side Channels [SysTex25]](https://vanbulck.net/files/systex25-wait.pdf)
