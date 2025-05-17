@@ -2,6 +2,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2025/05/17
+*[Remote Attestation for High Assurance ATM Communications Through Commercial Networks [IEEE ICNS 25]](https://ieeexplore.ieee.org/abstract/document/10976850)
+Air Traffic Management (ATM)を強化するためのRemote Attestation
+
+*[A Secure Tekton Task by using Confidential Containers [cdCon 2025]](https://research.ibm.com/publications/a-secure-tekton-task-by-using-confidential-containers)
+Open Source Summit North America 2025 のプログラムにも載っている。
+https://ossna2025.sched.com/event/1zfgK/a-secure-tekton-task-by-using-confidential-containers-tatsushi-inagaki-ibm
+IBMのInagakiさん
+
+*[Future-proofing Trusted Execution Environments Against the Emerging Threats of Speculative Execution [University of Michigan 2025]](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/197224/stephvs_1.pdf)
+Micro-architectural Data Sampling (MDS) 攻撃に対するSGX対策
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+
 ### 2025/05/10
 *[Wait a Cycle: Eroding Cryptographic Trust in Low-End TEEs via Timing Side Channels [SysTex25]](https://vanbulck.net/files/systex25-wait.pdf)
 オープンソースTEE(Sancus, VRASED)におけるタイミングサイドチャネルを体系的に検証。
