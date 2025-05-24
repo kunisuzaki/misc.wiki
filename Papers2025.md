@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/05/17
+### 2025/05/24
 *[Symbolically executing emulators [2025]](https://cr.yp.to/papers/symexemu-20250505.pdf)
 Daniel J. Bernstein先生の論文。
 シンボリック実行が別の命令セットでも対応可能であるという論文。
