@@ -2,6 +2,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/05/17
+*[Symbolically executing emulators [2025]](https://cr.yp.to/papers/symexemu-20250505.pdf)
+Daniel J. Bernstein先生の論文。
+シンボリック実行が別の命令セットでも対応可能であるという論文。
+
+*[Future-proofing Trusted Execution Environments Against the Emerging Threats of Speculative Execution [the University of Michigan 2025]](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/197224/stephvs_1.pdf)
+RIDL [IEEE SP 19]やSok:Sgx. fail[IEEE SP 24]のStephan van Schaik氏の博士論文
+
+*[Secure Bitcoin Hardware Wallet Design, Implementation, and Security Analysis [IEEE  Emerging Smart Computing and Informatics (ESCI25)]](https://ieeexplore.ieee.org/abstract/document/10988246)
+安全なオープンソースのビットコインハードウェアウォレットを紹介。Raspberry Pi Zeroを使用したエアギャップ設計を活用。
+
+*[SAFE-SiP: Secure Authentication Framework for System-in-Package Using Multi-party Computation [arXiv 25]](https://arxiv.org/pdf/2505.09002)
+複数ベンダーによるチップレットの製造はセキュリティ上の懸念あり。MPC:Multi-party Computationを活用して機密情報を開示せずにゼロトラストな認証
+
+*[One For All: Formally Verifying Protocols which use Aggregate Signatures (extended version) [arXiv25]](https://www.arxiv.org/abs/2505.10316)
+TamarinやProVerifなどの形式検証ツールをBLS集約署名プロトコルに適用
+
+*[InferONNX: Practical and Privacy-preserving Machine Learning Inference using Trusted Execution Environments [DIMVA25]](https://www.csd.uoc.gr/~gvasil/papers/inferonnx_dimva2025.pdf)
+InferONNX はメモリ制約のあるIntel SGX 内で動作する軽量な機械学習推論サービス
+
+*[ACE: Confidential Computing for Embedded RISC-V Systems [arXiv25]](https://arxiv.org/pdf/2505.12995)
+組み込み向けRISC-Vシステムを対象とした機密コンピューティングACE: Assured Confidential Execution
+IBMのgithub
+https://github.com/IBM/ACE-RISCV
+これは面白そう。
+
 
 ### 2025/05/17
 *[Remote Attestation for High Assurance ATM Communications Through Commercial Networks [IEEE ICNS 25]](https://ieeexplore.ieee.org/abstract/document/10976850)
