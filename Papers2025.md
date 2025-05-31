@@ -11,23 +11,44 @@ CVEの緩和策に伴うエネルギーコストを体系的に分析した結�
 LinuxカーネルにIntel RAPLを用いてエネルギーおよびパフォーマンスの変化をベンチマーク。
 Daniel Gruss先生
 
-*[
+*[Lightweight and Persistent Remote Attestation: Leveraging a Continuous Chain of Trust in Software Integrity Measurements [ICT Systems Security and Privacy Protection(IFIP SEC 2025)]](https://link.springer.com/chapter/10.1007/978-3-031-92882-6_17)
+再起動後も信頼チェーンを維持することを提案。
+興味深いがどうやるの？
 
-*[
+*[Provable Execution in Real-Time Embedded Systems [arXiv25]](https://arxiv.org/pdf/2505.13842)
+信頼できないMCU上でもソフトウェアの実行を証明(PoX: Proof of Execution)できる、低コストなアーキテクチャが開発。
+embedded Remote Attestationの拡張らしい。
 
-*[
+*[TPM2. 0-Supported Runtime Customizable TEE on FPGA-SoC with User-Controllable vTPM [arXiv25]](https://arxiv.org/pdf/2505.12256)
+FPGA-SoCにvTPMをいれて知的財産(IP)を守る話。
+TRCTEE（TPM-Compatible Runtime Customizable TEE）をXilinx Zynq UltraScale+ MPSoCで実装。
 
-*[
+*[Prism: To Fortify Widget Based User-App Data Exchanges Using Android Virtualization Framework [AsiaCCS25]](http://www.mysmu.edu/faculty/xhding/publications/prism.pdf)
+セキュアUI方式にArm TrsutZoneを使わず、Android Virtualization Frameworkを使ったUIハードニング技術のPrism。
 
-*[
+*[Performance of Confidential Computing GPUs [arXiv25]](https://arxiv.org/pdf/2505.16501)
+Confidential Computing対応GPU(Nvidia H100)上で複数の大規模言語モデル（LLM）を実行する際のレイテンシ、スループット、その他のメトリクスを評価。
 
-*[
+*[Umbra: An Efficient Framework for Trusted Execution on Modern TrustZone-Enabled Microcontrollers [DATE 25]](https://ieeexplore.ieee.org/abstract/document/10992825)
+頼できない組み込みOSと統合できるRustベースのフレームワークUmbraの提案。2 Page。
 
-*[
+*[Verifiability for privacy-preserving computing on distributed data — a survey [ International Journal of Information Security 25]](https://link.springer.com/article/10.1007/s10207-025-01047-7)
+Privacy-preserving computation (PPC)のためにHE, TEE, MPC, ZKPs, Differential Privacyなど手法を比較した論文。
 
-*[
+*[Fast and Efficient Secure L1 Caches for SMT [ARES 25]](https://www.jonasjuffinger.com/papers/smtcache.pdf)
+L1キャッシュスライスをSMTスレッドごとに個別に持たせる設計により、セキュリティドメイン間のデータ隔離を実現するSMTCache。
+Daniel Gruss先生
 
+*[TZRT-RPC: A Hybrid Multi-OS Real-Time [ Applied Computational Intelligence, Informatics and Big Data  25]](https://link.springer.com/chapter/10.1007/978-3-031-91853-7_12)
+TrustZoneに基づく効率的なハイブリッドマルチシステム通信フレームワークであるTZRT-RPC
 
+*[Certified Compilers à la Carte [PLDI25]](https://cs.uwaterloo.ca/~yizhou/papers/rocqet-pldi2025.pdf)
+認証付きコンパイラ(Certified Compiler)
+これまでモノリシックだった認証付き開発（例：CompCert）の構成をモジュール化・再利用可能な形に再構成にするRocqet
+
+*[TEE is not a Healer: Rollback-Resistant Reliable Storage [arXiv25]](https://arxiv.org/pdf/2505.18648)
+TEEはプログラムの実行中に限られるため、電源が切られた後に過去の状態に巻き戻される「ロールバック攻撃」に対しては無力。
+Monotonic Countersを想定しない理論研究のようだ。
 
 ### 2025/05/24
 *[Symbolically executing emulators [2025]](https://cr.yp.to/papers/symexemu-20250505.pdf)
