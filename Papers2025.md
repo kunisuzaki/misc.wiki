@@ -2,6 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/05/31
+*[TAPShield: Securing Trigger-Action Platforms against Strong Attackers [IEEE Euro SP 25]](https://people.kth.se/~musard/research/pubs/eurosp25.pdf)
+オートメーションアプリはIFTTTのようなクラウドベースのTrigger-Action Program (TAP)で実行されるが、信頼できないTAPが入り込む。Intel SGXを用いたTAPShieldを提案。
+
+*[Systematic Analysis of Kernel Security Performance and Energy Costs [AsiaCCS 25]](https://fabianrauscher.com/papers/powerkernel.pdf)
+CVEの緩和策に伴うエネルギーコストを体系的に分析した結果を報告。
+LinuxカーネルにIntel RAPLを用いてエネルギーおよびパフォーマンスの変化をベンチマーク。
+Daniel Gruss先生
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2025/05/24
 *[Symbolically executing emulators [2025]](https://cr.yp.to/papers/symexemu-20250505.pdf)
 Daniel J. Bernstein先生の論文。
@@ -27,6 +54,22 @@ InferONNX はメモリ制約のあるIntel SGX 内で動作する軽量な機械
 IBMのgithub
 https://github.com/IBM/ACE-RISCV
 これは面白そう。
+
+*[TPM2. 0-Supported Runtime Customizable TEE on FPGA-SoC with User-Controllable vTPM [arXiv25]](arxiv.org/pdf/2505.12256)
+SoC TEE の広範な展開を促進するためにTPM 2.0 互換のランタイムカスタマイズ可能な TEE を構築する
+
+*[Fully Randomized Pointers [ACM International Symposium on Memory Management(ISMM 25)]](https://www.comp.nus.edu.sg/~tcarlson/pdfs/phaye2025frp.pdf)
+既存のバイナリソフトウェアとの互換性を保つFully Randomized Pointers (FRP)
+[github.com/GJDuck/BlueFat](https://t.co/qZ1DtyXknI)
+のMotivation説明が分かりやすい。
+追加の間接層を用いて実装
+
+*[Application Integrity Verification in Confidential Computing Scenario [???]](https://iris.polito.it/handle/11583/3000311)
+Enarxは自身のコンポーネントの認証を保証するがTEE内のアプリのRemote Attestationはない。これを補完するTrust Monitorの提案。
+trust monitorの解説論文 https://webthesis.biblio.polito.it/31077/1/tesi.pdf#page=42.11
+
+*[Securing IoT Devices: an Overview [???]](https://iris.polito.it/handle/11583/3000310)
+CBOR X.509 certificatesの有用性の論文。
 
 
 ### 2025/05/17
@@ -883,3 +926,4 @@ https://www.researchgate.net/publication/328787871_eTPM_A_trusted_cloud_platform
 
 *[A Practical Intel SGX Setting for Linux Containers in the Cloud [CODASPY '19]](https://dl.acm.org/doi/abs/10.1145/3292006.3300030)
 これもSGXベースのTPM論文。名称はtpmsgx
+
