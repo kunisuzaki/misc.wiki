@@ -2,6 +2,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/06/07
+*[Security Protecting Confirmation of IoMT in Distributed Cloud Computing [Computer Vision and Robotics 25]](https://link.springer.com/chapter/10.1007/978-981-97-8868-2_3)
+FIDO Direct Anonymous attestation (FIDO-DAA)が気になる。
+
+*[Hardware-assisted Runtime In-vehicle ECU Firmware Self-attestation and Self-repair [SmartSP 2024]](https://snp.cs.mtu.edu/research/cloudsec/smartsp24-firmware.pdf)
+車載のECU(電子制御ユニット)に自己アテステーションと自己修復機能を入れる話。
+自己修復にはFMC: Flush Memory Controllerを使う話は面白そう。
+
+*[Towards a model-driven engineering approach for trusted execution environments [2025]](https://repositorio.uniandes.edu.co/server/api/core/bitstreams/ee8c2c1e-7e44-4276-bc23-86ddda124239/content)
+TEEのプログラムは大変なのでメタモデル定義ツールのSiriusとコード生成ツールAcceleoを使う話。
+ターゲットはCHERIアーキテクチャを用いたコンパートメント実行するMorello
+
+*[HarDTAPE: Hardware Dedicated Trusted transAction Pre-Executor [ICDCS 25]](http://www.malgenomeproject.org/papers/icdcs_25_HarDTAPE.pdf)
+TEEでもサイドチャネル攻撃は守られないので、
+「各セッションにつき最大1人のユーザー専用として隔離」が面白い。
+Frontrunner(先回り取引)Flush Boys 2.0 [IEEE SP20]や[USENIX Sec21]対処
+
+*[Cybershield: Secure Boot for Obfuscated Instruction Codes [IEEE SMC-IT/SCC 25]](https://www.cs.montana.edu/izurieta/pubs/Cybershield_SMC-IT_SCC_2025.pdf)
+RISC-VのTEE(Keystone)を活用したSecure Bootらしい。
+
+*[UniContainer: Unlocking the Potential of Unikernel for Secure and Efficient Containerization [ACM Measurement and Analysis of Computing Systems 25]](https://dl.acm.org/doi/pdf/10.1145/3727134)
+独立したカスタマイズUnikernel上で実行させることとコンテナ間およびコンテナ内部の構成要素間の隔離を強化
+
 ### 2025/05/31
 *[TAPShield: Securing Trigger-Action Platforms against Strong Attackers [IEEE Euro SP 25]](https://people.kth.se/~musard/research/pubs/eurosp25.pdf)
 オートメーションアプリはIFTTTのようなクラウドベースのTrigger-Action Program (TAP)で実行されるが、信頼できないTAPが入り込む。Intel SGXを用いたTAPShieldを提案。
