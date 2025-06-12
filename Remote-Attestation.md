@@ -42,6 +42,13 @@
 * [SNP-Guard](https://github.com/SNPGuard/snp-guard), [SNPGuard: Remote Attestation of SEV-SNP VMs Using Open Source Tools [SysTex24]](https://arxiv.org/pdf/2406.01186)
 
 
+### Open Source Tool
+* [SNP-Guard](https://github.com/SNPGuard/snp-guard)
+* [Fraunhofer-AISEC/CMC (Connector Measurement Component)](https://github.com/Fraunhofer-AISEC/cmc)
+* [TickTock, Trustless Attestation Verification With Zero-Knowledge Proofs](https://developers.tiktok.com/blog/verifying-trusted-execution-environments)
+* [IBM, ACE(Assured Confidential Execution)-RISCV](https://github.com/IBM/ACE-RISCV)
+* [JANUS Remote Attestation](https://sites.google.com/view/janus-ra)
+
 ### Arm CCA (Confidential Computing Architecure)
 
 ### AWS Nitro
