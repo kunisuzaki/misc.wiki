@@ -2,6 +2,34 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2025/06/14
+*[TREE: Bridging the gap between reconfigurable computing and secure execution [CHES 25]](https://tches.iacr.org/index.php/TCHES/article/view/12212)
+再構成可能実行環境TREEの提案。
+MeetGoやShEFは互換性問題がある。
+TEEODやBYOTeeはFPGAを生かせてない
+Root of TrustはSoC-FPGAのセキュアな初期再構成およびメモリ保護機構に基づく
+
+*[OpenCCA: An Open Framework to Enable Arm CCA Research [SysTEX 25]](https://arxiv.org/pdf/2506.05129)
+Arm CCAを可能するOpenCCAの提案。
+通常のArmv8.2ハードウェア上で CCA 専用コードを実行可能にする研究プラットフォーム。
+github https://opencca.github.io/
+Radxa Rock 5b( RK3588)で実装
+面白い！
+
+*[One For All: Formally Verifying Protocols which use Aggregate Signatures [IEEE CSF 25]](https://www.arxiv.org/abs/2505.10316)
+BLS集約署名の検証。
+SANA(Secure and Scalable Aggregate Network Attestation)[CCS16]をTamarinで形式検証。
+
+*[NANOZONE: Scalable, Efficient, and Secure Memory Protection for Arm CCA [arXiv25]](https://arxiv.org/pdf/2506.07034)
+Arm CCAを拡張して3階層ゾーンモデルを提案。
+プロセス内に軽量な隔離ドメイン(isolation domains)を生成可能にし、カーネル空間の攻撃者からも隔離を保証。
+Intra-Encalve [USENIX Sec 22]に類似
+
+*[Confidential Computing in Public Cloud: Architectures for Privacy-Preserving Workloads [IJIRCT25]](https://www.researchgate.net/profile/Ritesh-Kumar-165/publication/392524689_Confidential_Computing_in_Public_Cloud_Architectures_for_Privacy-Preserving_Workloads/links/68471893c33afe388acb0b0e/Confidential-Computing-in-Public-Cloud-Architectures-for-Privacy-Preserving-Workloads.pdf)
+クラウドでの機密コンピューティングの問題など。CI/CDの使い方などが面白そう。
+インドの国際誌？
+
 ### 2025/06/07
 *[Security Protecting Confirmation of IoMT in Distributed Cloud Computing [Computer Vision and Robotics 25]](https://link.springer.com/chapter/10.1007/978-981-97-8868-2_3)
 FIDO Direct Anonymous attestation (FIDO-DAA)が気になる。
