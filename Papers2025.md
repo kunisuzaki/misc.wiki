@@ -2,6 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+*[TEEMS: A Trusted Execution Environment based Metadata-protected Messaging System [25]](https://eprint.iacr.org/2025/1102.pdf)
+誰とどれくらい通信したかのメタデータ保護は
+Low latency,
+High throughput,
+Scalability,
+Asynchronicity,
+を要求。Oblivious Mailboxを使ったTEEMS
+https://git-crysp.uwaterloo.ca/iang/teems
+
+*[Arm's Platform Security Architecture (PSA) Attestation Token](https://www.hjp.at/doc/rfc/rfc9783.pdf)
+ArmのPSAに元ずくAttestation TokenがIETFのRFSになっているが、
+This document is not an Internet Standards Track specification
+とある。
+
+*[LayerTEE: Decoupled Memory Protection for Scalable Multi-Layer Communication on RISC-V [IEEE Trans. Computer-Aided Design 25]](https://ieeexplore.ieee.org/abstract/document/11036587)
+ページテーブルへのアドレス変換を分離する新しいTEEシステム。RISC-Vベース。
+
+*[Leveraging Trusted Platform Modules (TPM) for Cryptographic Anchoring and Remote Attestation of UEFI Capsule Updates in Secure Boot Environments [2025]](https://www.researchgate.net/profile/Aremu-Oluwaferanmi/publication/392693928_Leveraging_Trusted_Platform_Modules_TPM_for_Cryptographic_Anchoring_and_Remote_Attestation_of_UEFI_Capsule_Updates_in_Secure_Boot_Environments/links/684d8a5f26f43051a58093ad/Leveraging-Trusted-Platform-Modules-TPM-for-Cryptographic-Anchoring-and-Remote-Attestation-of-UEFI-Capsule-Updates-in-Secure-Boot-Environments.pdf)
+UEFIカプセル更新におけるセキュリティ課題とTPMの役割。
+UEFI Capsule UpdateはDELLやHPで採用。
+
+*[Detecting Memory Editing Cheats by Validating Host Memory Integrity from GPU [IEEE  Conference on Games (CoG25)]](https://www.soramichi.jp/pdf/CoG2025.pdf)
+GPUによるホストメモリ監視型チート検出システム。
+立命館大学穐山研究室。
+
+*[Confidential Computing [OpenCloudification Monthly Webinar 2025]](https://biblio.ugent.be/publication/01JXYMS6J7AY49ZSM4RBMNP0FJ)
+Confidential Computingのチュートリアルスライド。
 
 ### 2025/06/14
 *[TREE: Bridging the gap between reconfigurable computing and secure execution [CHES 25]](https://tches.iacr.org/index.php/TCHES/article/view/12212)
