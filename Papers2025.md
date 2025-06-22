@@ -2,6 +2,16 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/06/21
+*[COIN Attacks: On Insecurity of Enclave Untrusted Interfaces in SGX [ASPLOS 20]](https://dl.acm.org/doi/pdf/10.1145/3373376.3378486)
+SGXに対する攻撃を
+C：Concurrent 並行呼び出し、
+O：Order 順序を変えた呼び出し、
+I：Inputs 予期しない入力、
+N：Nested 入れ子呼び出し、
+に分類して検証
+github https://github.com/mustakimur/COIN-Attacks
+
 *[TEEMS: A Trusted Execution Environment based Metadata-protected Messaging System [25]](https://eprint.iacr.org/2025/1102.pdf)
 誰とどれくらい通信したかのメタデータ保護は
 Low latency,
