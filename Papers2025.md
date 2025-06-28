@@ -2,6 +2,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/06/28
+*[Narrowing the Gap between TEEs Threat Model and Deployment [SysTex 25]](https://arxiv.org/pdf/2506.14964)
+クラウドが提供するConfidential VMのRemote AttestationではCPU固有の識別子であるProtected Platform Identifier(PPID)ベースにすべきだが、そうではない。
+3ページと短い。
+
+*[XHarvest: Rethinking High-Performance and Cost-Efficient SSD Architecture with CXL-Driven Harvesting[ISCA 25]](https://dl.acm.org/doi/full/10.1145/3695053.3731028)
+Compute Express Link(CXL)とTrusted Execution Environment(TEE, SGX)を活用して、ホスト側リソースを動的かつ効率的、かつ安全にする仕組
+
+*[AnyTEE: An Open and Interoperable Software Defined TEE Framework [IEEE Access 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11043152)
+Software Defined TEE(sdTEE)提案。
+Arm TrustZone互換sdTEE, 
+RISC-V TrustZone互換sdTEE, 
+Intel SGX互換sdTEE
+を実現。SANDRO PINTO先生。素晴らしい
+ https://github.com/anyteeauthors/anytee
+
+*[Secure User-friendly Blockchain Modular Wallet Design Using Android & OP-TEE [arXiv 25]](https://arxiv.org/pdf/2506.17988)
+従来の「使いにくい安全性」問題を克服し、セルフカストディ（自己管理）型にするブロックチェーンデジタルウォレット。
+https://github.com/mm0ck3r/test-for-opentee
+
+*[Freesia: Verifying Correctness of TEE Communication with Concurrent Separation Logic [ACM Software Engineering 25]](https://dl.acm.org/doi/pdf/10.1145/3728967)
+TEE(OP-TEE)における並行性の安全性を保証するための新たな拡張「Freesia」
+
+*[Benchmarking Fully Homomorphic Encryption in Trusted Execution Environments: A comparison between Intel TDX, Virtual Machine and native execution [Bachelor論文25]](https://www.diva-portal.org/smash/get/diva2:1975357/FULLTEXT01.pdf)
+Intel TDXと通常のVM環境におけるFHE実行を比較し、速度とセキュリティのトレードオフの検討
+
 ### 2025/06/21
 *[COIN Attacks: On Insecurity of Enclave Untrusted Interfaces in SGX [ASPLOS 20]](https://dl.acm.org/doi/pdf/10.1145/3373376.3378486)
 SGXに対する攻撃を
