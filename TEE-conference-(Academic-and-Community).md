@@ -1,22 +1,19 @@
 # Academic Conference
 
--  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2024/May/6-9)
+-  IEEE International Symposium on Hardware Oriented Security and Trust (HOST) (2026/May/6-9)
 http://www.hostsymposium.org/
 
-- Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2024/Dec/16-18) @Kobe Japan, submit deadline July 14, 2024, 23:59:59 JST
-https://www.asianhost.org/2024/
+- Asian Hardware Oriented Security and Trust Symposium (AsianHOST) (2025/Dec/19-18) Nanjing
+https://www.asianhost.org/2025/
 
--  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2024, January 29-30
-https://seed-symposium.org/2024/
+-  Hardware and Architectural Support for Security and Privacy (HASP) 2025, October 
+https://www.haspworkshop.org/2025/index.html
 
--  Hardware and Architectural Support for Security and Privacy (HASP) 2024, November
-https://www.haspworkshop.org/2024/index.html
+- 8th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2025/July/8)
+https://systex-workshop.github.io/2025/ 
 
-- 7th Workshop on System Software for Trusted Execution (SysTEX) with IEEE Euro S&P (2024/June/8)
-https://systex24.github.io/ 
-
-- IEEE Secure Development Conference (SecDev)  (October 7 - 9, 2024)
-https://secdev.ieee.org/2024/home
+- IEEE Secure Development Conference (SecDev)  (October 14-16, 2025)
+https://secdev.ieee.org/2025/home/
 
 - Zero Trust Hardware Architectures Workshop (ZTHA) 2023 (2023/November/2) In person workshop
 https://zerotrustworkshopiccad.github.io/
@@ -25,8 +22,8 @@ Co-located with 2023 [International Conference on Computer-Aided Design (ICCAD)]
 - 4rd Program Analysis and Verification on Trusted Platforms (PAVeTrust) Workshop with FM (International Symposium on Formal Methods)
 https://pavetrust.github.io/
 
-- IEEE Secure Development Conference 2023
-https://secdev.ieee.org/2023/home
+-  IEEE International Symposium on Secure and Private Execution Environment Design (SEED) 2024, January 29-30
+https://seed-symposium.org/2024/
 
 - Principles of Secure Compilation Workshop (PriSC 2024)
 https://popl24.sigplan.org/home/prisc-2024
@@ -65,8 +62,11 @@ https://www.confidentialcomputingsummit.com/e/ccs25
 -  HOST 2021 http://www.hostsymposium.org/host2021/index2021.php
 -  HOST 2022 http://www.hostsymposium.org/host2022/index2022.php
 -  HOST 2023 http://www.hostsymposium.org/host2023/index2023.php
+-  HOST 2024 http://www.hostsymposium.org/host2024/index2024.php
+-  HOST 2025 http://www.hostsymposium.org/host2025/index2025.php
 <br>
 
+-  AsianHOST 2024 https://www.asianhost.org/2024/
 -  AsianHOST 2023 https://www.asianhost.org/2023/
 -  AsianHOST 2022 https://www.asianhost.org/2022/
 -  AsianHOST 2021 https://www.asianhost.org/2021/
@@ -81,7 +81,8 @@ https://www.confidentialcomputingsummit.com/e/ccs25
 * SEED 2021 https://www.seed-symposium.org/2021/program.html
 <br>
 
-* HASP 2023 with MICRO 2023 https://www.haspworkshop.org/2024/index.html
+* HASP 2024 with MICRO 2024 https://www.haspworkshop.org/2024/index.html
+* HASP 2023 with MICRO 2023 https://www.haspworkshop.org/2023/index.html
 * HASP 2022 with MICRO 2022 https://www.haspworkshop.org/2022/index.html
 * HASP 2021 with MICRO 2021 https://www.haspworkshop.org/2021/program.html
 * HASP 2020 with MICRO 2020 https://caslab.csl.yale.edu/workshops/hasp2020/program.html
@@ -95,6 +96,7 @@ https://www.confidentialcomputingsummit.com/e/ccs25
 * HASP 2012 with MICRO 2012 https://sites.google.com/site/haspworkshop2012/workshop-program
 <br>
 
+* 7th SysTEX with EuroS&P2024 (2023/June/8) https://systex24.github.io/
 * 6th SysTEX with EuroSys 2023 (2023/May/8)  https://systex.cs.fau.de/systex23/index.html
 * 5th SysTEX with ASPLOS 2022 https://systex22.github.io/
 * 4th SysTEX 2019 with SOSP19 https://systex.ibr.cs.tu-bs.de/systex19/
@@ -102,6 +104,9 @@ https://www.confidentialcomputingsummit.com/e/ccs25
 * 2nd SysTEX 2017 with SOSP17 https://dl.acm.org/doi/proceedings/10.1145/3152701
 * 1st SysTEX 2016 with Middleware16 https://dl.acm.org/doi/proceedings/10.1145/3007788
 <br>
+
+* IEEE Secure Development Conference 2024 https://secdev.ieee.org/2024/home
+* IEEE Secure Development Conference 2023 https://secdev.ieee.org/2023/home
 
 * 2nd ZTHA 2023 with ICCAD23 In person workshop https://zerotrustworkshopiccad.github.io/
 * 1st ZTHA 2022 with ICCAD22 Virtual Workshop https://zerotrustworkshopiccad.github.io/ztha2022/program.html
@@ -113,7 +118,7 @@ https://www.confidentialcomputingsummit.com/e/ccs25
 <br>
 
 # Past Community Coference
-* FOSDEM2025 Confidential Computing devroom 2025/Feb/2 https://fosdem.org/2025/schedule/track/confidential/
+* FOSDEM 2025 Confidential Computing devroom 2025/Feb/2 https://fosdem.org/2025/schedule/track/confidential/
 * FOSDEM 2024 Confidential Computing devroom 2024/Feb/5 https://archive.fosdem.org/2024/schedule/track/confidential-computing/
 * FOSDEM 2023 Confidential Computing devroom 2023/Feb/4,5 https://fosdem.org/2023/schedule/track/confidential_computing/
 * FOSDEM 2022 Hardware-Aided Trusted Computing devroom  2022/Feb/5 https://archive.fosdem.org/2022/schedule/track/hardware_aided_trusted_computing/
