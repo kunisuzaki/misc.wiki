@@ -72,6 +72,9 @@ Remote Attestationを使って実行時の侵害の痕跡を調べて攻撃の�
 NVIDIA製GPUをIntel TDXドメインに直接パススルーする最小限の実装計画。
 早稲田の木村先生。
 
+*[Trusted Hardware for AI Workloads: Extending Confidential Computing to Enable AI Adoption [USENIX Sec25]](https://www.usenix.org/conference/usenixsecurity25/presentation/egan)
+まだ論文はないが、効率的なRemote Attestation、鍵管理、安全な相互接続、そしてデバイスメモリ保護に興味あり。
+
 
 ### 2025/06/28
 *[Narrowing the Gap between TEEs Threat Model and Deployment [SysTex 25]](https://arxiv.org/pdf/2506.14964)
