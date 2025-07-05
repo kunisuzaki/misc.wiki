@@ -2,6 +2,77 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/07/04
+*[Training Solo: On the Limitations of Domain Isolation Against Spectre-v2 Attacks[IEEE SP25]](https://download.vusec.net/papers/trainingsolo_sp25.pdf)
+Spectre-v2に対抗するドメイン分離技術(例eIBRSやIBPB)も自己訓練型 Spectre-v2 攻撃の紹介。
+間接分岐予測器をうまく学習させるらしい。
+https://github.com/vusec/training-solo
+
+*[EUCLEAK Side-Channel Attack on the YubiKey 5 Series [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600d694/26hiVFn4hGw)
+Yubikeyで使われる非定時間モジュラー反転に起因した脆弱性。
+Infineon暗号ライブラリに依存し、Secure ElementやTPMにも影響があるらしい。
+これは興味深い。
+
+*[Liquefaction: Privately Liquefying Blockchain Assets [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600b437/26hiUjFXiP6)
+Blockchain DAO (Decentralized Autonomous Organization)のためのTEE鍵保護を破るkey Encumbranceを調査するフレームワークLiquefaction
+https://github.com/key-encumbrance/liquefaction
+
+*[Towards Efficient and Practical Multi-party Computation under Inconsistent Trust in TEEs [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600c662/26hiV3fqtzi)
+TEEへの信頼を前提とせず、異種のTEEでも使える汎用的なMPC(multi-party computation)プロトコルを提案
+https://github.com/TEEs-projects/Inconsistent-trust-MPC
+
+*[CipherSteal: Stealing Input Data from TEE-Shielded Neural Networks with Ciphertext Side Channels [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a079/21B7Rmh3jrO)
+TEE内で実行されるらニューラルネットワークのメモリ書き込みパターンによる入力復元フレームワーク CipherSteal を提案
+https://github.com/Yuanyuan-Yuan-CipherSteal
+
+*[INCOGNITOS: A Practical Unikernel Design for Full-System Obfuscation in Confidential Virtual Machines [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600d860/26hiVMUi1MI)
+Confidentail VMで全システムを難読化するUnikernelのINCOGNITOS
+これは使ってみたいがGithubにコンテンツがない。
+https://github.com/sslab-skku/incognitos
+
+*[Token Weaver: Privacy Preserving and Post-Compromise Secure Attestation [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600e173/22K50p9xTKo)
+TEE侵害があっても安全な状態に更新できるPost-Compromise Security (PCS)を実現したいがプライバシーの問題がある。これを解決するToken Weaver
+https://github.com/charlie-j/token-weaver
+
+*[SoK: Integrity, Attestation, and Auditing of Program Execution [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a077/21B7RkMetUI)
+Control Flow Integrity (CFI) と Control Flow Attestation (CFA)のキャップを解消する論文。
+これは読む。
+
+*[PEARTS: Provable Execution in Real-Time Embedded Systems [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a047/21B7QzkFmY8)
+マイクロコントローラユニット(MCU)での実行証明（Proofs of Execution: PoX）を行うPEARTS。
+ARM Cortex-M33上のFreeRTOSで試せるらしい。
+https://github.com/SPINS-RG/pearts
+
+*[Inspecting Virtual Machine Diversification Inside Virtualization Obfuscation [IEEE SP25]](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a071/21B7ReZrvva)
+仮想化難読化は難易度が高い。仮想化に関するこの体系的な知識整理を行い、明らかにする。
+これも興味深い。
+
+*[TEE-Assisted Recovery and Upgrades for Long-Running BFT Services [ARES25]](https://sys.cs.fau.de/publications/2025/messadi_25_ares.pdf)
+ビザンチン障害耐性(BFT)レプリケーションをTEEと統合しても侵害されたレプリカが耐障害限界を超えるリスクがある。解決したNaborisをAMD SEV-SNPで実装して評価。
+
+*[Mole: Breaking GPU TEE with GPU-Embedded MCU [CCS25]](https://hongyi.lu/papers/mole-ccs25.pdf)
+Arm Mali GPU 上の GPU TEE のセキュリティを突破したMore。
+Shim-Style GPU TEEはTrustZone、
+VM-Style GPU TEEはCCA
+らしい。
+TZASCを扱うようなのでハード改変も必要？
+
+*[Game of Arrows: On the (In-)Security of Weight Obfuscation for On-Device TEE-Shielded LLM Partition Algorithms [USENIX Sec25]](https://ziqi-zhang.github.io/files/SEC25-GameOfArrows.pdf)
+TEEの計算資源制約のためGPUは信頼できない環境で実行する TEE-Shielded LLM Partition(TSLP)がある。
+https://github.com/qsxltss/Game-of-Arrows
+
+*[PISA: PUF-Based IoT Swarm Attestation Protocol [IEEE Internet of Things Journal 25]](https://ieeexplore.ieee.org/abstract/document/11050897)
+物理的に複製不可能な関数 (PUF) を信頼のルートとして利用する軽量な認証および集約フレームワーク PISA を提案
+
+*[Run-time Attestation and Auditing: The Verifier's Perspective [WiSec 25]](https://dl.acm.org/doi/abs/10.1145/3734477.3734710)
+Remote Attestationを使って実行時の侵害の痕跡を調べて攻撃の根本原因を特定/修復を考慮している
+
+*[Towards GPU Passthrough in Intel TDX: Design Challenges and Early Baselines [25]](https://yoshisato.io/files/Towards%20GPU%20Passthrough%20in%20Intel%20TDX.pdf)
+どこに採択された分からないが4ページの論文。
+NVIDIA製GPUをIntel TDXドメインに直接パススルーする最小限の実装計画。
+早稲田の木村先生。
+
+
 ### 2025/06/28
 *[Narrowing the Gap between TEEs Threat Model and Deployment [SysTex 25]](https://arxiv.org/pdf/2506.14964)
 クラウドが提供するConfidential VMのRemote AttestationではCPU固有の識別子であるProtected Platform Identifier(PPID)ベースにすべきだが、そうではない。
