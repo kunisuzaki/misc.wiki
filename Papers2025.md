@@ -27,6 +27,17 @@ KeylimeにおけるTPM 失敗の主な原因はOSの非計画的アップデー�
 Dynamic Policy Generationを提案
 https://github.com/mruffin/Dynamic-Policy-Generator
 
+*[Secure Boot and Firmware Update Mechanism for ARM Cortex-M Series MCUs [Electronics,Communications, and Computing Summit 2025]](https://www.eccsubmit.com/index.php/congress/article/view/77/185)
+Arm Cortex-Mのセキュアブートに興味あり。
+
+*[On Real-Time Guarantees in Intel SGX and TDX [Euromicro Conference on Real-Time Systems (ECRTS 2025)]](https://drops.dagstuhl.de/storage/00lipics/lipics-vol335-ecrts2025/LIPIcs.ECRTS.2025.8/LIPIcs.ECRTS.2025.8.pdf)
+TEEであるSGXとTDXのリアルタイム保証についての論文。
+ソースコードもある。
+https://github.com/Yuhala/intel-sgx-real-time-ecrts
+
+*[PRIVÉ: Towards Privacy-Preserving Swarm Attestation [nternational Conference on Security and Cryptography 2025]](https://vbn.aau.dk/ws/portalfiles/portal/786877470/COMP_CONF_PRIVE_SECRYPT_2025_11_.pdf)
+Direct Anonymous AttestationDAA)を強化し、プライバシー保護型かつスケーラブルで説明責任を備えたSwarm Attestationを提案
+
 
 ### 2025/07/05
 *[Training Solo: On the Limitations of Domain Isolation Against Spectre-v2 Attacks[IEEE SP25]](https://download.vusec.net/papers/trainingsolo_sp25.pdf)
