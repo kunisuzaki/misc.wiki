@@ -2,7 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/07/04
+### 2025/07/12
+
+*[NVIDIA GPU Confidential Computing Demystified [arXiv25]](https://arxiv.org/pdf/2507.02770)
+これは読まねば。
+Intel TDX Demystified [ACM Computing Survey24]の著者も含まれているし、オハイオ州立大のZhiqiang Lin先生も筆者。
+
+*[Towards Verifiable Trust Proof for Trusted Confidential Virtual Machines [IEEE Trans. on Network S&E 25]](https://ieeexplore.ieee.org/abstract/document/11061256)
+現在のConfidential VMはvTPMをベースしているが問題が多い。
+AMD SEVベースCVMの検証可能な信頼性証明を生成するT3CVMを提案。
+
+*[A TEE-Guarded Data Management System for Time-Scale Data in Industrial Internet of Things [IEEE IoT Journal 25]](https://ieeexplore.ieee.org/abstract/document/11062660)
+Trusted Computing Base (TCB) を削減した IIoT 向け TEE ベースのデータ管理アーキテクチャを提案
+
+*[eFIA: An Efficient Inference Auditing Framework for Vertical Federated Collaborative Software [arXiv25]](https://arxiv.org/pdf/2507.02376)
+TEEによりデータ提供側の計算結果の正当性を検証できりVertical Federated Inference Auditing（VeFIA）の提案。
+
+*[A Secure-by-Design Hardware/Operating System as a Substrate for Trustworthy Computing [IEEE Trans. VLSI 25]](https://ieeexplore.ieee.org/abstract/document/11068203)
+Masur23チップによるTCU(trusted communication units)のマルチプロセッサを実装し、マイクロカーネルベースのOS M3を作成
+https://github.com/Barkhausen-Institut/M3
+
+*[Towards Continuous Integrity Attestation and Its Challenges in Practice: A Case Study of Keylime [DSN25](https://gangw.cs.illinois.edu/dsn25.pdf)
+KeylimeにおけるTPM 失敗の主な原因はOSの非計画的アップデートによって引き起こされている。
+Dynamic Policy Generationを提案
+https://github.com/mruffin/Dynamic-Policy-Generator
+
+
+### 2025/07/05
 *[Training Solo: On the Limitations of Domain Isolation Against Spectre-v2 Attacks[IEEE SP25]](https://download.vusec.net/papers/trainingsolo_sp25.pdf)
 Spectre-v2に対抗するドメイン分離技術(例eIBRSやIBPB)も自己訓練型 Spectre-v2 攻撃の紹介。
 間接分岐予測器をうまく学習させるらしい。
