@@ -3,7 +3,40 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/07/12
+*[An Open-source Implementation and Security Analysis of Triad’s TEE Trusted Time Protocol [DSN 25]](https://ieeexplore.ieee.org/abstract/document/11068371)
+TEE内の信頼できる時間を維持するTriadプロトコル[CloudCom23]の脆弱性T実証と改善提案。
 
+*[Triad: Trusted Timestamps in Untrusted Environment [CloudCom23]](https://arxiv.org/pdf/2311.06156)
+TEE内で正確な時間をためにEnclaveベースのクロックサーバーによるタイムスタンプから正確に取得するTraidの提案。実装はIntel SGXとSCONE。
+
+*[Trusted Execution Environments for Blockchain: Towards Robust, Private, and Scalable Distributed Ledgers [Internet of Things Journal 25]](https://ieeexplore.ieee.org/abstract/document/11073814)
+ブロックチェーン技術におけるTEEの包括的な分析
+
+*[Computing Sandbox Driven Secure Edge Computing System for Industrial IoT [IEEE Transactions on Network and Service Management 25]](https://ieeexplore.ieee.org/abstract/document/11077710)
+仮想Trusted Platform Module(TPM)を用いてTEEの信頼境界を拡張する提案。
+興味あり。
+
+*[Supporting Intel® SGX on Multi-Package Platforms [arXiv25]](https://arxiv.org/pdf/2507.08190)
+Intelからの論文で興味深い。
+複数CPUパッケージ間でSGXを実現するにはメモリ整合性(coherency)トラフィックがどのように保護されるかが重要であるかを示した論文。
+
+*[Qualcomm Trusted Application Emulation for Fuzzing Testing [arXiv25]](https://arxiv.org/pdf/2507.08331)
+Qualcomm TEEのTrusted Application(TA)専用に設計された新たなエミュレータの提案。
+ソースコード
+https://github.com/hanhan3927/usenix2025-qualcomm-trusted-application-emulation-for-fuzzing-testing
+USENIX Sec25のポスターでもあるらしい。
+
+*[SPARK Secure Privacy-Preserving Anonymous Swarm Attestation for In-Vehicle Networks [IEEE Euro S&P 25]](https://vbn.aau.dk/ws/portalfiles/portal/787633265/SPARK_camera_ready.pdf)
+車載ECUに特化したSecure Privacy Preserving Anonymous Swarm Attestation for In-Vehicle Networks(SPARK)を提案。TPMベース？
+https://gitlab.esat.kuleuven.be/wouter.hellemans/spark
+
+*[SSH-Passkeys: Leveraging Web Authentication for Passwordless SSH [arXiv25]](https://arxiv.org/pdf/2507.09022)
+UNIXのPAM(Pluggable Authentication Modules)を用いてWebAuthnとSSHサーバーを統合するフレームワークを提案。
+これはきょみ深い。
+https://anonymous.4open.science/r/ssh-passkeys/
+
+
+### 2025/07/12
 *[NVIDIA GPU Confidential Computing Demystified [arXiv25]](https://arxiv.org/pdf/2507.02770)
 これは読まねば。
 Intel TDX Demystified [ACM Computing Survey24]の著者も含まれているし、オハイオ州立大のZhiqiang Lin先生も筆者。
