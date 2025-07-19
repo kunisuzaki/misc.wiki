@@ -55,7 +55,7 @@ TEEによりデータ提供側の計算結果の正当性を検証できりVerti
 Masur23チップによるTCU(trusted communication units)のマルチプロセッサを実装し、マイクロカーネルベースのOS M3を作成
 https://github.com/Barkhausen-Institut/M3
 
-*[Towards Continuous Integrity Attestation and Its Challenges in Practice: A Case Study of Keylime [DSN25](https://gangw.cs.illinois.edu/dsn25.pdf)
+*[Towards Continuous Integrity Attestation and Its Challenges in Practice: A Case Study of Keylime [DSN25]](https://gangw.cs.illinois.edu/dsn25.pdf)
 KeylimeにおけるTPM 失敗の主な原因はOSの非計画的アップデートによって引き起こされている。
 Dynamic Policy Generationを提案
 https://github.com/mruffin/Dynamic-Policy-Generator
