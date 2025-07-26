@@ -2,7 +2,47 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/07/12
+
+### 2025/07/26
+*[Lessons Learned from Five Years of Artifact Evaluations at EuroSys [ACM Conference on Reproducibility and Replicability (REP’25)]](https://nebelwelt.net/files/25REP.pdf)
+EuroSysで5年連続Aartifact委員会議長による課題の提示と具体的な対応策を提案。
+Aartifactは論文採択に基本関係ないので質は...
+
+*[Trusted Platform and Privacy Management in Cyber Physical Systems: The DUCA Framework [IFIP Data and Applications Security and Privacy 25]](https://www.nics.uma.es/wp-content/papers/munoz2025trusted.pdf)
+プライバシー管理のためのDUCA(Data Usage Control and Compliance Architecture)の提案。TPM, MARS, DICE, TEEの統合
+
+*[Efficient Control Flow Attestation by Speculating on Control Flow Path Representations [arXiv25]](https://arxiv.org/pdf/2507.12345)
+Control Flow Attestation(CFA)はソフトウェアの実行中にたどった制御フローパスの認証付きログを生成する。Arm Cortex-M TrustZoneに実装したRESPEC-CFA。
+
+*[Rethinking the confidential cloud through a unified low-level abstraction for composable isolation [arXiv 25]](https://arxiv.org/pdf/2507.12364)
+現在のConfidentialVMでは機密処理のため、中に隔離実行が必要。
+Tycheセキュリティモニタがによる統一的な隔離を提供する。
+https://github.com/epfl-dcsl/tyche-devel
+
+*[Leveraging Intel SGX and Hybrid Design for Secure National ID Systems [Research Gate 25]](https://www.researchgate.net/profile/Tesfalem-Wendmu/publication/393744774_Leveraging_Intel_SGX_and_Hybrid_Design_for_Secure_National_ID_Systems/links/68778b0f1298365ac9dcc21f/Leveraging-Intel-SGX-and-Hybrid-Design-for-Secure-National-ID-Systems.pdf)
+古いSGXベースのデジタルID管理システムSGX-BioShield。
+面白そうだけどアーキテクチャが現在ほとんど使えない。
+
+*[DuAtt: A Dual-Layer Attestation Scheme for PLC-Based Industrial Internet of Things [IEEE IoT Jornal 25]](https://ieeexplore.ieee.org/abstract/document/11082296)
+プログラマブルロジックコントローラ(PLC)ベースIIoTデバイス用のAttestation
+
+*[A Comprehensive Survey of Privacy-Preserving Decision Trees Based on Homomorphic Encryption [ePrint 25]](https://eprint.iacr.org/2025/1310.pdf)
+準同型暗号を活用したプライバシー保護型決定木プロトコルに関する包括的なレビュー
+
+*[Careful Whisper: Attestation for peer-to-peer Confidential Computing networks [arXiv25]](https://arxiv.org/pdf/2507.14796)
+自律走行車のアドホックネットワークのようなピアツーピア（P2P）ネットワークで使えるCareful Whisperというゴシップ型プロトコルのAttestation
+
+*[Secure Boot Architecture for Embedded Systems using Symmetric Cryptography [IEEE ICCC 25]](https://ieeexplore.ieee.org/abstract/document/11077197)
+SecureBootで使われるHMACおよびAESの鍵を保護するWrapped Key Data Structure(WKDS)とハードウェア上のRoot of Trust(RoT)の解説
+
+*[Firmware Integrity Protection: A Survey [IEEE Access 23]](https://ieeexplore.ieee.org/document/10196361)
+ファームウェアの完全性を３つの観点
+secure update,
+attestation,
+secure boot
+からサーベイ。よくできていそう。
+
+### 2025/07/19
 *[An Open-source Implementation and Security Analysis of Triad’s TEE Trusted Time Protocol [DSN 25]](https://ieeexplore.ieee.org/abstract/document/11068371)
 TEE内の信頼できる時間を維持するTriadプロトコル[CloudCom23]の脆弱性T実証と改善提案。
 
