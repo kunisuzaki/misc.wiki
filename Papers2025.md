@@ -2,6 +2,46 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/07/26
+*[Rethinking HSM and TPM Security in the Cloud: Real-World Attacks and Next-Gen Defenses [arXiv 25]](https://arxiv.org/pdf/2507.17655)
+クラウドでのHSM / TPMのセキュリティ考察。
+AWS CloudHSM, 
+Azure Key Vault (HSM-backed), 
+Google Cloud HSM, 
+Confidential VMではTPMが重要な役割を果たす。
+読みます。
+
+*[Defending Data from SRAM-Based Attacks [CACM 25]](https://dl.acm.org/doi/full/10.1145/3725863)
+DRAMはCold Boot Attackで攻撃された。これは電源を落としても即座に消えないため。SRAMは即座に消えるので安全は間違いです。現在のSoCはSRAMを含んでいるが省電力化のための高機能になっており、電源が生きています
+
+*[ACE: Confidential Computing for Embedded RISC-V Systems [arXiv25]](https://arxiv.org/html/2505.12995v1)
+組み込みRISC-V機密コンピューティングであるAssured Confidential Execution（ACE）を紹介。
+QEMUで動くソースあり。
+github https://github.com/IBM/ACE-RISCV
+
+*[RISC-V CoVE implementation in priviliged firmware [RISC-V Summit Europe 25]](https://riscv-europe.org/summit/2025/posters)
+PDF https://riscv-europe.org/summit/2025/media/proceedings/2025-05-14-RISC-V-Summit-Europe-P1.4.02-XIAOXIA-poster.pdf
+RISC-Vのroot domain security manager (RDSM)に興味あり。
+RivosのCoVE (Confidential VM Extension)のベースらしい。
+
+*[Towards seL4 for Enhanced System Isolation and Security on Embedded Devices [IEEE 25 Open Journal of the Computer Society]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11095653)
+seL4の能力について検討し、ARMでのハイパーバイザとしての活用、RISC-VでのTrusted Execution Environment (TEE)の評価
+
+*[LiSB: Lightweight Secure Boot and Attestation Scheme for IoT and Edge Devices [IEEE Transactions on Information Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11095728)
+安全な起動を保証するための新しいアプローチであるLiSB
+
+*[An Open-Source Trusted Execution Environment for Resource-Constrained RISC-V MCUs [RISC-V Summit Europe 25]](https://riscv-europe.org/summit/2025/media/proceedings/2025-05-14-RISC-V-Summit-Europe-P3.2.04-CUNHA-abstract.pdf)
+Pinto先生のCROSSCON 成果。Real-world ApplicationsとしてKeyloggerやBitcoin Walletがある。
+ポスター
+https://riscv-europe.org/summit/2025/media/proceedings/2025-05-14-RISC-V-Summit-Europe-P3.2.04-CUNHA-poster.pdf
+
+*[Firmware Secure Updates meet Formal Verification [ACM rans. Cyber-Phys. Syst. 25]](https://dl.acm.org/doi/pdf/10.1145/3754455)
+IETFのSUIT（Software Updates for Internet of Things）フレームワークを拡張し、ファームウェア更新のセキュリティと信頼性を強化する手法を提案
+
+*[SGX-Enabled Encrypted Cross-Cloud Data Synchronization [ICDCS 25]](https://www.cse.cuhk.edu.hk/~pclee/www/pubs/icdcs25.pdf)
+SGXベースでセキュアかつ効率的なクラウド間データ同期を実現するシステムSeedSyncを提案。
+ソースコード
+https://github.com/adslabcuhk/seedsync
 
 ### 2025/07/26
 *[Lessons Learned from Five Years of Artifact Evaluations at EuroSys [ACM Conference on Reproducibility and Replicability (REP’25)]](https://nebelwelt.net/files/25REP.pdf)
