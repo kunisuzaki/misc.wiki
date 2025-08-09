@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/08/02
+### 2025/08/09
 *[A systematic review on security mechanisms for serverless computing [Cluster Computing 2025](https://link.springer.com/article/10.1007/s10586-025-05371-4)
 サーバレスコンピューティングに関するセキュリティの仕組みのサーベイ。TEEの関する記述も多い。
 
