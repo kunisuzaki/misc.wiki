@@ -2,7 +2,21 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/07/26
+### 2025/08/02
+*[A systematic review on security mechanisms for serverless computing [Cluster Computing 2025](https://link.springer.com/article/10.1007/s10586-025-05371-4)
+サーバレスコンピューティングに関するセキュリティの仕組みのサーベイ。TEEの関する記述も多い。
+
+*[Tacco: A Framework for Ensuring the Security of Real-World TEEs via Formal Verification [IEEE Trans on Dependable and Secure Computing25]](https://ieeexplore.ieee.org/abstract/document/11106232)
+XiaomiのGP互換OSのMiTEEの形式検証。Isabelle/HOLで約32,000行のコード
+https://lvpgroup.github.io/research/mitee/
+
+*[Forensic recovery via chip-transplantation in Samsung smartphones [Forensic Science International 25]](https://www.sciencedirect.com/science/article/pii/S2666281725000654)
+サムソンのスマホ解析の論文。eSE (embedded Secure Element)の解析が面白そう。
+
+*[Modeling and Analyzing Security Protocols with Tamarin [Springer 2026]](https://link.springer.com/book/10.1007/978-3-031-90936-8)
+型式検証記述言語のTamarinの Comprehensive Guide とある。来年の出版らしい。
+
+### 2025/08/02
 *[Rethinking HSM and TPM Security in the Cloud: Real-World Attacks and Next-Gen Defenses [arXiv 25]](https://arxiv.org/pdf/2507.17655)
 クラウドでのHSM / TPMのセキュリティ考察。
 AWS CloudHSM, 
