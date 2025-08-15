@@ -48,6 +48,7 @@
 * [TickTock, Trustless Attestation Verification With Zero-Knowledge Proofs](https://github.com/tiktok-privacy-innovation/trustless-attestation-verification)
 * [IBM, ACE(Assured Confidential Execution)-RISCV](https://github.com/IBM/ACE-RISCV)
 * [JANUS Remote Attestation](https://sites.google.com/view/janus-ra)
+* [Trsutee Attestation Service](https://github.com/confidential-containers/trustee/tree/main/attestation-service)
 
 
 ### Arm CCA (Confidential Computing Architecure)
