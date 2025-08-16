@@ -2,6 +2,23 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/08/16
+*[Detecting time drifts for securing Proof of Hardware Time in blockchain [Microprocessors and Microsystems, 2025]](https://www.sciencedirect.com/science/article/pii/S0141933125000535)
+ブロックチェーンでプルーフ・オブ・ハードウェア・タイム（PoHT）をArm TrustZoneとTPMで実現する話。
+評価ボードはSTM32MP157F-dk2
+
+*[Enclave Application Cache for RISC-V Keystone [SysTex25]](https://systex-workshop.github.io/2025/papers/systex25-final91.pdf)
+Keystoneではバイナリイの整合性のためのハッシュ計算が負荷が高い。この解決のために Enclave Application Cache を提案。
+
+*[Implementation of the TCG DICE Specification into the Keystone TEE Framework [IEEE ACCESS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11119633)
+RISC-V KeystoneでTCG DICEの実装。これは興味深い。
+ソース
+https://github.com/torsec/keystone-dice
+
+*[A Decentralized PUF-Based Scheme for Remote Attestation [ARES25]](https://link.springer.com/chapter/10.1007/978-3-032-00644-8_10)
+PUFベースのリモートアテステーションプロトコルであるDHERAPを提案。
+DHERAPは異なるノードがローカルノードグループをアテステーションできサーバーへ通信を排除するらしい。
+
 ### 2025/08/09
 *[A systematic review on security mechanisms for serverless computing [Cluster Computing 2025](https://link.springer.com/article/10.1007/s10586-025-05371-4)
 サーバレスコンピューティングに関するセキュリティの仕組みのサーベイ。TEEの関する記述も多い。
