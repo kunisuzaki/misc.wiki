@@ -3,6 +3,13 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/08/23
+*[Attestation of Distributed Applications [ Aalto University 25]](
+https://aaltodoc.aalto.fi/server/api/core/bitstreams/65adc71a-b148-413b-b305-78c670d8611c/content)
+Attestationの修論で良く書けていそう。
+
+*[Zero Knowledge Rollups in Trusted Execution Environments [Aalto University 25]](https://aaltodoc.aalto.fi/server/api/core/bitstreams/bd357405-1e67-4035-a2cb-acbc7f089f81/content)
+こちらも修論。TEEよりゼロ知識証明が多そう。
+
 *[Serverless Functions Made Confidential and Efficient with Split Containers [USENIX Sec25]]
 (https://usenix.org/system/files/usenixsecurity25-shi-jiacheng.pdf)
 サーバーレスコンピューティングでは少ないOS 機能で十分なため、CVM 内に機能指向 OS (マイクロカーネル + Lib OS)で実装するCoFunc。
