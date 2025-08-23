@@ -32,16 +32,25 @@ TLSの確認にAttestationを入れる話に加えてAttestationのVerification�
 PIM (Process in Memory)デバイスとTEEをmulti-party computation (MPC)組み合わせる。
 ソース https://zenodo.org/records/14736864
 
-*[
+*[TEEcorrelate: An Information-Preserving Defense against Performance-Counter Attacks on TEEs [USENIX Sec25]](https://www.usenix.org/system/files/usenixsecurity25-weissteiner.pdf)
+AMD SEV-SNPのConfidentialVM内でPerformance Counterを使った攻撃を防ぐためにRandom化やWindowを設けるTEEcorrelate。MicroCode Updateで対応。
+ソース　https://zenodo.org/records/15699920
 
-*[
+*[TEEcorrelate: An Information-Preserving Defense against Performance-Counter Attacks on TEEs [USENIX Sec25]
+https://www.usenix.org/system/files/usenixsecurity25-weissteiner.pdf
+AMD SEV-SNPでは本来アドレスで異なるweak暗号が同じになる問題がる。SNP_PAGE_MOVE命令の移動で解決するRelocate-Vote
+ソース https://zenodo.org/records/15699920
 
-*[
+*[Relocate-Vote: Using Sparsity Information to Exploit Ciphertext Side-Channels [USENIX Sec25]
+https://www.usenix.org/system/files/usenixsecurity25-yan-yuqin.pdf
+AMD SEV-SNPでは本来アドレスで異なるweak暗号が同じになる問題がる。SNP_PAGE_MOVE命令の移動で解決するRelocate-Vote
+ソース https://zenodo.org/records/15699920
 
-*[
+*[Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption [USENIX Sec25]](https://www.usenix.org/system/files/usenixsecurity25-peng-wei.pdf)
+中国のHygonプロセッサで採用されているTEEであるChina Secure Virtualization (CSV) でも同じTweak暗号を持ち、CIPHERSHADOW攻撃が可能である。
 
-*[
-
+*[Wallet: Confidential Serverless Computing [NDSS26]](https://dse.in.tum.de/wp-content/uploads/2025/08/Wallet-NSDI-2026.pdf)
+サーバーレスデプロイメントを安全に行うための軽量な機密コンピューティングシステム Wallet。CVM 内でのネスト型の機密実行と各関数を最小限のトラストレット(trustlet)として実行することでTCBを小さくする
 
 ### 2025/08/16
 *[Detecting time drifts for securing Proof of Hardware Time in blockchain [Microprocessors and Microsystems, 2025]](https://www.sciencedirect.com/science/article/pii/S0141933125000535)
