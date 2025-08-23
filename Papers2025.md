@@ -2,6 +2,47 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/08/23
+*[Serverless Functions Made Confidential and Efficient with Split Containers [USENIX Sec25]]
+(https://usenix.org/system/files/usenixsecurity25-shi-jiacheng.pdf)
+サーバーレスコンピューティングでは少ないOS 機能で十分なため、CVM 内に機能指向 OS (マイクロカーネル + Lib OS)で実装するCoFunc。
+ソース https://figshare.com/articles/software/CoFunc_Artifacts/28234346
+
+*[Dorami: Privilege Separating Security Monitor on RISC-V TEEs [USENIX Sec25]
+](https://usenix.org/system/files/usenixsecurity25-kuhne.pdf)
+RISC-VのMachine Modeで走るコードをSecure MonitorとFirmwareに分割するDRAMI。Machine Modeに入る際には必ずSecure Monitorを通る。
+Github https://github.com/dorami-riscv
+
+*[TETD: Trusted Execution in Trust Domains [USENIX Sec 25]](
+https://usenix.org/system/files/usenixsecurity25-wang-zhanbo.pdf)
+Intel TDXのTrust Domainsでresource separationを使ってOSより特権の高い領域を作るTETD。Page Table管理するVMMのレベルで分けるようだ。
+ソースコード https://figshare.com/articles/software/TETD/29262146/1
+
+*[TDXploit: Novel Techniques for Single-Stepping and Cache Attacks on Intel TDX [USNIEX Sec25]](https://usenix.org/system/files/usenixsecurity25-rauscher.pdf)
+Intel TDX に対するシングルステップ攻撃。clflush が防御を回避しTDX ゲスト物理メモリに対する Flush+Flush 攻撃を可能にする。
+github https://github.com/isec-tugraz/TDXploit
+
+*[Transparent Attested DNS for Confidential Computing Services [USENIX Sec25]](
+https://usenix.org/system/files/usenixsecurity25-delignat-lavaud.pdf)
+attested DNS (aDNS)の提案。
+TLSの確認にAttestationを入れる話に加えてAttestationのVerification状報をDNSに入れる。
+ソースコード https://zenodo.org/records/16421073
+
+*[Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures [USENIX Sec35]](https://www.usenix.org/system/files/usenixsecurity25-ghinani.pdf)
+PIM (Process in Memory)デバイスとTEEをmulti-party computation (MPC)組み合わせる。
+ソース https://zenodo.org/records/14736864
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 ### 2025/08/16
 *[Detecting time drifts for securing Proof of Hardware Time in blockchain [Microprocessors and Microsystems, 2025]](https://www.sciencedirect.com/science/article/pii/S0141933125000535)
 ブロックチェーンでプルーフ・オブ・ハードウェア・タイム（PoHT）をArm TrustZoneとTPMで実現する話。
