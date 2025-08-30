@@ -2,6 +2,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/08/30
+*[SecureQNN: Shielding the Intellectual Property of QNNs in TinyML Systems [IEEE IoT Journal 25]](https://ieeexplore.ieee.org/abstract/document/11130497)
+Cortex-MのTrustZone-Mで量子化ニューラルネットワーク (QNN) の不正な複製に対する保護を強化するフレームワークSecureQNN。by Sandro Pinto先生
+
+*[Heracles: Chosen Plaintext Attack on AMD SEV-SNP [CCS25]](https://www.shwetashinde.org/publications/heracles_ccs25.pdf)
+SEV-SNPでは
+①ハイパーバイザは暗号化ゲストページをDRAM内で移動
+②そのページは再暗号化
+③再暗号化は決定的
+これで選択平文オラクル(chosen plaintext oracle)を作り出す。
+面白い！
+https://github.com/heracles-attack
+
+*[FC-TEE: Lightweight Trusted Execution Environment for Low-Cost UAV Flight Control Systems [IEEE IoT Journal25]](https://ieeexplore.ieee.org/abstract/document/11131189)
+ドローン向けに作られたFC-TEE。特権タスクと共通タスクに分け、FC-TEEで特権タスクを実行。
+
+*[Escorting the Confidentiality and Integrity of UAVs: What Exactly Can Trusted Execution Environment Ofer? [ACM Comp Survey 25]](https://dl.acm.org/doi/pdf/10.1145/3763788)
+ドローンでTEE(Trusted Execution Environment)を使うことのサーベイ。
+
+*[Trust and Verify: Formally Verified and Upgradable Trusted Functions [ICSME 2025]](https://people.kth.se/~musard/research/pubs/icsme25.pdf)
+計算関数の挙動が望ましい機能に適合することを保証する手法(formal specification)とRemote Attestationの融合。同僚だったCyrille Arthoの論文。
+github https://github.com/marbirg/trust_and_verify_upgradable_trusted_functions
+
 ### 2025/08/23
 *[Attestation of Distributed Applications [ Aalto University 25]](
 https://aaltodoc.aalto.fi/server/api/core/bitstreams/65adc71a-b148-413b-b305-78c670d8611c/content)
