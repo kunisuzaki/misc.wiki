@@ -43,13 +43,15 @@
 
 
 ### Open Source Tool
+* [Gooogle Project Oak](https://github.com/project-oak/oak)
 * [SNP-Guard](https://github.com/SNPGuard/snp-guard)
 * [Fraunhofer-AISEC/CMC (Connector Measurement Component)](https://github.com/Fraunhofer-AISEC/cmc)
 * [TickTock, Trustless Attestation Verification With Zero-Knowledge Proofs](https://github.com/tiktok-privacy-innovation/trustless-attestation-verification)
-* [IBM, ACE(Assured Confidential Execution)-RISCV](https://github.com/IBM/ACE-RISCV)
 * [JANUS Remote Attestation](https://sites.google.com/view/janus-ra)
 * [Trsutee Attestation Service](https://github.com/confidential-containers/trustee/tree/main/attestation-service)
 * [TrustFlow Attestation](https://github.com/asterinas/trustflow/tree/main/trustflow/attestation)
+* [IBM, ACE(Assured Confidential Execution)-RISCV](https://github.com/IBM/ACE-RISCV)
+* [Veraison Arm CCA Attestation](https://github.com/veraison/cca-realm-measurements)
 
 ### Arm CCA (Confidential Computing Architecure)
 
