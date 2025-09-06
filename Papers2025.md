@@ -3,6 +3,34 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/08/30
+*[Reimagining the Usermode Process Space by Utilizing Hardware-Enforced Sub-Process Isolation [IEEE International Conference on Cyber Security  and Resilience (CSR25)]](https://ieeexplore.ieee.org/abstract/document/11130175)
+TEEを使ったサブプロセス分離モデルを提案。
+実行の整合性を保証する。
+
+*[Latte: Layered Attestation for Portable Enclaved Applications [IEEE Euro S&P 25]](https://ieeexplore.ieee.org/abstract/document/11129364)
+異種TEEで移植可能なTEEアプリのために移植可能な中間表現(IR)ではNested Attestationが使われるが、識別のためにポータブルID(portable identities)を導入したLatte
+
+*[Trust or Bust: Reinforcing Trust-Aware Path Establishment with Implicit Attestation Capabilities [IEEE International Conference on Cyber Security  and Resilience (CSR25)]](https://ieeexplore.ieee.org/abstract/document/11130147)
+デバイス構成情報を開示せず暗黙的な認証をするruntime configuration verification
+
+*[Secure Privacy Control inside Clouds with AMD SEV and Nested Virtualization [COMPSAC 25]](https://ieeexplore.ieee.org/abstract/document/11126447)
+ネストされたSEV-SNPでクラウド内のプライバシー制御を可能にするSEV-trackerを提案。BitVisor、Unikernelを使う。
+光来先生。
+
+*[Hardware Authenticator Binding: A Secure Alternative to Passkeys [COMPSAC25]](https://ieeexplore.ieee.org/abstract/document/11126737)
+デバイスにバインドされた FIDO2 認証情報の仮想同期を可能にするハードウェア認証デバイスバインディング (HAB) スキームを提案。AMD SEV-SNP を使用して HAB サービスを実装。品川先生
+
+*[Complementing Confidential Computing Environment for Applications on Arm CCA [IEEE Transactions on Dependable and Secure Computing 25]](https://www.computer.org/csdl/journal/tq/5555/01/11143955/29zY9190SLm)
+Arm CCAはVM型TEEだが通常アプリを分離して実行するSHELTER。
+SHELTER [USENIX Sec 23]ベース？
+https://github.com/Compass-All/SHELTER
+
+*[MVTEE: Multi-Variant Trusted Execution for Secure Model Inference [Middleware25]](https://kailun-qin.github.io/files/mvtee_middleware25.pdf)
+MVTEEはTEEベースのモデル推論システムであり、Multi-Variant Execution (MVX) を採用。
+Intel SGX2, Intel TDX, AMD SEV でサポート。
+
+
+### 2025/08/30
 *[SecureQNN: Shielding the Intellectual Property of QNNs in TinyML Systems [IEEE IoT Journal 25]](https://ieeexplore.ieee.org/abstract/document/11130497)
 Cortex-MのTrustZone-Mで量子化ニューラルネットワーク (QNN) の不正な複製に対する保護を強化するフレームワークSecureQNN。by Sandro Pinto先生
 
