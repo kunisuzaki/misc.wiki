@@ -25,7 +25,7 @@ TrustZoneに対するサイドチャネル攻撃。
 *[Ph.D Thesis: Microarchitectural Attacks and Defenses for Isolated Domains [Graz University of Technology 2025]](https://ginerlukas.com/publications/papers/phd_thesis.pdf)
 Lukas Giner氏の博士論文。AssessorsがDaniel Gruss先生とYuval Yarom先生。
 
-*[Sweet or Sour CHERI: Performance Characterization of the　Arm Morello Platform [IEEE Workload Characterization 2025](https://eprints.whiterose.ac.uk/id/eprint/231424/1/iiswc25_cheri_workload_characterisation_on_cheribsd_morello.pdf)
+*[Sweet or Sour CHERI: Performance Characterization of the　Arm Morello Platform [IEEE Workload Characterization 2025]](https://eprints.whiterose.ac.uk/id/eprint/231424/1/iiswc25_cheri_workload_characterisation_on_cheribsd_morello.pdf)
 Capability CPUであるCHERIの包括的な性能評価。
 ポインタ操作が多い処理やメモリ依存度の高いワークロードで高コスト。
 
