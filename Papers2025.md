@@ -6,9 +6,68 @@
 *[FlashAttest: Self-attestation for Low-end Internet of Things via Flash Devices [IEEE Trans. Info. Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11153507)
 Remote Attestationでは応答まで処理が停止する。Self-Attestationで非同期だが付加的なハードが必要な問題を解決するFlashAttest
 
+*[Securing Private Federated Learning in a Malicious Setting: A Scalable TEE-Based Approach with Client Auditing [arXiv25]](https://arxiv.org/pdf/2509.08709)
+差分プライバシーの連合学習にclient auditingとしてSGXのplanner enclaveを入れる方式提案。
+LineYahooの高木さん＆長谷川さん
+
+*[Similarity-aware Defense Scheme for Online Brute-force Attacks in Encrypted Deduplication [IEEE Trans. Dependable & Secure Computing25]](https://www.computer.org/csdl/journal/tq/5555/01/11160663/29Xd7ThnrMY)
+暗号重複排除で使うMessage-Locked Encryption (MLE)の欠点を補うSimilarity-Aware Defense Scheme (SADS)の提案。
+
+*[類似論文Accelerating Encrypted Deduplication via SGX [USENIX ATC 21]](https://www.usenix.org/system/files/atc21-ren-yanjing.pdf)
+SGXDedupのページ。ここでもmessage-locked encryption (MLE)を使っている。
+http://adslab.cse.cuhk.edu.hk/software/sgxdedup/
+
+*[Is ARM's TrustZone Trustable for Confidentiality Protection?](https://www.taylorfrancis.com/chapters/edit/10.1201/9781003510949-11/arm-trustzone-trustable-confidentiality-protection-tianhong-xu-yunsi-fei)
+TrustZoneに対するサイドチャネル攻撃。
+元ネタは
+[TrustZoneTunnel: A Cross-World Pattern History Table-Based Microarchitectural Side-Channel Attack [HOST24]](https://ieeexplore.ieee.org/document/10545376)
+
+*[Ph.D Thesis: Microarchitectural Attacks and Defenses for Isolated Domains [Graz University of Technology 2025]](https://ginerlukas.com/publications/papers/phd_thesis.pdf)
+Lukas Giner氏の博士論文。AssessorsがDaniel Gruss先生とYuval Yarom先生。
+
+*[Sweet or Sour CHERI: Performance Characterization of the　Arm Morello Platform [IEEE Workload Characterization 2025](https://eprints.whiterose.ac.uk/id/eprint/231424/1/iiswc25_cheri_workload_characterisation_on_cheribsd_morello.pdf)
+Capability CPUであるCHERIの包括的な性能評価。
+ポインタ操作が多い処理やメモリ依存度の高いワークロードで高コスト。
+
+*[Doctor paper: Trustworthy Software States through Attestation and Secure Updates [Linköping University 2025]](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1997850&dswid=-2767)
+
+*[Dstack: A Zero Trust Framework for Confidential Containers [arXiv 25]](https://arxiv.org/pdf/2509.11555)
+Web3 アプリをTEEで実行する際にセキュリティの信頼性、検閲耐性、ベンダー独立性が求められる。これを解決する①Portable Confidential Containers,②Verifiable Domain Managementの提案。
+
 
 ### 2025/09/13
+*[kvTZ: TrustZone Virtualization for Commodity Arm-based Platforms [IEEE Trans. Dependable&Secure 2025]](
+https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11150578)
+例外レベル多重化 (exception-level multiplexing)を導入し、VM環境でTrustZoneを使えるようにする。
+類似研究もvTZ [UENIX Sec 17], LTZVisor, Protected KVM
+
+*[類似研究
+:TrustZoneを仮想化するのが
+(https://usenix.org/conference/usenixsecurity17/technical-sessions/presentation/hua)
+
+LTZVisorはLightweight TrustZone-assisted Hypervisor(
+https://github.com/tzvisor/ltzvisor)
+[https://drops.dagstuhl.de/storage/00lipics/lipics-vol076-ecrts2017/LIPIcs.ECRTS.2017.4/LIPIcs.ECRTS.2017.4.pdf]
+
+[Protected KVM(pPVM)](https://security.googleblog.com/2025/08/Android-pKVM-Certified-SESIP-Level-5.html)はSESIP Level 5をとり、VMをSecureWorldで実行
+
 *[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 
 ### 2025/09/06
 *[Reimagining the Usermode Process Space by Utilizing Hardware-Enforced Sub-Process Isolation [IEEE International Conference on Cyber Security  and Resilience (CSR25)]](https://ieeexplore.ieee.org/abstract/document/11130175)
