@@ -51,23 +51,31 @@ https://github.com/tzvisor/ltzvisor)
 
 [Protected KVM(pPVM)](https://security.googleblog.com/2025/08/Android-pKVM-Certified-SESIP-Level-5.html)はSESIP Level 5をとり、VMをSecureWorldで実行
 
-*[
+*[Using Recursive Attestation to Scale Trust in Modern Heterogeneous Cloud Architectures [ApSys25]](
+https://doc.ic.ac.uk/~lvilanov/publications/files/apsys25_idcaps.pdf)
+プラットフォームとアプリケーションレベルのアテステーションを切り離す再帰的アテステーションフレームワーク。
+scale-out attestationパラダイムを提示。
 
-*[
+*[LSAVO: Lightweight and Secure Attestation for Vehicle OBUs without Special Hardware [IEEE Vehicular Tech 25]
+(https://ieeexplore.ieee.org/abstract/document/11147148)
+車載の多量のデバイスのアテステーションにはTPM, PKI, PUFは重過ぎる。コンテンツベースの疑似ランダムトラバーサルを採用した軽量アテステーション。
 
-*[
+*[TESLA: Trusted Execution Support for Legacy Embedded Applications [TCHES 25]](
+https://tches.iacr.org/index.php/TCHES/article/view/12433)
+組み込みシステムのレガシーアプリケーションをサポートするように設計されたTEEであるTESLA。
 
-*[
+*[VIMA: A Privacy-Preserving Integrity Measurement Architecture for Containerized Environments [TCHES 25]
+(https://tches.iacr.org/index.php/TCHES/article/view/12437)
+現状のLinux IMAはコンテナに向かない。改良したVirtual IMA (VIMA) はネストされた Merkle ツリーを使用する VIMA のTwo-Tree Architecture (2TA)
 
-*[
+*[AttestLLM: Efficient Attestation Framework for Billion-scale On-device LLMs [arXiv25]](
+https://arxiv.org/pdf/2509.06326)
+10億個に及ぶデバイス上のLLMのアテステーション。
+Llama、Qwen、Phi などオンデバイス利用ケースにおける広範な概念実証評価。
 
-*[
-
-*[
-
-*[
-
-
+*[Reinforcing Secure Live Migration through Verifiable State Management [arXiv25]
+(https://arxiv.org/pdf/2509.05150)
+TEE上のTA(Trusted Application)のマイグレーションは完全性検証など固有の課題がある。これを解決するTALOSの提案。
 
 ### 2025/09/06
 *[Reimagining the Usermode Process Space by Utilizing Hardware-Enforced Sub-Process Isolation [IEEE International Conference on Cyber Security  and Resilience (CSR25)]](https://ieeexplore.ieee.org/abstract/document/11130175)
