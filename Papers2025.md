@@ -2,6 +2,14 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/09/20
+*[FlashAttest: Self-attestation for Low-end Internet of Things via Flash Devices [IEEE Trans. Info. Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11153507)
+Remote Attestationでは応答まで処理が停止する。Self-Attestationで非同期だが付加的なハードが必要な問題を解決するFlashAttest
+
+
+### 2025/09/13
+*[
+
 ### 2025/09/06
 *[Reimagining the Usermode Process Space by Utilizing Hardware-Enforced Sub-Process Isolation [IEEE International Conference on Cyber Security  and Resilience (CSR25)]](https://ieeexplore.ieee.org/abstract/document/11130175)
 TEEを使ったサブプロセス分離モデルを提案。
