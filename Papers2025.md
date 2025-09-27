@@ -2,6 +2,36 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/09/27
+*[Confidential Container Groups:Implementing confidential computing on Azure container instances [ACM Qeue24]](https://spawn-queue.acm.org/doi/pdf/10.1145/3664293)
+Azureで活用されているConfidential Containerの基盤技術であるParma。Remote Attestationを活用してポリシーを強要する技術。
+
+*[Asure Parmaの詳細論文 Parma: Confidential Containers via Attested Execution Policies [arXiv23]](https://arxiv.org/pdf/2302.03976)
+ソースコードは
+https://github.com/microsoft/hcsshim/tree/main/pkg/securitypolicy
+
+*[When to Attest? Intra- and Post-Handshake Attestation for IoT Swarms [IEEE Conference on Standards for Communications and Networking (CSCN25)]](https://inria.hal.science/hal-05263952/document)
+①ハンドシェイク内アテステーションを②ハンドシェイク後アテステーションの比較調査。
+
+*[Azure Secure Hardware Architecture : A Robust Security Foundation for Cloud Workloads [2025 IEEE Hot Chips 37 Symposium (HCS)]](https://www.computer.org/csdl/proceedings-article/hcs/2025/11154393/2a5efvLugVi)
+Azure Integrated HSMの解説
+[Securing Azure infrastructure with silicon innovation](https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/securing-azure-infrastructure-with-silicon-innovation/4293834)
+
+*[TickTock: Verified Isolation in a Production Embedded OS [SOSP25]](https://ranjitjhala.github.io/static/sosp25-ticktock.pdf)
+バグを構造的に排除した Tock OSのフォーク TickTockではRust 検証器である Flux を用いて、プロセス分離を形式検証する（検証時間はわずか 30 秒）。
+
+*[Tock OS](https://tockos.org/) の解説。
+[Rustをフル活用したリアルタイムOS「Tock」の特異性](https://monoist.itmedia.co.jp/mn/articles/2112/27/news045.html)
+[Rustで書かれたRTOS ”Tock embedded OS”を試してみた](https://zenn.dev/hiyashiame/articles/rust-embedded-tock_1)
+
+*[Porting System Software to CHERI: Lessons from Porting CRuby [日本ソフトウェア科学会第 42 回大会 2025]](https://jssst.or.jp/files/user/taikai/2025/papers/4a-4-R.pdf)
+CapabilityハードウェアであるCHERIにCRubyをポートした話。
+
+*[Agora: Trust Less and Open More in Verification for Confidential Computing [OOPSLA 25]](https://users.cs.duke.edu/~dz132/pub/Agora25.pdf)
+Confidential Computingではコードに対してセキュリティ保証していない。フォールトアイソレーション、サイドチャネル緩和ポリシーなどを含んだAgora
+Github https://github.com/ya0guang/agora
+
+
 ### 2025/09/20
 *[FlashAttest: Self-attestation for Low-end Internet of Things via Flash Devices [IEEE Trans. Info. Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11153507)
 Remote Attestationでは応答まで処理が停止する。Self-Attestationで非同期だが付加的なハードが必要な問題を解決するFlashAttest
