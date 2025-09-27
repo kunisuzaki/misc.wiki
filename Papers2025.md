@@ -31,6 +31,8 @@ CapabilityハードウェアであるCHERIにCRubyをポートした話。
 Confidential Computingではコードに対してセキュリティ保証していない。フォールトアイソレーション、サイドチャネル緩和ポリシーなどを含んだAgora
 Github https://github.com/ya0guang/agora
 
+*[Confidential LLM Inference: Performance and Cost Across CPU and GPU TEEs [arXiv 25]](https://arxiv.org/pdf/2509.18886)
+CPU と GPU の両方における最新の TEE を用いた機密 LLM（cLLM）の性能と実用性を包括的に実証
 
 ### 2025/09/20
 *[FlashAttest: Self-attestation for Low-end Internet of Things via Flash Devices [IEEE Trans. Info. Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11153507)
