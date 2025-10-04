@@ -2,6 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/10/04
+*[Post-Quantum Trusted Computing: Architectural Approaches, Standardization, and Open Challenges in the Quantum Era [2025]](https://www.preprints.org/frontend/manuscript/663b5279b03b2db480b389b7077f7ff8/download_pub)
+耐量子暗号をTPMに入れるアプローチ、標準化、問題点などのまとめ。
+
+*[A New vTPM Architecture with Strong Isolation for the Cloud [International Conference on Algorithms and Architectures for Parallel Processing 2025]](https://www.imt-atlantique.fr/en/research-innovation/scientific-publications/5287039)
+Intel SGX で動作する安全な vTPM。コードが欲しい。
+
+*[heRVé: towards a formally verified RISC-V processor with security mechanisms [Workshop on Hardware-Supported Software Security 2025]](https://inria.hal.science/hal-05274107/document)
+シャドウスタックを備えたRISC-Vプロセッサでハードウェア記述言語 Kôika(Rcoqベース)によるシャドウスタックの形式的検証
+
+*[The Design and Implementation of a Virtual Firmware Monitor [SOSP25]](https://charlycst.github.io/papers/virtual-firmware-monitor.pdf)
+CPUの最上位特権を仮想化し、ファームウェアをユーザ空間で実行する”Miralis”。
+なんだが面白そう。
+VisionFive 2やHiFive Premier P550で使えるのならオープンソースにしてほしい。
+
+*[TRUSTCHECKPOINTS: Time Betrays Malware for Unconditional Software Root of Trust [arXiv25]](https://arxiv.org/pdf/2509.22762)
+形式モデルに基づいて無条件のソフトウェアの信頼の基点を確立する初のシステム。
+ARM Cortex-A53で実装。
+これも面白しろそう。
+
+*[A Symmetric Searchable Encryption Scheme with Forward and Backward Privacy Based on VBTree [Privacy Computing and Data Security (PCDS25)]](https://www.computer.org/csdl/proceedings-article/pcds/2025/774600a304/2aplSbhckP6)
+検索可能暗号で前方プライバシーと後方プライバシーをサポートする。bloom filterとIntel SGXを使ってVBTreeを改良。
+
+*[Building Confidential Accelerator Computing Environment for Arm CCA [IEEE Trans. DEPENDABLE AND SECURE COMPUTING25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11184878)
+Arm CCAにおける機密アクセラレータ計算を支援するための「CAGE」を提案。
+これも面白そう。
+
 ### 2025/09/27
 *[Confidential Container Groups:Implementing confidential computing on Azure container instances [ACM Qeue24]](https://spawn-queue.acm.org/doi/pdf/10.1145/3664293)
 Azureで活用されているConfidential Containerの基盤技術であるParma。Remote Attestationを活用してポリシーを強要する技術。
