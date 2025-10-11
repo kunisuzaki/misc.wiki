@@ -3,6 +3,42 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/10/04
+*[CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices [SOSP25]](
+https://dl.acm.org/doi/abs/10.1145/3731569.3764844)
+Cambridge大が開発されているCHERIのRealTimeOSの話らしい。どのRealTimeOSがベースか知りたい。
+
+*[Privacy-preserving Remote Attestation of pods in Kubernetes [POLITECNICO DI TORINO 2025]](
+https://webthesis.biblio.polito.it/36992/1/tesi.pdf)(https://t.co/1cKBCEhHrY)
+TPMベースのLinux IMA (Integrity Measurement Architecture)ログが他のアプリケーションに関する情報を意図せず漏洩させる可能性を考慮が面白い。
+
+*[JWT Back to the futureOn the (ab)use of JWTs in IoT transactions [LIGHTWEIGHT CRYPTOGRAPHY FOR SECURITY & PRIVACY (LightSEC 2025)]]
+(https://horizon-orshin.eu/wp-content/uploads/2025/09/Back2TheFuture.pdf)
+JWT標準の弱点を突いたサプライチェーン攻撃。
+Secure Element (SE)があってもダメって言うところが面白い。
+
+*[Battering RAM: Low-Cost Interposer Attacks on Confidential Computing via Dynamic Memory Aliasing [IEEE S&P26]](
+https://vanbulck.net/files/oakland26-batteringram.pdf)
+SGXやSEV-SNPのCPUに対してアドレス線を動的に改変して現在のTEEが行うエイリアシングチェックを回避する攻撃。By KU Leuven
+
+*[COSMOS: RL-Enhanced Locality-Aware Counter Cache Optimization for Secure Memory [MICRO25]](
+http://cs.iit.edu/~scs/assets/files/geng2025_COSMOS.pdf)
+AES-CTR 暗号化を採用したセキュアメモリシステムの効率化COSMOS（Counter Optimized Secure Memory Operation Scheme）の論文。
+
+*[TPM-Based Continuous Remote Attestation and Integrity Verification for 5G VNFs on Kubernetes [arXiv25]](
+https://arxiv.org/pdf/2510.03219)
+Kubernetes上に展開されたコア5Gコンポーネント(AMF,SMF,UPFなど)向けのTPM 2.0ベース継続的リモートアテステーション手法。
+Keylimeが使われている。
+
+*[Perspicuity of Attestation Mechanisms in Confidential Computing [Technische Universität Dresden 2025]](
+https://researchgate.net/profile/Muhammad-Sardar-6/publication/396245726_Perspicuity_of_Attestation_Mechanisms_in_Confidential_Computing_Validation_of_TLS_13_Key_Schedule/links/68e43c99ffdca73694b5b9ae/Perspicuity-of-Attestation-Mechanisms-in-Confidential-Computing-Validation-of-TLS-13-Key-Schedule.pdf)
+Muhammad Usama Sardarさんの博士論文。
+PDFはTLSのKey Scheduleのみの部分みたい。
+
+*[
+
+
+
+### 2025/10/04
 *[Post-Quantum Trusted Computing: Architectural Approaches, Standardization, and Open Challenges in the Quantum Era [2025]](https://www.preprints.org/frontend/manuscript/663b5279b03b2db480b389b7077f7ff8/download_pub)
 耐量子暗号をTPMに入れるアプローチ、標準化、問題点などのまとめ。
 
