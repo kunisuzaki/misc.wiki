@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/10/04
+### 2025/10/11
 *[CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices [SOSP25]](
 https://dl.acm.org/doi/abs/10.1145/3731569.3764844)
 Cambridge大が開発されているCHERIのRealTimeOSの話らしい。どのRealTimeOSがベースか知りたい。
@@ -34,9 +34,15 @@ https://researchgate.net/profile/Muhammad-Sardar-6/publication/396245726_Perspic
 Muhammad Usama Sardarさんの博士論文。
 PDFはTLSのKey Scheduleのみの部分みたい。
 
-*[
+*[Why Software Signing (Still) Matters: Trust Boundaries in the Software Supply Chain [arXiv25]](https://arxiv.org/pdf/2510.04964)
+ソフトウェア署名はミラー、プロキシなど配布モードに対する信頼モデルが必要で、署名がいつレジストリ管理の外側に信頼を拡張する。
+ちょっと面白そう。
 
+*[Dynamic Detection of Vulnerable DMA Race Conditions [CCS25]](https://download.vusec.net/papers/dmaracer_ccs25.pdf)
+DMAがアクセスするメモリはドライバとデバイスで共有されるため、競合状態（race condition）が発生する可能性がある。動的検出器「DMARacer」を提案。
 
+*[Attestation-Based SBOM Integrity Verification for Secure and Transparent Software Supply Chains [Asia-Pacific Network Operations and Management Symposium (APNOMS25)]](https://ieeexplore.ieee.org/abstract/document/11181389)
+既存のSBOM整合性検証方法は、生成後の改ざん検出のみで作成時に真正性が見えない。
 
 ### 2025/10/04
 *[Post-Quantum Trusted Computing: Architectural Approaches, Standardization, and Open Challenges in the Quantum Era [2025]](https://www.preprints.org/frontend/manuscript/663b5279b03b2db480b389b7077f7ff8/download_pub)
