@@ -8,8 +8,7 @@
 現時点におけるRISC-VのTEEおよびセキュアエンクレーブの全体像を整理し、それぞれのアーキテクチャ原理、強み、弱点を分析。
 
 *[A System Framework to Symbolically Explore Intel TDX Module Execution [CCS25] long version](https://pansilup.github.io/TDXplorer-ccs25(long-version).pdf)
-Intel TDXハードウェアを必要とせずni
-TDXモジュール（ Intel TDXのソフトウェアTCB）を実行・解析するためのフレームワークのTDXProrer
+Intel TDXハードウェアを必要とせずTDXモジュール（ Intel TDXのソフトウェアTCB）を実行・解析するためのフレームワークのTDXProrer
 https://github.com/KRoverSystems/TDXplorer
 
 *[Implementing a Persistent Key-Value Store in a Tamper-Resistant Device for SGX Enclave Applications [APSys 25]](https://dl.acm.org/doi/abs/10.1145/3725783.3764401)
@@ -24,10 +23,30 @@ SGXではSealingやMonotonic Counterを想定した暗号ストレージがあ�
 SPLASH25で行われたFrank Piessens(KU Leuven)先生のKeynote。
 聞きたい。
 
-*[
+*[New Approaches to Data Protection in the Cloud [IEEE  (IcETRAN 2025)]](https://www.etran.rs/2025/E_ZBORNIK_IcETRAN_2025/039_RTI2.1_201-212.pdf)
+AMD SEV-SNP, Intel TDX, Arm CCAなどを開設するサーベイ的な論文。
 
-*[
+*[Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey [arXiv25]](https://arxiv.org/pdf/2510.10436)
+耐量子暗号のサーベイ論文。
+ACM Computing Survey論文のような。
 
+*[Understanding the Latency-Security Tradeoff: TEE-based Confidential Computing for Streaming Workloads [IEEE (ICNP25)]](https://www.computer.org/csdl/proceedings-article/icnp/2025/11192400/2aMnFLnuLbW)
+Pravega, Kafka,Pulsarなど高スループットかつ低レイテンシのデータ処理をTEEで動かした場合の調査。
+SGXのSCONEベースのようだ。
+
+*[Modern iOS Security Features--A Deep Dive into SPTM, TXM, and Exclaves [arXiv25]](https://arxiv.org/pdf/2510.09272)
+iOSで2023年に導入されたSecure Page Table Monitor(SPTM)の解説。Exclaves(排他的実行領域)の導入。
+compartmentalized MicroKernel Architectureらしい。
+
+*[ITERATOR: Interruptible Remote attestation through Cuckoo filters [IEEE Internet of Things Journal 25]](https://ieeexplore.ieee.org/abstract/document/11202508)
+組込み用のRemote Attestation
+
+*[Proof of Cloud: Data Center Execution Assurance for Confidential VMs [arXiv25]](https://arxiv.org/pdf/2510.12469)
+Data Center Execution Assurance(DCEA)の提案。
+CVMとその基盤プラットフォームをvTPMベースの測定情報で強く結びつけることで、両者が同一の物理シャーシ上に存在することを保証。
+
+*[Using FIDO-based Authentication to Improve the Security of Software Supply Chains [JIP 25]](https://www.jstage.jst.go.jp/article/ipsjjip/33/0/33_708/_pdf)
+Sigstoreシステムに対してFIDO (Fast IDentity Online)ベースの拡張を提案。署名プロセス自体に認証データを埋め込む。
 
 ### 2025/10/11
 *[CHERIoT RTOS: An OS for Fine-Grained Memory-Safe Compartments on Low-Cost Embedded Devices [SOSP25]](
