@@ -17,7 +17,7 @@ SGXではSealingやMonotonic Counterを想定した暗号ストレージがあ�
 *[Implementing a Persistent Key-Value Store in a Tamper-Resistant Device for SGX Enclave Applications [APSys 25]](https://dl.acm.org/doi/abs/10.1145/3725783.3764401)
 SGXではSealingやMonotonic Counterを想定した暗号ストレージがあるがプロトコルが複雑。耐タンパーデバイスを用いた永続ストレージの実装。新城先生
 
-*[Secure Boot Architectures for Embedded Systems and IoT Devices [ResarchGate25](https://www.researchgate.net/profile/Itunuoluwa-Adegbola/publication/396354393_Secure_Boot_Architectures_for_Embedded_Systems_and_IoT_Devices/links/68e79713ffdca73694b6701e/Secure-Boot-Architectures-for-Embedded-Systems-and-IoT-Devices.pdf)
+*[Secure Boot Architectures for Embedded Systems and IoT Devices [ResarchGate25]](https://www.researchgate.net/profile/Itunuoluwa-Adegbola/publication/396354393_Secure_Boot_Architectures_for_Embedded_Systems_and_IoT_Devices/links/68e79713ffdca73694b6701e/Secure-Boot-Architectures-for-Embedded-Systems-and-IoT-Devices.pdf)
 
 *[Software Stacks for Confidential Computing Hardware (Keynote) [SPLASH 2025]](https://2025.splashcon.org/details/splash-2025-keynotes/2/Software-Stacks-for-Confidential-Computing-Hardware) [サイト](https://2025.splashcon.org/details/splash-2025-keynotes/2/Software-Stacks-for-Confidential-Computing-Hardware)
 SPLASH25で行われたFrank Piessens(KU Leuven)先生のKeynote。
