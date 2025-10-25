@@ -3,6 +3,46 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 
+### 2025/10/25
+*[Towards Trusted Service Monitoring: Verifiable Service Level Agreements [arXiv 25]](https://arxiv.org/pdf/2510.13370)
+サービスレベルアグリーメント（SLA）の監視をTEEとゼロ知識証明を組み合わせ。
+github ソース https://github.com/ferjcast/Verifiable-SLAs/
+評価は [Phala Network Confidential VM](https://phala.com/confidential-vm)
+
+*[AccNimbus: Scalable Proofs of Data Possession for Cloud Storage [HASP25]](https://www.cs.wm.edu/~smherwig/pub/25-hasp-accnimbus.pdf)
+クラウドの大容量データをランダムサンプルを確率的に監査する証明可能データ保有(Provable Data Possession)をリモートのTEE(AMD SEV-SNP)で行う方式。
+TEE活用して面白い。
+
+*[A Close Look at RMP Entry Caching and Its Security Implications in SEV-SNP [HASP25]](https://dl.acm.org/doi/full/10.1145/3768725.3768727)
+AMD SEV-SNPの持つReverse Map Table (RMP)はTLBだけではなくL1DやL2データキャッシュにも保持されて、キャッシュ悪用の脆弱性あり。
+
+*[AEX-NStep: Probabilistic Interrupt Counting Attacks on Intel SGX [IEEE SP26]](https://arxiv.org/pdf/2510.14675)
+決定的な単一ステップを防ぐことを目的とした Intel SGX の ISA 拡張 AEX-Notifyを使った割込みカウント。ECDSA 鍵漏洩攻撃に使う。
+ソース
+https://zenodo.org/records/17338383
+https://github.com/Jumpst3r/AEX-NStep
+
+*[Comprehensive Performance Evaluation of Microservices on Confidential Containers in Mutli-access Edge Computing Environments [IEEE Cloud Engineering (IC2E25)]](https://ieeexplore.ieee.org/abstract/document/11196384)
+クラウドのConfidential Containers(CoCo)の性能評価。Kata Containersで評価。豊橋技科大と産総研
+
+*[ccAI: A Compatible and Confidential System for AI Computing [Micro25]](https://dl.acm.org/doi/pdf/10.1145/3725843.3756104)
+CPU,GPUを混在させたConfidential xPU computingではデータ漏洩の問題の問題ある。PCIe Security Controller(PCIe-SC)を提案。
+Fig 1のConfidental Computing比較がよい。
+
+*[Burning Fetch Execution: A Framework for Zero-Trust Multi-party Confidential Computing [GENZERO Workshop 25]](https://link.springer.com/content/pdf/10.1007/978-981-95-1050-4.pdf#page=201)
+TEEの隔離実行やメモリ暗号ではまだまだdata in-useを守れない。実行後にすぐ消去するBurning Fetch eXecution(BFX)パラダイム を提案。
+先進的研究！
+
+*[Remote Attestation of User-Space Applications at Runtime [Aalto University 25]](https://aaltodoc.aalto.fi/server/api/core/bitstreams/f13d138b-8ee5-435c-99e4-d576196a61cb/content)
+Linux のeBPF ベースのシステムコールトレーシングとDilithium署名を活用したRuntime Attestationの提案。
+
+*[T-Time: A Fine-Grained Timing-Based Controlled-Channel Attack Against Intel TDX [ESORICS 2025]](https://link.springer.com/chapter/10.1007/978-3-032-07894-0_17)
+Intel TDXで連続するページフォールト間の間隔である滞留時間を正確に測定し、MbedTLSから4096ビットのRSA秘密鍵を抽出するT-Time
+
+*[Unobservable Contracts from Zerocash and Trusted Execution Environments [ePrint 25]](https://eprint.iacr.org/2025/1965.pdf)
+Bitcoin や Ethereum よりプライバシーを重視したZerocashの機密性と匿名性に加え、TEEの検証可能性(verifiability)と柔軟性(flexibility)を組み合わせるアプローチ
+
+
 ### 2025/10/18
 *[A Survey of RISC-V Secure Enclaves andTrusted Execution Environments [Priprint org 25]](https://www.preprints.org/frontend/manuscript/b2df1b90473722a843f0aa714c5282af/download_pub)
 現時点におけるRISC-VのTEEおよびセキュアエンクレーブの全体像を整理し、それぞれのアーキテクチャ原理、強み、弱点を分析。
