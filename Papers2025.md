@@ -39,8 +39,12 @@ https://github.com/THU-HAS/ghostcache
 *[Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era [Chips25]](https://www.mdpi.com/2674-0729/4/4/44)
 Intel, AMD, ARMのアーキテクチャ比較。
 
-*[
+*[Toward Process-Level TEEs with OS Compatibility and Minimal TCB [SOSP25 Poster]](https://www.os.is.s.u-tokyo.ac.jp/papers/posters/2025-sosp-wu-abstract.pdf)
+Confidential VM内でカーネルから攻撃であるIago Attackを防ぐためにsyscall mediatorをSEV-SNPのVIMLに入れる話らしい。面白い。
+東大品川研。
 
+*[Enhancing Protection Against Code Reuse Attacks on IoT Devices by Randomizing Function Addresses [IEEE ACCESS 25]](https://ieeexplore.ieee.org/document/11218855)
+IoTでは同じコードが使われるのでFunction Address Reordering (FAR)とObject Address Reordering (OAR)をいれる話。岡山大山内先生。
 
 
 ### 2025/10/25
