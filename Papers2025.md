@@ -2,6 +2,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/01
+*[TEE.fail: Breaking Trusted Execution Environments via DDR5 Memory Bus Interposition [IEEE SP26]](https://tee.fail/files/paper.pdf)
+DDR5へのバス介入攻撃(bus interposition attacks)を使うことで、TDXやSEV-SNPの決定論的メモリ暗号化に介在してAttestation Keyが抽出できる。
+
+*[SecureInfer: Heterogeneous TEE-GPU Architecture for Privacy-Critical Tensors for Large Language Model Deployment [arXiv25]](https://arxiv.org/pdf/2510.19979)
+SGX+GPU(NVIDIA RTX 4090)でLLMを高速化するらしいが、Intel Core i9-14900KFには既にSGXがないと思う。
+
+*[Post-Quantum SSH: Achieving Production Performance Through Direct Algorithm Integration [MIUCC25]](https://ieeexplore.ieee.org/abstract/document/11196771)
+CRYSTALS-KyberをOpenSSHに組み込んだ話？
+Open Quantum Safe framework https://openquantumsafe.org/ ベースらしいからソースコードはこれかな
+https://github.com/open-quantum-safe/openssh/releases/tag/OQS-OpenSSH-snapshot-2025-05
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 
 ### 2025/10/25
 *[Towards Trusted Service Monitoring: Verifiable Service Level Agreements [arXiv 25]](https://arxiv.org/pdf/2510.13370)
