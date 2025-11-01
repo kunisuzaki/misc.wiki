@@ -14,17 +14,30 @@ CRYSTALS-KyberをOpenSSHに組み込んだ話？
 Open Quantum Safe framework https://openquantumsafe.org/ ベースらしいからソースコードはこれかな
 https://github.com/open-quantum-safe/openssh/releases/tag/OQS-OpenSSH-snapshot-2025-05
 
-*[
+*[Leafblower: a Leakage Attack Against TEE-Based Encrypted Databases [IEEE SP26]](https://zacharyespiritu.com/papers/leafblower-sp2026.pdf)
+マルチスナップショット外部メモリモデルにおける B+ 木を用いる TEE ベースの EDB に対するリーク攻撃。
+TEEにはGramineを使い、SQLiteを攻撃。
 
-*[
+*[ecuring Outsourced Computing With Trusted Execution Environments: A Case Study on China Secure Virtualization [IEEE Trans Network Science and Engineering 25]](https://ieeexplore.ieee.org/abstract/document/11214263)
+中国における最先端の機密仮想マシンとはHygonを指している。
+https://gitee.com/anolis/cloud-kernel/blob/devel-5.10/Documentation/x86/hygon-secure-virtualization.rst
+Confidential VM内をOverlayFSでリファクタリングすることで、悪意のあるアプリケーションを隔離
 
-*[
+*[MICROFT: Exploring and Mitigating Cross-state Control-flow Hijacking Attacks on ARM Cortex-M TrustZone [IEEE Trans Information Forensics and Security 25]](https://ieeexplore.ieee.org/abstract/document/11217201)
+Return-to-Non-Secure(ret2ns)を導入することで、Cortex-M TrustZoneの高速状態スイッチメカニズムが、非セキュア状態での権限昇格による任意コード実行に悪用される可能性がある。
+ソース　https://github.com/CactiLab/ret2ns-Cortex-M-TrustZone
 
-*[
+*[ADATA: Asymmetric Device Identifier Composition Engine Compliant Aggregate Trust Attestation [IEEE ACCESS 25]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11216378)
+Device Identifier Composition Engine(DICE) に基づく非対称型集約リモート認証スキームを提案。
+集約署名(aggregate signatures)と分散集約(distributed aggregation)を組み合わせる。
 
-*[
+*[GhostCache: Timer- and Counter-Free Cache Attacks Exploiting Weak Coherence on RISC-V and ARM Chips [CCS25]](https://www.thu-haslab.org/publication/2025-ghostcache/ccs2025ghostcache.pdf)
+L1 キャッシュの弱いコヒーレンシ(weak coherence)を悪用するGhostCache。
+RISC-V P550とCortex-A76のコード
+https://github.com/THU-HAS/ghostcache
 
-*[
+*[Comparative Review of Multicore Architectures: Intel, AMD, and ARM in the Modern Computing Era [Chips25]](https://www.mdpi.com/2674-0729/4/4/44)
+Intel, AMD, ARMのアーキテクチャ比較。
 
 *[
 
