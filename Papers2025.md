@@ -18,7 +18,7 @@ https://github.com/open-quantum-safe/openssh/releases/tag/OQS-OpenSSH-snapshot-2
 マルチスナップショット外部メモリモデルにおける B+ 木を用いる TEE ベースの EDB に対するリーク攻撃。
 TEEにはGramineを使い、SQLiteを攻撃。
 
-*[ecuring Outsourced Computing With Trusted Execution Environments: A Case Study on China Secure Virtualization [IEEE Trans Network Science and Engineering 25]](https://ieeexplore.ieee.org/abstract/document/11214263)
+*[Securing Outsourced Computing With Trusted Execution Environments: A Case Study on China Secure Virtualization [IEEE Trans Network Science and Engineering 25]](https://ieeexplore.ieee.org/abstract/document/11214263)
 中国における最先端の機密仮想マシンとはHygonを指している。
 https://gitee.com/anolis/cloud-kernel/blob/devel-5.10/Documentation/x86/hygon-secure-virtualization.rst
 Confidential VM内をOverlayFSでリファクタリングすることで、悪意のあるアプリケーションを隔離
