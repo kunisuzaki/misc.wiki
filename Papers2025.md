@@ -2,6 +2,34 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/08
+*[daptive and Efficient Dynamic Memory Management for Hardware Enclaves [SYSTOR 25]](https://dl.acm.org/doi/pdf/10.1145/3757347.3759137)
+SGX2で導入されたEnclave memoryとthreadの動的管理について。EDMM(Enclave Dynamic Memory Management)によって性能が遅くなるが、Gramineを使用して性能を回復する。
+
+*[Enabling Integrity Measurement for Secure Applications inthe Enarx Framework [Journal of Network and Systems Management 25]](https://link.springer.com/content/pdf/10.1007/s10922-025-09983-4.pdf)
+WASM on TEE (SGX or SEV-SNP)でAttestationを強化する論文。
+
+*[FAARM: Firmware Attestation and Authentication Framework for Mali GPUs [arXiv25]](https://arxiv.org/pdf/2510.22566)
+IEEE Trans. AIの論文？
+TEE+GPUの脆弱性であるMole[CSS25]のようなファームウェア改ざん攻撃を防ぐFAAM。
+EL3セキュアモニタでファームウェアのデジタル署名検証を行う
+
+組込みTEE+GPUの関連論文
+*[Building a Lightweight Trusted Execution Environment for Arm GPUs [IEEE Trans. Dependabule & Secure Computing 24]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10330747)
+
+*[CAGE: Complementing Arm CCA with GPU Extensions [NDSS24]](https://www.ndss-symposium.org/wp-content/uploads/2024-763-paper.pdf)
+github https://github.com/Compass-All/NDSS24-CAGE
+
+*[Safe and Practical GPU Computation in TrustZone [EuroSys23]](https://dl.acm.org/doi/pdf/10.1145/3552326.3567483)
+github https://github.com/bakhi/GPUReplay
+
+*[Gangi: Preventing Memory Tampering Cheats in Online Games [IPSJ JIP 25]](https://cir.nii.ac.jp/crid/1050868981231409792)
+Intel Client SGXを活用することでメモリ改ざんによるオンラインゲームのチート行為を効率的に防止する。慶応河野先生。
+
+*[It's a non-stop PARTEE! Practical multi-enclave availability through partitioning and asynchrony [ACSAC25]](https://flint.cs.yale.edu/flint/publications/partee.html)
+TEEでは可用性が問題となるが、信頼性の高い通信チャネルと時間的制約のあるシステムコールを提供することで、エンクレーブへのサービス提供が拒否されないことを保証する。
+Cortex-A TrustZoneでOP-TEEがライバル？
+
 ### 2025/11/01
 *[TEE.fail: Breaking Trusted Execution Environments via DDR5 Memory Bus Interposition [IEEE SP26]](https://tee.fail/files/paper.pdf)
 DDR5へのバス介入攻撃(bus interposition attacks)を使うことで、TDXやSEV-SNPの決定論的メモリ暗号化に介在してAttestation Keyが抽出できる。
