@@ -2,6 +2,16 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/15
+*[MtDB: A Decentralized Multi-Tenant Database for Secure Data Sharing [ePrint25]](https://eprint.iacr.org/2025/2034.pdf)
+Intel SGXを使ったデータベース MtDB。
+メタデータの調整と共有にブロックチェーンを用い、分散データアドレッシングに IPFS(InterPlanetary File System)を使うらしい。
+
+*[LASM: A Lightweight and General TEE [Advanced Parallel Processing Technologies 25]](https://dl.acm.org/doi/10.1007/978-981-95-1021-4_26)
+Security Monitorの実装が複雑で移植性が低いことを問題視した論文。隔離実行のハードウェア拡張らしい。
+論文が全体を見たい。
+
+
 ### 2025/11/08
 *[daptive and Efficient Dynamic Memory Management for Hardware Enclaves [SYSTOR 25]](https://dl.acm.org/doi/pdf/10.1145/3757347.3759137)
 SGX2で導入されたEnclave memoryとthreadの動的管理について。EDMM(Enclave Dynamic Memory Management)によって性能が遅くなるが、Gramineを使用して性能を回復する。
