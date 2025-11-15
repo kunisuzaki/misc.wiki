@@ -11,6 +11,18 @@ Intel SGXを使ったデータベース MtDB。
 Security Monitorの実装が複雑で移植性が低いことを問題視した論文。隔離実行のハードウェア拡張らしい。
 論文が全体を見たい。
 
+*[Confidential Computing for Cloud Security: Exploring Hardware based Encryption Using Trusted Execution Environments [arXiv 25]](https://arxiv.org/pdf/2511.04550)
+TEEサーベイ論文。
+
+*[Post-quantum secure authentication protocol based on OTP and TEE [The Journal of Supercomputing 25]](https://link.springer.com/article/10.1007/s11227-025-08029-5)
+ML-DSA署名(PQCleanプロジェクト)から派生したOTPスキームとTrusted Execution Environment(TEE)を組み合わせたポスト量子認証モデル
+https://github.com/PQClean/PQClean
+
+*[Evaluating Trusted Execution Environment Performance for Genome Sequence Alignment: An AMD SEV Case Study [SC workshop 25]](https://dl.acm.org/doi/abs/10.1145/3731599.3767558)
+Super Computing 25のワークショップで発表されたAMD SECのケーススタディ。ゲノム解析を行った際の性能比較。
+
+*[DNN Latency Sequencing: Extracting DNN Architectures from Intel SGX Enclaves with Single-Stepping Attacks [NDSS26]](https://chungkim.io/doc/ndss26-dls.pdf)
+SGX Enclaveで実行されるneural networkを標的とする新しいモデル抽出攻撃フレームワークである DNN Latency Sequencing (DLS)を提案
 
 ### 2025/11/08
 *[daptive and Efficient Dynamic Memory Management for Hardware Enclaves [SYSTOR 25]](https://dl.acm.org/doi/pdf/10.1145/3757347.3759137)
