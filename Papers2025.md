@@ -2,6 +2,26 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/22
+*[Secure phasing of private genomes in a trusted execution environment with TX-Phase [Genome Research 25]](https://genome.cshlp.org/content/early/2025/11/11/gr.280558.125.full.pdf)
+Intel SGX + Gramineで遺伝子解析を行うTX-Phaseの提案。
+ソースコード。
+https://github.com/hcholab/txphase
+
+*[Keyspector: Secure Monitoring of IoT Devices Using RISC-V Keystone [PRDC 25]](https://www.ksl.ci.kyutech.ac.jp/papers/2025/iwano-prdc2025.pdf)
+RISC-V向けのTEEである Keystone を用いてIDSの安全な実行を可能にする Keyspector の提案。
+九工大光来先生
+
+*[A RISC-V CHERI VP: Enabling System-Level Evaluation of the Capability-Based CHERI Architecture [ASPDAC 26]](https://ics.jku.at/files/2026ASPDAC_RISC-V_CHERI-VP.pdf)
+RISC-V CHERIのVirtual Prototype (VP)でシステムレベル評価をする論文。
+ソースコード https://github.com/ics-jku/riscv-vp-plusplus
+
+*[RMPocalypse: How a Catch-22 Breaks AMD SEV-SNP [CCS25]](https://rmpocalypse.github.io/rmpocalypse-CCS2025.pdf)
+AMD SEV-SNPが提供するRMP: Reverse Map Tableを悪用する。現在の実装だと初期化時にRMPを悪意を持って上書きできるらしい。
+コードがあるがREADMEが不親切。
+https://rmpocalypse.github.io/
+
+
 ### 2025/11/15
 *[MtDB: A Decentralized Multi-Tenant Database for Secure Data Sharing [ePrint25]](https://eprint.iacr.org/2025/2034.pdf)
 Intel SGXを使ったデータベース MtDB。
