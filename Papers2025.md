@@ -2,6 +2,37 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/29
+*[TZ-LLM: Protecting On-Device Large Language Models with Arm TrustZone [EuroSys26]](https://arxiv.org/pdf/2511.13717)
+Arm TrustZoneを内にLLMを入れる話。TEEとREEで適切にTime Sharingできない問題をpipelined restorationとco-driver デザインで解決する。
+HarmonyOSで実装
+https://gitee.com/openharmony
+
+*[A virtual machine group-oriented TPM system for trusted cloud computing [Journal of Cloud Computing 25]](https://link.springer.com/content/pdf/10.1186/s13677-025-00802-4_reference.pdf)
+Cloudでの各VMがvTPMを個別に持つ問題に対する提案。
+Virtual Machine Group(VMG) 毎にTPM for cloud(TPMc)を持つ提案。
+
+*[MPI-SGX: Enabling Confidential Computing for MPI Parallel Applications with Intel SGX Technology [SC25]](
+https://sc25.supercomputing.org/proceedings/posters/poster_files/post108s2-file3.pdf)
+MPI ライブラリ MPI-SGXの提案。
+竹房先生
+@NII
+、松尾先生＠ジョージタウンにびっくり。
+
+*[Confidential Analytics with Scylla [SoCC25]](https://swystems.usi.ch/files/Scylla.pdf)
+VM型TEEとApache Spark を組みわせた機密分析フレームワーク Scylla
+
+*[WireTap: Breaking Server SGX via DRAM Bus Interposition [CCS 25]](https://dl.acm.org/doi/pdf/10.1145/3719027.3765204)
+Xeon Scalable SGXに対して安価なメモリバスインターポジション装置でattestation keyを盗み出す。
+
+*[Hardware-assisted Memory Isolation [CCS25]](https://dl.acm.org/doi/abs/10.1145/3719027.3765566)
+Intel MPKとMMU を組み合わせることで事実上無制限の分離ドメインを実現する軽量なハードウェア支援分離フレームワークMOATの提案。
+著者はMOLE[CCS25]の人。
+
+*[Tide: An Efficient Kernel-level Isolation Execution Environment on AArch64 via Dynamically Adjusting Output Address Size [CCS25]](https://dl.acm.org/doi/pdf/10.1145/3719027.3765111)
+カーネル内で特権分離を強制するためカーネルレベル隔離実行環境(Isolated Execution Environment, IEE)の研究。
+AArch64 における output address sizeを使ってハードウェアにオフロードするカーネルレベル IEE である Tide を提案
+
 ### 2025/11/22
 *[Secure phasing of private genomes in a trusted execution environment with TX-Phase [Genome Research 25]](https://genome.cshlp.org/content/early/2025/11/11/gr.280558.125.full.pdf)
 Intel SGX + Gramineで遺伝子解析を行うTX-Phaseの提案。
