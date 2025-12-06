@@ -15,7 +15,7 @@ Concise Reference Integrity Manifest(CoRIM) とDevice Identifier Composition Eng
 パブリックブロックチェーンのRollup/Sequencerwo
 TEEで処理するとTEE のアテステーションは追加の中央集権性を伴い、ブロックチェーンの基本理念と対立する。これを解消する分散化されたアテステーションの提案。
 
-*[Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA [arXiv25]](\https://arxiv.org/pdf/2512.01594)
+*[Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA [arXiv25]](https://arxiv.org/pdf/2512.01594)
 Arm CCAのConfidential VM間で共有メモリ(Confidential Shared Memory)を可能にするCAEC(Confidential, Attestable, and Efficient Inter-CVM Communication)の提案。
 興味あり
 
