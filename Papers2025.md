@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/11/06
+### 2025/12/06
 *[AVBTestKeyInTheWild: Bypassing Android Verified Boot Using A Firmware Supply Chain Vulnerability on Locked Devices [Workshop on Security and Privacy in Connected Embedded Systems (SPICES 2025)]](https://www.android-device-security.org/publications/2025-leierzopf-spices/Leierzopf_2025_SPICES_AVBTestKeyInTheWild.pdf)
 Android のファームウェア供給チェーンの脆弱性 の論文。
 Android Verified BootやKey Attestationの整合性検証メカニズムの限界を指摘
@@ -11,7 +11,9 @@ Android Verified BootやKey Attestationの整合性検証メカニズムの限�
 firmware manifestの脆弱性の提案。
 Concise Reference Integrity Manifest(CoRIM) とDevice Identifier Composition Engine(DICE)の結合。
 
-*[
+*[Enhancing the Security of Rollup Sequencers using Decentrally Attested TEEs [arXiv25]](https://arxiv.org/pdf/2511.22317)
+パブリックブロックチェーンのRollup/Sequencerwo
+TEEで処理するとTEE のアテステーションは追加の中央集権性を伴い、ブロックチェーンの基本理念と対立する。これを解消する分散化されたアテステーションの提案。
 
 *[
 
