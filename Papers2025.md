@@ -15,17 +15,13 @@ Concise Reference Integrity Manifest(CoRIM) とDevice Identifier Composition Eng
 パブリックブロックチェーンのRollup/Sequencerwo
 TEEで処理するとTEE のアテステーションは追加の中央集権性を伴い、ブロックチェーンの基本理念と対立する。これを解消する分散化されたアテステーションの提案。
 
-*[
+*[Confidential, Attestable, and Efficient Inter-CVM Communication with Arm CCA [arXiv25]](\https://arxiv.org/pdf/2512.01594)
+Arm CCAのConfidential VM間で共有メモリ(Confidential Shared Memory)を可能にするCAEC(Confidential, Attestable, and Efficient Inter-CVM Communication)の提案。
+興味あり
 
-*[
-
-*[
-
-*[
-
-*[
-
-
+*[Bellerophon: Non-Interactive Verifier-Free Remote Attestation](https://cecchetti.sites.cs.wisc.edu/papers/bellerophon.pdf)
+TEEのプロビジョニングで信頼された検証者も個別の秘密も必要としないリモートアテステーション機構の提案。階層型 Identity-Based Encryption（HIBE） を利用。
+これは面白そう
 
 ### 2025/11/29
 *[TZ-LLM: Protecting On-Device Large Language Models with Arm TrustZone [EuroSys26]](https://arxiv.org/pdf/2511.13717)
