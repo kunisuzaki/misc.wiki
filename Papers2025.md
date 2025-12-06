@@ -2,6 +2,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/11/06
+*[AVBTestKeyInTheWild: Bypassing Android Verified Boot Using A Firmware Supply Chain Vulnerability on Locked Devices [Workshop on Security and Privacy in Connected Embedded Systems (SPICES 2025)]](https://www.android-device-security.org/publications/2025-leierzopf-spices/Leierzopf_2025_SPICES_AVBTestKeyInTheWild.pdf)
+Android のファームウェア供給チェーンの脆弱性 の論文。
+Android Verified BootやKey Attestationの整合性検証メカニズムの限界を指摘
+
+*[CoDICE: Roll the DICE for Firmware Attestation [Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA25)]](https://www.researchgate.net/profile/Rakesh-Podder-2/publication/398029886_CoDICE_Roll_the_DICE_for_Firmware_Attestation/links/6927f171a130337711bfb094/CoDICE-Roll-the-DICE-for-Firmware-Attestation.pdf)
+firmware manifestの脆弱性の提案。
+Concise Reference Integrity Manifest(CoRIM) とDevice Identifier Composition Engine(DICE)の結合。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2025/11/29
 *[TZ-LLM: Protecting On-Device Large Language Models with Arm TrustZone [EuroSys26]](https://arxiv.org/pdf/2511.13717)
 Arm TrustZoneを内にLLMを入れる話。TEEとREEで適切にTime Sharingできない問題をpipelined restorationとco-driver デザインで解決する。
