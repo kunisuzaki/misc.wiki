@@ -2,6 +2,27 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/12/13
+*[Breaking Isolation: A New Perspective on Hypervisor Exploitation via Cross-Domain Attacks [arXiv25]](https://arxiv.org/pdf/2512.04260)
+現在のVMではメモリ分離が弱く、クロスドメイン攻撃(Cross-Domain Attacks: CDA)が可能である。ゲストメモリの再利用を通じて権限昇格を可能にする。ConfidentialVMで同様とある。
+
+*[zkTAL: Type Checking Assembly in Zero-Knowledge [CompSys25]](
+https://lpferreirinha.com/_astro/CompSys_2025_ZKTAL.BZZAUl7P.pdf)
+型付きアセンブリ言語(Typed Assembly Language: TAL)プログラムの型導出(type derivation)をゼロ知識証明で行う。
+機密情報を一切開示することなく、与えられたバイナリが特定の型システムに準拠していることを効率的に検証する。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2025/12/06
 *[AVBTestKeyInTheWild: Bypassing Android Verified Boot Using A Firmware Supply Chain Vulnerability on Locked Devices [Workshop on Security and Privacy in Connected Embedded Systems (SPICES 2025)]](https://www.android-device-security.org/publications/2025-leierzopf-spices/Leierzopf_2025_SPICES_AVBTestKeyInTheWild.pdf)
 Android のファームウェア供給チェーンの脆弱性 の論文。
