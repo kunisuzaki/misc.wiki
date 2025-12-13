@@ -11,7 +11,8 @@ https://lpferreirinha.com/_astro/CompSys_2025_ZKTAL.BZZAUl7P.pdf)
 型付きアセンブリ言語(Typed Assembly Language: TAL)プログラムの型導出(type derivation)をゼロ知識証明で行う。
 機密情報を一切開示することなく、与えられたバイナリが特定の型システムに準拠していることを効率的に検証する。
 
-*[
+*[Heterogeneous Confidential Computing System for Large Language Models: A Survey [ACM Trans. Arch. Code 25]](https://dl.acm.org/doi/pdf/10.1145/3779307)
+異種 Confidential Computing プラットフォーム上で LLM を保護するための技術について包括的なサーベイ。セキュア I/O、テナント分離、デバイスアテステーションなど基盤技術を概観。
 
 *[
 
