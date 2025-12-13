@@ -14,15 +14,20 @@ https://lpferreirinha.com/_astro/CompSys_2025_ZKTAL.BZZAUl7P.pdf)
 *[Heterogeneous Confidential Computing System for Large Language Models: A Survey [ACM Trans. Arch. Code 25]](https://dl.acm.org/doi/pdf/10.1145/3779307)
 異種 Confidential Computing プラットフォーム上で LLM を保護するための技術について包括的なサーベイ。セキュア I/O、テナント分離、デバイスアテステーションなど基盤技術を概観。
 
-*[
+*[PDRIMA: A Policy-Driven Runtime Integrity Measurement and Attestation Approach for ARM TrustZone-based TEE [arXiv25]](https://arxiv.org/pdf/2512.06500)
+Arm TrustZoneのTEE Kernel (OP-TEE), TA(Trusted Application)に対して、ポリシーに基づく計測、評価、ログ記録、ならびに時間ベースの再計測するPolicy-Driven Runtime Integrity Measurement and Attestation（PDRIMA） を提案
 
-*[
+*[Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads [Middleware25]](https://dl.acm.org/doi/abs/10.1145/3721462.3770778)
+AMD SEV-SNPのpolicy-driven attestation。
+eBPFとLinuxセキュリティモジュールフックを用いて、動的なポリシー管理。
+これは読む必要がありそう。
 
-*[
+*[Amulet: Fast TEE-Shielded Inference for On-Device Model Protection [arXiv25]](https://arxiv.org/pdf/2512.07495)
+Arm TrustZoneでのMLモデル保護のための高速な TEE 保護オンデバイス推論フレームワーク Amulet
 
-*[
-
-
+*[Efficient Memory Protection Method for Large-Scale Host-Enclave Data Transfer on Keystone Enclave [IEICE Transactions on Information and Systems 25]](https://www.jstage.jst.go.jp/article/transinf/advpub/0/advpub_2025EDP7101/_pdf)
+RISC-V  Keystone での安全・高効率・スケーラブルなホスト–エンクレーブ間データ転送手法。
+早稲田木村研の論文。
 
 ### 2025/12/06
 *[AVBTestKeyInTheWild: Bypassing Android Verified Boot Using A Firmware Supply Chain Vulnerability on Locked Devices [Workshop on Security and Privacy in Connected Embedded Systems (SPICES 2025)]](https://www.android-device-security.org/publications/2025-leierzopf-spices/Leierzopf_2025_SPICES_AVBTestKeyInTheWild.pdf)
