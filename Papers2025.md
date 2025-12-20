@@ -3,6 +3,38 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2025/12/13
+*[Secure Monitoring of Confidential VMs with Isolated Agents [Conference on Utility and Cloud Computing (UCC'25)]](https://www.ksl.ci.kyutech.ac.jp/papers/2025/nono-ucc2025.pdf)
+Confidential VM(AMD SEV-SNP)ではメモリが暗号化ｓれているため、cVM内にエージェントを配置することでIDSオフロードを可能にするSEVmonitor。IDSオフロードもcVMでも守る。
+九工大光来先生
+
+*[Enabling Confidential I/O on RISC-V Without Hardware Modifications [CPSIoTSec ’25]](https://dl.acm.org/doi/pdf/10.1145/3733801.3764196)
+RISC-V の Physical Memory Protection(PMP)を用いてConfidential I/Oシステムを構築する手法。
+https://github.com/keystone-peripherals
+
+類似研究。
+
+Portal: Fast and Secure Device Access with Arm CCA for Modern Arm Mobile System-on-Chips (SoCs) [IEEE SP25]
+https://ieeexplore.ieee.org/abstract/document/11023448
+
+Rakis: Secure Fast I/O Primitives Across Trust Boundaries on Intel SGX [EuroSys25]
+https://dl.acm.org/doi/abs/10.1145/3689031.3696090
+
+ASGARD: Protecting On-Device Deep Neural Networks with Virtualization-Based Trusted Execution Environments [NDSS25]
+https://www.ndss-symposium.org/wp-content/uploads/2025-449-paper.pdf
+Khadas Edge2をベースとするサンプル
+https://github.com/yonsei-sslab/asgard
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+### 2025/12/13
 *[Breaking Isolation: A New Perspective on Hypervisor Exploitation via Cross-Domain Attacks [arXiv25]](https://arxiv.org/pdf/2512.04260)
 現在のVMではメモリ分離が弱く、クロスドメイン攻撃(Cross-Domain Attacks: CDA)が可能である。ゲストメモリの再利用を通じて権限昇格を可能にする。ConfidentialVMで同様とある。
 
