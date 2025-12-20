@@ -47,17 +47,13 @@ https://arxiv.org/pdf/2512.12095)
 Zero-Knowledge Transport Layer Security (zkTLS)
 の話は大変興味がある。日本語解説「zkTLSを深掘ってみる　2024/12/09に公開」https://zenn.dev/aki_on/articles/b340a8b182facd
 
-*[
+*[A Systematic Mapping Study on Risks and Vulnerabilities in Software Containers [arXiv25]](https://arxiv.org/pdf/2512.11940)
+コンテナのセキュリティ課題に関するシステマティック・マッピング・スタディ（Systematic Mapping Study: SMS）
 
-*[
-
-*[
-
-*[
-
-*[
-
-
+*[RunPBA--Runtime attestation for microcontrollers with PACBTI [arXiv 25]](https://arxiv.org/pdf/2512.12729)
+Arm Cortex-M の Pointer Authentication and Branch Target Identification（PACBTI） を活用する制御フロー攻撃に対抗するためのランタイムアテステーション
+https://github.com/MrSuicideParrot/runpba
+ターゲットはCorstone SSE-310
 
 ### 2025/12/13
 *[Breaking Isolation: A New Perspective on Hypervisor Exploitation via Cross-Domain Attacks [arXiv25]](https://arxiv.org/pdf/2512.04260)
