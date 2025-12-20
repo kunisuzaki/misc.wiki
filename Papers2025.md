@@ -24,6 +24,31 @@ https://www.ndss-symposium.org/wp-content/uploads/2025-449-paper.pdf
 Khadas Edge2をベースとするサンプル
 https://github.com/yonsei-sslab/asgard
 
+*[ZeroOS: A Universal Modular Library OS for zkVMs [arXiv25]](https://arxiv.org/pdf/2512.09300)
+Zero-knowledge Virtual Machines (zkVMs)を利用した検証可能なアプリケーション用のユニバーサル モジュラー ライブラリ OS (libOS)。
+これは興味深い。ソースもあるので試したい。
+https://github.com/LayerZero-Labs/ZeroOS
+
+
+*[PIRANHAS: PrIvacy-Preserving Remote Attestation in Non-Hierarchical Asynchronous Swarms [ePrint 25]](https://eprint.iacr.org/2025/2228.pdf)
+zkSNARKを用いた公開検証可能・非同期・匿名なアテステーション方式 PIRANHAS の提案。
+Circomを使う実装。面白い。試したい。
+https://github.com/AppliedCryptoGroup/piranhas
+
+*[TriHaRd: Higher Resilience for TEE Trusted Time [arXiv25]](https://arxiv.org/pdf/2512.10732)
+ビザンチン耐性を備えたクロック更新および一貫性検査を保証する TEE 向け信頼時間プロトコル
+
+*[A Survey of Operating System Kernel Fuzzing [ACM Trans. Software Engineering 2025]](https://dl.acm.org/doi/pdf/10.1145/3783992)
+OS カーネルファジングに特化した初の体系的研究
+
+*[Verification of Lightning Network Channel Balances with Trusted Execution Environments (TEE) [arXiv25]](
+https://arxiv.org/pdf/2512.12095)
+タイトルから分からないけど
+Zero-Knowledge Transport Layer Security (zkTLS)
+の話は大変興味がある。日本語解説「zkTLSを深掘ってみる　2024/12/09に公開」https://zenn.dev/aki_on/articles/b340a8b182facd
+
+*[
+
 *[
 
 *[
