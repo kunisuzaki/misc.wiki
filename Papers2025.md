@@ -2,7 +2,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2025/12/13
+### 2025/12/20
 *[Secure Monitoring of Confidential VMs with Isolated Agents [Conference on Utility and Cloud Computing (UCC'25)]](https://www.ksl.ci.kyutech.ac.jp/papers/2025/nono-ucc2025.pdf)
 Confidential VM(AMD SEV-SNP)ではメモリが暗号化ｓれているため、cVM内にエージェントを配置することでIDSオフロードを可能にするSEVmonitor。IDSオフロードもcVMでも守る。
 九工大光来先生
