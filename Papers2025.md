@@ -2,6 +2,43 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2025/12/27
+*[Lost in the Pages: WebAssembly Code Recovery through SEV-SNP’s Exposed Address Space [arXiv25]](https://arxiv.org/pdf/2512.14376)
+SEV-SNP上のWasmのアクセスしたページ情報が漏洩する攻撃を提案。
+アクセス権を削除してpage fulatを起こさせて監視する攻撃らしい。
+https://github.com/eDuuck/Sev-Wasm-Study
+
+*[Trustworthy and Controllable Professional Knowledge Utilization in Large Language Models with TEE-GPU Execution [arxiv25]](https://arxiv.org/pdf/2512.16238)
+今後のAI高性能化は高価値な専門知識が必要だが、その利用は無償ではない。TEEによる信頼可能かつ制御可能な形でアクセスを保証する方式の提案。
+これは今後のTEEの活用方式を示していると思う。Attestationも必須
+
+*[SoK: Analysis of Accelerator TEE Designs [NDSS 26]](https://fengweiz.github.io/paper/sok-xputee-ndss26.pdf)
+GPUやFPGAなどをTEEでアクセラレータと使うための設計指針論文。アクセス制御、メモリの暗号化／復号、Attestationについて体系的に整理。
+これは読む。
+
+*[HiveTEE: Scalable and Fine-grained Isolated Domains with RME and MTE Co-assisted [TIFS26]](https://fengweiz.github.io/paper/hivetee-tifs26.pdf)
+Arm CCAでRME:Realm Management ExtensionとMTE: Memory Tagging Extensionを活用したスケーラブルな TEE 内分離アーキテクチャ。
+
+*[Flush-based Cache Attacks on Modern/Multi-Socket x86 Systems [2025]](https://hal.science/hal-05424273/document)
+現在のCPUではキャッシュの詳細を公開しないため、フラッシュベースのキャッシュの脆弱性が解析が十分でない。このため、
+Intel および AMD の計 36 台のシングルソケットおよびマルチソケット環境（サーバ向け・クライアント向け CPU を含む）を対象に、トポロジを考慮した大規模評価を行い、Flush+Reload および Flush+Flush 攻撃を分析
+
+*[Identity Crisis in Confidential Computing: Formal Analysis of Attested TLS [AsiaCCS26]](https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/398839141_Identity_Crisis_in_Confidential_Computing_Formal_Analysis_of_Attested_TLS/links/694451e206a9ab54f8481df3/Identity-Crisis-in-Confidential-Computing-Formal-Analysis-of-Attested-TLS.pdf)
+Confidential Computingにおけるattested TLSに対して、Identityの定義が曖昧であることに起因する脆弱性の論文。Muhammad Usama Sardar氏の論文。ソースもある。
+https://github.com/CCC-Attestation/formal-spec-id-crisis
+
+*[Towards Secure BPF Kernel Extension with Hardware-enhanced Memory Isolation [IEEE Tras. Dep and Secure 25]](https://fengweiz.github.io/paper/moat-tdsc26.pdf)
+悪意のある BPF プログラムからカーネルを保護するために設計された、ハードウェア支援型かつクロスプラットフォームな分離フレームワークMOAT。
+MOAT は、Intel MPK や Arm の Stage-2 アドレス変換を活用。
+
+*[What You Trust Is Insecure: Demystifying How Developers (Mis) Use Trusted Execution Environments in Practice [IEEE SANER 2026]](https://arxiv.org/pdf/2512.17363)
+TEEアプリケーションを対象とした初の大規模な実証的研究。Intel SGX および ARM TrustZone を利用する 241 件のProjectをGitHubから収集・分析。
+
+*[SNPeek: Side-Channel Analysis for Privacy Applications on Confidential VMs [NDSS26]](https://misc0110.net/files/snpeek_ndss26.pdf)
+AMD SEV-SNPで利用可能なサイドチャネルトレーシング機能SNPeek。
+サイドチャネル対策としてoblivious memoryやdifferential privacyの併用を推奨
+https://github.com/google-parfait/cvm-side-channel-analysis
+
 ### 2025/12/20
 *[Secure Monitoring of Confidential VMs with Isolated Agents [Conference on Utility and Cloud Computing (UCC'25)]](https://www.ksl.ci.kyutech.ac.jp/papers/2025/nono-ucc2025.pdf)
 Confidential VM(AMD SEV-SNP)ではメモリが暗号化ｓれているため、cVM内にエージェントを配置することでIDSオフロードを可能にするSEVmonitor。IDSオフロードもcVMでも守る。
