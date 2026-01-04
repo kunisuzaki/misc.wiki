@@ -30,15 +30,30 @@ SCRAPS [USENIX Sec 22] https://github.com/sss-wue/scraps
 Confidential Computing を活用する抽象化レイヤ(VM, Container, WebAssembly)の解説。
 少し面白そう。
 
-*[
+*[JANUS: Enabling Expressive and Efficient ACLs in High-speed RDMA Clouds [NDSS26]](https://zhangmenghao.github.io/papers/NDSS2026-Janus.pdf)
+RDMA を用いたクラウド環境が増えているがキュー・ペア（Queue Pair: QP）セマンティクスを満たさず、アクセス制御リスト(ACL)が十分でないため、解決するJANUSを提案。ソース
+https://github.com/czt8888/janus-bf3
 
-*[
+*[Fuzzilicon: A Post-Silicon Microcode-Guided x86 CPU Fuzzer [NDSS26]](https://arxiv.org/pdf/2512.23438)
+マイクロアーキテクチャ層に対する深い可視性を提供するFuzzilicon。
+Intel Goldmont マイクロアーキテクチャに適用して投機実行などの５件の脆弱性を発見。
+ソース
+https://github.com/0xCCF4/ufuzz
 
-*[
+*[FPGA-CC: Confidential Containers for Virtualized FPGAs [ICCAD25]](https://ieeexplore.ieee.org/abstract/document/11240860)
+FPGAを仮想化し、機密コンテナで安全に実行するための技術。仮想化されたFPGAリソースとTEEベースのCPUコンテナの間に安全なパスを確立。
 
-*[
+*[How Would Oblivious Memory Boost Graph Analytics on Trusted Processors? [arXiv25]](https://arxiv.org/pdf/2512.24255)
+Oblivious Memory: OMをプロセッサに統合するObliGE (Oblivious Graph Engine)の提案。
+メモリアクセス履歴を隠すOMは他の提案もある。
 
-*[
+*[Blockchain-Based Secure Firmware Update Mechanisms for IoT Devices- A Comprehensive Review [ICET25]](https://journal.vu.edu.pk/Data/volumes/14/icet_01_1225005_275.pdf)
+表１のサーベイがよい。ブロックチェーンはEthereumとHyperledgerが多い。
 
-*[
+*[Benchmarking Confidential Computing: Application Performance Comparison of TDX v/s SEV-SNP [HPCC25]](https://ieeexplore.ieee.org/document/11207298)
+Microsoft Azureが提供するConfidential ComputingのIntel TDXとAMD SEV-SNPの比較。
+
+*[Quantum-Resistant Cryptographic Architecture for Secure Payments and IoT-Driven Banking Ecosystems [IEEE FRUCT25]](https://www.fruct.org/files/publications/volume-38/fruct38/Tum.pdf)
+決済システムとIoT対応金融エコシステムを保護することを目的とした次世代暗号フレームワークの紹介。
+PCI DSS(Payment Card Industry Data Security Standard)、EMV(Europay-MasterCard-Visa)に対応。
 
