@@ -5,6 +5,26 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/01/04
+*[FH-TEE: Single Enclave for All Applications [Information Security and Cryptology(Inscrypt 2025)]](https://link.springer.com/chapter/10.1007/978-981-95-6209-1_5)
+完全準同型暗号(FHE)とTEEを統合した新しいフレームワークのFH-TEEを提案。
+International Conference on Information Security and Cryptology 2025
+https://inscrypt2025.xidian.edu.cn/
+
+*[GATOR-V: Accelerating the RISC-V Confidential Computing Ecosystem With a Production-Grade TEE　[IEEE Access, 2025]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11282953)
+プロダクション品質の TEE エコシステムである GATOR-V を提案
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+### 2026/01/04
 *[zkFL-Health: Blockchain-Enabled Zero-Knowledge Federated Learning for Medical AI Privacy [arXiv2025]](https://arxiv.org/pdf/2512.21048)
 なんでも詰め込んだような論文。
 ブロックチェーン：Hyperledger Fabric or Ethereum
