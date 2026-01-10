@@ -13,15 +13,11 @@ https://inscrypt2025.xidian.edu.cn/
 *[GATOR-V: Accelerating the RISC-V Confidential Computing Ecosystem With a Production-Grade TEE　[IEEE Access, 2025]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11282953)
 プロダクション品質の TEE エコシステムである GATOR-V を提案
 
-*[
+*[PLRAC: A PUF Characteristic Based Lightweight Remote Attestation for Container [Concurrency and Computation: Practice and Experience 2026]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.70534)
+PUFの特性を活用したコンテナ指向PUF(CPUF)の提案。TPMやTEEが出ているけど関係がよくわからない。
 
-*[
-
-*[
-
-*[
-
-*[
+*[PLRAC: A PUF Characteristic Based Lightweight Remote Attestation for Container [Concurrency and Computation: Practice and Experience 2026]](https://onlinelibrary.wiley.com/doi/abs/10.1002/cpe.70534)
+PUFの特性を活用したコンテナ指向PUF(CPUF)の提案。TPMやTEEが出ているけど関係がよくわからない。
 
 
 ### 2026/01/04
