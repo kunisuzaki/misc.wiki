@@ -4,7 +4,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/01/04
+### 2026/01/17
+*[Operating System Basics and Practice A Hands-on Approach with openEuler [2026]](https://link.springer.com/chapter/10.1007/978-981-95-2185-2_6)
+Huawei ICT Academyの公式本。390 page。
+OpenEuler OSの解説本。ざっと見た所、教科書に使えるかも。
+
+*[TeeMAF: A TEE-Based Mutual Attestation Framework for On-Chain and Off-Chain Functions in Blockchain DApps [arXiv 2026]](https://arxiv.org/pdf/2601.07726)
+オンチェーン機能とオフチェーン機能間のMutual Attestationのための汎用フレームワークであるTeeMAF。
+Intel SGXのSCONEを活用。
+
+*[Peacock: UEFI Firmware Runtime Observability Layer for Detection and Response [arXiv26]](https://arxiv.org/pdf/2601.07402)
+UEFIブートプロセスの整合性が保証された監視とRemote Attestationを導入するモジュラー フレームワークPeacockの提案。
+ブート前のAttestationに興味あり
+
+*[Usage Control for Process Discovery Through a Trusted Execution Environment [Service-Oriented Computing(ICSOC 2025)]](https://link.springer.com/chapter/10.1007/978-981-95-5015-9_20)
+プロセスの実行をTEE内で監視するProMiSe (Policy-aware process Mining Service) の提案。SGXベースらしい。
+Github
+https://github.com/ValerioGoretti/ProMiSe
+
+*[TEE-Protected Drone Inspection for Critical Infrastructure: Securing Edge [Intelligent Human Systems Integration (IHSI26)]](https://www.scilit.com/publications/faf0655b3a1d035400e757ee0068762b)
+TEEに保護されたDrone。ここまで来たか。
+
+
+### 2026/01/10
 *[FH-TEE: Single Enclave for All Applications [Information Security and Cryptology(Inscrypt 2025)]](https://link.springer.com/chapter/10.1007/978-981-95-6209-1_5)
 完全準同型暗号(FHE)とTEEを統合した新しいフレームワークのFH-TEEを提案。
 International Conference on Information Security and Cryptology 2025
