@@ -4,6 +4,47 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/01/24
+*[The Real Menace of Cloning Attacks on SGX Applications [arXiv25]](https://arxiv.org/pdf/2601.09273)
+ACSAC23論文”No Forking Way: Detecting Cloning Attacks on Intel SGX Applications”の続編。
+SGXに対するクローニング攻撃 (フォーク攻撃)を72 のSGXアプリに対して調査して約 20%が脆弱であることを見つけた。
+
+*[It’s TEEtime: Secure Interrupt Isolation for Normal-world Enclaves on Arm [CHES26]](https://tches.iacr.org/index.php/TCHES/article/view/12670)
+Arm TrustZoneメカニズムとセキュア モニタを適用することで、Normal WorldのアプリにSecure Worldに割り当てられているデバイスにアクセスを提供するTEEtime を提案。
+スマホを使ったデモ動画がある。
+https://www.youtube.com/watch?v=FUUax5m5pqY
+
+*[StackWarp: Breaking AMD SEV-SNP Integrity via Deterministic Stack-Pointer Manipulation through the CPU's Stack Engine [USENIX Sec 26]](https://cispa.de/news/2026/stackwarp-final.pdf)
+SEV-SNPのSMT(simultaneous multithreading)と仕様が公開されていないMSR(model-specific register)を活用した攻撃。
+CPUリバースエンジニアリングの成果。
+https://zhangruiyi.me/publication/stackwarp/
+
+*[SNPeek: Side-Channel Analysis for Privacy Applications on Confidential VMs [NDSS26]](https://www.arxiv.org/pdf/2506.15924)
+ConfidentialVMに対するSide Channel Analysis Frameworkの提案。
+ソースコードがあるので試したい。
+https://github.com/google-parfait/cvm-side-channel-analysis
+Authorのページ
+https://zhangruiyi.me/publication/snpeek/
+
+*[The SBOM Transparency v. Exposure Dilemma: A Case Study on Adversarial Access to Public SBOMs in Healthcare [HealthSec25]](https://michaelrushanan.org/publications/HealthSec25___Paper___The_SBOM_Transparency_v__Exposure_Dilemma__A_Case_Study_on_Adversarial_Access_to_Public_SBOMs_in_Healthcare.pdf)
+SBOMの透明性と露出のジレンマ：医療における公開SBOMへの敵対的アクセスに関するケーススタディ。
+githubもある。面白い！
+https://github.com/JHU-HMS/sbom-transparency
+
+*[Why I Stopped Caring About the TCB [SysTex25]](https://systex-workshop.github.io/2025/papers/systex25-final16.pdf)
+Confidential ComputingでTCB(Trusted Computing Base)が小さいものがよいと言う法則に対するアンチテーゼ。
+ハードウェアが強制するモジュール性と区画化(compartmentalization)を慎重なインタフェース設計と組み合わせれば、各モジュールの大きさに依らずセキュリティを維持できると主張。面白い。
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2026/01/17
 *[Operating System Basics and Practice A Hands-on Approach with openEuler [2026]](https://link.springer.com/chapter/10.1007/978-981-95-2185-2_6)
 Huawei ICT Academyの公式本。390 page。
