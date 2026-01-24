@@ -35,14 +35,13 @@ https://github.com/JHU-HMS/sbom-transparency
 Confidential ComputingでTCB(Trusted Computing Base)が小さいものがよいと言う法則に対するアンチテーゼ。
 ハードウェアが強制するモジュール性と区画化(compartmentalization)を慎重なインタフェース設計と組み合わせれば、各モジュールの大きさに依らずセキュリティを維持できると主張。面白い。
 
-*[
+*[Rethinking Trusted Execution Environments in the Age of Reconfigurable Computing [IEEE ACCESS 26]](https://ieeexplore.ieee.org/document/11261672)
+FPGAを活用してオンデマンドでTEEを作るTrusted Execution Environments On-Demand (TEEOD)の論文。ビットコインウォレットを正常に動作させる。Sandro Pinto先生。
 
-*[
-
-*[
-
-*[
-
+*[RaceTEE: Enabling Interoperability of Confidential Smart Contracts [TrustCom 25](https://ora.ox.ac.uk/objects/uuid:cdd00df0-15c0-4544-9654-cb8f0de31927/files/s5712m9199)
+SGXを用いたスマートコントラクトの実現。
+github 
+https://github.com/kerryzhangcode/RaceTEE
 
 
 ### 2026/01/17
