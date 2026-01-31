@@ -4,6 +4,70 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/01/31
+*[A RISC-V Extended Infrastructure for Edge FHE Through Software and Hardware Co-Design [IEEE Trans. on Computer-Aided Design 2026]](https://ieeexplore.ieee.org/abstract/document/11272912)
+完全準同型暗号化(FHE)の高速化。ハードではモジュラー演算のためのISC-V命令セット拡張、ソフトではバタフライ計算とマルチスレッド技術に基づく並列化。
+
+*[TrustFabric: A Privacy-Preserving Method for Hyperledger Fabric Using Trusted Execution Environment [IEEE ICPADS 25](https://ieeexplore.ieee.org/document/11323029)
+Intel SGXによるHyperledger Fabricの提案。
+
+*[MirageNet: A Secure, Efficient, and Scalable On-Device Model Protection in Heterogeneous TEE and GPU System [arXiv26]](https://arxiv.org/pdf/2601.13826)
+畳み込みの線形性を利用して重要なカーネルと共通のカーネルに分解してTEE処理を分けるConvShatterの提案
+
+*[PA-Boot: A Formally Verified Authentication Protocol for Multiprocessor Secure Boot Under Hardware Supply-Chain Attacks [IEEE Trans. on Information Forensics and Security 26](https://ieeexplore.ieee.org/abstract/document/11296874)
+Isabelle/HOL定理証明器で証明されたprocessor-authentication BootであるPA-Boot
+
+*[LUAR: Lightweight and Universal Attribute Revocation Mechanism with SGX Assistance towards Applicable ABE Systems [Computers, Materials and Continua 26]](https://www.sciencedirect.com/org/science/article/pii/S1546221826000494)
+SCIS26でも似た発表を聞いた。
+IRON [CCS17]にも似ている？
+
+*[Partitioning Kernel With Capability Controlled Temporal and Spatial Partitioning [RTSS 26]](https://ieeexplore.ieee.org/abstract/document/11315078)
+組み込みRISC-Vシステム向けの機能ベースのマルチコアパーティショニングカーネルであるS3K (Safe and Secure Separation Kernel)。
+ソースコード
+https://github.com/kth-step/s3k
+面白そう。
+
+*[Automated TEE Adaptation with LLMs: Identifying, Transforming, and Porting Sensitive Functions in Programs   [IEEE Trans. SE 26]](https://ieeexplore.ieee.org/abstract/document/11359129)
+LLMを機密関数を自動的にTEEの処理を分割するAUTOTEEの提案。
+
+*[SERA: Secure Micro XRCE-DDS Establishment with Remote Attestation for micro-ROS [IEEE ACCESS 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11357921)
+micro-ROSで活用できるRemote AttestationであるSERAの提案。
+TCG DICE, Arm PSA, TrustZone-Mなどを活用してSTMicroのNUCLEO-L552ZE-Qで実装。論文で紹介されているGoogleのOpen-DICEに興味あり。
+https://github.com/google/open-dice
+
+*[Decentralized Remote Attestation Based on Authoritative Blockchain [IMCEC 26]](https://ieeexplore.ieee.org/abstract/document/11332017)
+権威ブロックチェーンをベースとした分散型リモート認証フレームワークを提案。
+
+*[Memclave: Secure In-Memory Enclave for Untrusted Hosts [USENIX 26]](https://cispa.saarland/group/rossow/papers/memclave-usenix2026.pdf)
+商用 PIM (Processing-in-Memory)にコード完全性とデータ機密性をもたらすソフトウェアのみのフレームワーク Memclave を提案
+https://github.com/fabianvanrissenbeck/memclave
+
+*[Coffer: An Efficient and Scalable TEE on RISC-V [IEEE Trans. on Information Forensics and Security 26]](https://ieeexplore.ieee.org/document/11316206)
+論理 PMP (LPMP)とエンクレーブモジュール (EModules) という 2 つの技術を導入したCoffer
+
+*[FlexClave: An Extensible and Secure Trusted Execution Environment Framework [IEEE Transactions on Computers 26]](https://ieeexplore.ieee.org/abstract/document/11357544)
+ユースケースに合わせて調整された安全な分離境界を作成するFlexClave。
+これは面白そう。
+
+*[Col-TEEs: Secure and Efficient Collaborative Inference Framework in Heterogeneous TEEs [IEEE ICPADS 25]](https://ieeexplore.ieee.org/abstract/document/11322922)
+ディープニューラルネットワーク（DNN）を対象とする異種TEEのためのセキュアで効率的な協調推論フレームワークであるCol-TEEs
+
+*[Proposal of an Identity Verification System Using Trusted Execution Environment in the Japan’s Digital Authentication App [IEEE CANDARW25]](https://ieeexplore.ieee.org/abstract/document/11318915)
+OpenID Connect（OIDC）トークンの検証とユーザー情報へのアクセスをAWS Nitro Enclavesで完結するらしい。
+
+*[The Twilight of SGX, but Not its Tests: An In-Depth Study of Testing in SGX Projects [IEEE CloudCom 25]](https://ieeexplore.ieee.org/abstract/document/11331499)
+SGXの包括的な調査。
+デスクトップSGXからXeon Scalable SGXの移行の理由の解析。面白そう。
+
+*[SEED: A Minimal‑Footprint TEE Framework for Verifiable, Confidential Microservice Deployment [PET26]](https://petsymposium.org/popets/2026/popets-2026-0021.pdf)
+アプリケーション層からオペレーティングシステムに至るまでの コンテナソフトウェアスタック全体を TCB 内に含めるという包括的設計。それでもVM型より小さいと主張。
+
+*[Ringmaster: How to juggle high-throughput host OS system calls from TrustZone TEEs [arXiv26]](https://arxiv.org/pdf/2601.16448)
+TEEが Linux の io_uring を介してOS サービスに非同期的にアクセスできるようにする新しいフレームワークRingmasterの提案。
+
+*[AQUAREUM: Non-Equivocating Censorship-Evident Centralized Ledger with EVM-Based Verifiable Execution using Trusted Computing and Blockchain [arXiv26]](https://arxiv.org/pdf/2005.13339)
+開検証可能で、曖昧さのない、検閲耐性のあるプライベートで高性能な分散台帳であるAQUAREUMの提案。
+
 ### 2026/01/24
 *[The Real Menace of Cloning Attacks on SGX Applications [arXiv25]](https://arxiv.org/pdf/2601.09273)
 ACSAC23論文”No Forking Way: Detecting Cloning Attacks on Intel SGX Applications”の続編。
