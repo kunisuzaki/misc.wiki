@@ -8,7 +8,7 @@
 *[A RISC-V Extended Infrastructure for Edge FHE Through Software and Hardware Co-Design [IEEE Trans. on Computer-Aided Design 2026]](https://ieeexplore.ieee.org/abstract/document/11272912)
 完全準同型暗号化(FHE)の高速化。ハードではモジュラー演算のためのISC-V命令セット拡張、ソフトではバタフライ計算とマルチスレッド技術に基づく並列化。
 
-*[TrustFabric: A Privacy-Preserving Method for Hyperledger Fabric Using Trusted Execution Environment [IEEE ICPADS 25](https://ieeexplore.ieee.org/document/11323029)
+*[TrustFabric: A Privacy-Preserving Method for Hyperledger Fabric Using Trusted Execution Environment [IEEE ICPADS 25]](https://ieeexplore.ieee.org/document/11323029)
 Intel SGXによるHyperledger Fabricの提案。
 
 *[MirageNet: A Secure, Efficient, and Scalable On-Device Model Protection in Heterogeneous TEE and GPU System [arXiv26]](https://arxiv.org/pdf/2601.13826)
