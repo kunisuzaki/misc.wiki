@@ -14,7 +14,7 @@ Intel SGXによるHyperledger Fabricの提案。
 *[MirageNet: A Secure, Efficient, and Scalable On-Device Model Protection in Heterogeneous TEE and GPU System [arXiv26]](https://arxiv.org/pdf/2601.13826)
 畳み込みの線形性を利用して重要なカーネルと共通のカーネルに分解してTEE処理を分けるConvShatterの提案
 
-*[PA-Boot: A Formally Verified Authentication Protocol for Multiprocessor Secure Boot Under Hardware Supply-Chain Attacks [IEEE Trans. on Information Forensics and Security 26](https://ieeexplore.ieee.org/abstract/document/11296874)
+*[PA-Boot: A Formally Verified Authentication Protocol for Multiprocessor Secure Boot Under Hardware Supply-Chain Attacks [IEEE Trans. on Information Forensics and Security 26]](https://ieeexplore.ieee.org/abstract/document/11296874)
 Isabelle/HOL定理証明器で証明されたprocessor-authentication BootであるPA-Boot
 
 *[LUAR: Lightweight and Universal Attribute Revocation Mechanism with SGX Assistance towards Applicable ABE Systems [Computers, Materials and Continua 26]](https://www.sciencedirect.com/org/science/article/pii/S1546221826000494)
