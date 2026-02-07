@@ -5,6 +5,44 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/01/31
+*[EMBRAVE: EMBedded Remote Attestation and Verification framEwork [Sensors 2025]](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431287/)
+TPMベースのリモートアテステーションフレームワーク。Keylimeに対抗できるかな。
+https://github.com/Cybersecurity-LINKS/embrave
+
+*[An Experimental Comparison of Enclave TokenVaults and HSMs for Real-Time Card Tokenization [Preprint.org 2025]](https://www.preprints.org/frontend/manuscript/6f99dfd3e8e023448bf80d29d5d98fc6/download_pub)
+HSM backedとEnclave backedのトークン化の比較。Enclave basedはクラウドネイティブな環境での拡張性と低レイテンシ性能に優れる可能性がある。
+フォーマット保持暗号化(Format Preserving Encryption、FPE)を連想した。
+
+*[Enabling SSI-Compliant Use of EUDI Wallet Credentials through Trusted Execution Environment and Zero-Knowledge Proof [arXiv26]](https://arxiv.org/pdf/2601.19893)
+TEEとゼロ知識証明を用いることでEUIDウォレットの認証情報やサービスを SSI に準拠した環境で利用可能とするアーキテクチャを提案
+
+*[TÄMU: Emulating Trusted Applications at the (GlobalPlatform)-API Layer [arXiv26]](https://arxiv.org/pdf/2601.20507)
+Arm TrustZone内ではデバッグが難しいのでリホスティング基盤 TÄMU を提案する。
+https://github.com/HexHive/taemu
+
+*[VMPL-KMI: Protecting Kernel Module Integrity within Confidential VMs [TrustCom 25]](https://www.researchgate.net/publication/396461774_VMPL-KMI_Protecting_Kernel_Module_Integrity_within_Confidential_VMs)
+AMD SEV-SNPのVMPLを用いて、ロード時の測定とLKM(Linux Kerenl Module)実行時保護の両方を強化するVMPL-KMI
+
+*[Easy Adazone: A Memory-Safe Physical Memory Isolation Framwork for RISC-V [IEEE ICCWAMTIP 25]](https://ieeexplore.ieee.org/abstract/document/11352624)
+Rustベースのファームウェアを物理メモリ分離フレームワークであるEasy AdaZoneで実行する。
+
+*[Enabling Confidential VMs Across Diverse ARM Platforms by Retrofitting TrustZone [IEEE Trnas. Dependable and Secure Computing 26]](https://ieeexplore.ieee.org/abstract/document/11363921)
+ARM TrustZoneを活用したTwinVisor。
+これはSOSP21のTwinVisorの拡張版？
+類似研究
+ltzvisor https://github.com/tzvisor/ltzvisor
+Halfnium https://hafnium.readthedocs.io/en/latest/
+
+*[Decentralized Multi-Split Vault using TEE Clusters for Fault-Resistant Tor Onion services [TechRxiv 26]](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176948378.88118734)
+従来のTorは暗号鍵とサービスロジックを集中管理する単一の常時オンラインサーバーに依存。単一障害点を排除する分散型TEEベースのマルチスプリットボールトアーキテクチャの提案。
+
+*[JWT Back to the Future on the (Ab)use of JWTs in IoT Transactions [LightSec 2025]](https://www.springerprofessional.de/en/jwt-back-to-the-future-on-the-ab-use-of-jwts-in-iot-transactions/52004696)
+攻撃者がIoTデバイスの製造時に認識された時刻を操作し、将来的に有効なJWTを生成してデバイス認証を侵害する方法を実証
+
+*[Pontis: A decentralized framework for unifying remote attestation and enabling interoperability between heterogeneous TEEs [Information Processing & Management 26]](https://www.sciencedirect.com/science/article/abs/pii/S0306457326000440)
+cross-TEE communication channels using the Noise protocolに興味あり。
+
+### 2026/01/31
 *[A RISC-V Extended Infrastructure for Edge FHE Through Software and Hardware Co-Design [IEEE Trans. on Computer-Aided Design 2026]](https://ieeexplore.ieee.org/abstract/document/11272912)
 完全準同型暗号化(FHE)の高速化。ハードではモジュラー演算のためのISC-V命令セット拡張、ソフトではバタフライ計算とマルチスレッド技術に基づく並列化。
 
