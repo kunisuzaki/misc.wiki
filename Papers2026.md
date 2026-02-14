@@ -4,7 +4,28 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/01/31
+### 2026/02/14
+*[Physical Memory Please: Practical Memory-Aliasing Attacks on RISC-V PMP [uArc 2025]](https://uasc.cc/proceedings26/uasc26-louka.pdf)
+RISC-VのPMPに対するBadRAM aliasing attack。
+方法も開示。
+https://github.com/dnet-tee/PMPlease
+Milk-VのKeystoneターゲットにできる。Raspberry Pi Pico, and DDR4 or DDR5 ソケットが必要。
+
+*[P4 Shield: Secure Execution of Users' P4 Programs with In-VM Information inside Clouds [IEEE CCWC 2026]](https://www.ksl.ci.kyutech.ac.jp/papers/2026/iwai-ccwc2026.pdf)
+クラウドの仮想スイッチ外部で各ユーザの P4 プログラムを安全に実行することを可能にする仕組み。ユーザごとに用意された P4 VMで実装。
+
+*[System-Level Isolation for Mixed-Criticality RISC-V SoCs: A ”World” Reality Check [arXiv26]](https://arxiv.org/pdf/2602.05002)
+隔離実行環境を提供するRISC-V worldやIOPMP、SmMTTなどの連携を検証する論文。
+RISC-V WorldのGithub
+https://github.com/riscv/riscv-worlds
+
+*[Proteus: Append-Only Ledgers for (Mostly) Trusted Execution Environments [arXiv26]](https://arxiv.org/pdf/2602.05346)
+追記型分散台帳で耐クラッシュ故障型（CFT: Crash-Fault-Tolerant）コンセンサスとハードウェアベースの Trusted Execution Environment（TEE）をより確実にするため、耐ビザンチン故障を含めたプロトコル提案。
+
+*[VDDPI: Verifiable Decentralized Data Processing Infrastructure for Data Usage Control and Confidential Data Processing [IEEE Trans. Dependable & Secure 26]](https://ieeexplore.ieee.org/abstract/document/11371738)
+データ提供者がデータ利用者によって実装されたデータ処理を検証できる分散型データ処理基盤 VDDPI（Verifiable Decentralized Data Processing Infrastructure） を提案。Intel SGX および Hyperledger Fabric を用いてプロトタイプ作成。
+
+### 2026/02/07
 *[EMBRAVE: EMBedded Remote Attestation and Verification framEwork [Sensors 2025]](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431287/)
 TPMベースのリモートアテステーションフレームワーク。Keylimeに対抗できるかな。
 https://github.com/Cybersecurity-LINKS/embrave
