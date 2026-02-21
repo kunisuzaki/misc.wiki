@@ -5,6 +5,48 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/02/14
+*[Verifiable Provenance of Software Artifacts with Zero-Knowledge Compilation [arXiv26]](https://arxiv.org/pdf/2602.11887)
+バイナリがソースコードに由来することを検証するソースコード来歴（source code provenance）のためのゼロ知識仮想マシン（zkVM）を使う研究。ちょっと惹かれる。
+コンパイラを zkVM 内で実行することにより、コンパイル済み出力とともに、当該コンパイルが主張されたソースコードおよび主張されたコンパイラを用いて実行されたことを証明する。
+ソースもある。
+https://github.com/ASSERT-KTH/cosmic-turtle
+
+*[SPIRE-Based Remote Attestation for Secure VPN Access [Latin-American Symposium on Dependable Computing 26]](https://link.springer.com/chapter/10.1007/978-3-032-11539-3_2)
+SPIRE(Secure Production Identity Framework for Everyone)ベースの研究は南米が多い気がする。なぜ？
+
+*[PiTPM: Partially Interactive Signatures for Multi-Device TPM Operations [arXiv26]](https://arxiv.org/pdf/2602.09707)
+マルチパーティ署名でTPMを効率的に活用するためにSchnorr デジタル署名に基づくアグリゲータ型フレームワーク「PiTPM」を提案
+
+*[Atlas: Enabling Cross-Vendor Authentication for IoT [aXiv26]](https://arxiv.org/pdf/2602.09263)
+ベンダーが運営する ACME クライアントとベンダーが管理する DNS 名前空間を介してデバイスに X.509 証明書を発行することで、Web 公開鍵インフラストラクチャを IoT に拡張するフレームワークである Atlas 
+
+*[[Hardening the OSv Unikernel with Efficient Address Randomization: Design and Performance Evaluation[arXiv26]](https://arxiv.org/pdf/2602.11445)
+単一のアドレス空間で実行するOSv UnikernelにASLRを提供する研究。
+
+*[Security Assessment of Intel TDX with Support for Live Migration [arXiv26]](https://arxiv.org/pdf/2602.11434)
+Google研究者によるTDX解析。悪意のあるVMMまたはTDがIntel TDX Moduleの機密メモリを漏洩することを可能にする脆弱性が4件発見。
+読まねば。
+
+*[PARTEE: Trustworthy Real-Time Containers for the Physical AI Era [arXiv26]](https://partee.systems/assets/whitepaper-feb-2026.pdf)
+TEE上に軽量なContainerを置き、ロボット制御に使うPARTEE
+
+*[TrustMee: Self-Verifying Remote Attestation Evidence [USENIX Sec26]](https://arxiv.org/abs/2602.13148)
+自己検証型リモートアテステーションに惹かれる。AMD SEV-SNPおよびIntel TDXで実証とあるが、ソースはそれっぽくない。
+https://github.com/elasticproject-eu/trustmee-artifact
+
+*[ZK-Sandbox: Zero-Knowledge Data Sandbox System for Enhancing End-to-End Security and Privacy of Verifiable Credentials [IEEE Internet of Things Journal 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11381413)
+ゼロ知識証明（ZKP）、分散型識別子（DID）、およびブロックチェーンを統合したゼロ知識データサンドボックスシステム「ZKSandbox」を提案
+
+*[Don't get caught, keep your Onions in a Vault [NINeS 2026]](https://nines-conference.org/papers/p017-Ikram.pdf)
+TEE(Gramine SGX)で匿名性を保つ Tor ネットワーク向けの新しいアーキテクチャ「VaulTor」の提案
+https://github.com/RumaisaHabib/vaultor
+
+*[Collusion-Minimized TLS Attestation Protocol for Decentralized Applications [ePrint26]](https://eprint.iacr.org/2026/277.pdf)
+TLS Attestationでは証明者と検証者の共謀を可能にしてしまうという問題がある。
+分散検証者による共同検証を可能にする共謀最小化型 TLS アテステーションフレームワーク Π_coll-min を提案
+
+
+### 2026/02/14
 *[Physical Memory Please: Practical Memory-Aliasing Attacks on RISC-V PMP [uArc 2025]](https://uasc.cc/proceedings26/uasc26-louka.pdf)
 RISC-VのPMPに対するBadRAM aliasing attack。
 方法も開示。
