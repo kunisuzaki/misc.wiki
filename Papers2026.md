@@ -4,7 +4,39 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/02/14
+### 2026/02/28
+*[EXIA: Trusted Transitions for Enclaves via External-Input Attestation [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f2421-paper.pdf)
+TEE で保護されたアプリケーションに対するすべての書き込みを検証対象とするExternal-Input Attestation
+のEXIA提案。SEV-SNPとPenglaiで実装。
+github https://github.com/xmhuangzhen/Exia は何もない。
+
+*[PhantomMap: GPU-Assisted Kernel Exploitation [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f201-paper.pdf)
+Arm Mali GPU のメモリマッピング機構に関する包括的セキュリティ分析
+
+*[Root of trust: survey, taxonomy, and open challenges [Telecommunication Systems, 2026]])(https://link.springer.com/article/10.1007/s11235-025-01398-5)
+Root of Trustのサーベイらしい。
+
+*[Pallas and Aegis: Rollback Resilience in TEE-Aided Blockchain Consensus [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f2443-paper.pdf)
+ビザンチン耐性（BFT）コンセンサスアルゴリズムをTEE上で強化する話らしい。
+DAMYSUS[EuroSys22]の上に作られている。
+https://github.com/vrahli/damysus
+
+*[UIEE: Secure and Efficient User-space Isolated Execution Environment for Embedded TEE Systems [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-s208-paper.pdf)
+未改変のアプリケーションを直接 TEE 内で実行可能にすることで TEE の機能を拡張するユーザ空間分離実行環境（User-space Isolated Execution Environment: UIEE）の提案。LKL: Linux Kerenel Iibaryを使っている。面白そう。
+ソース https://github.com/SparkYHY/UIEE
+
+*[Automated Code Annotation with LLMs for Establishing TEE Boundaries [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-s709-paper.pdf)
+LLMを活用してTEEで実行すべきセキュリティ上重要なコード領域を自動識別するツールLLM-CAL
+
+*[A State‐Aware Fuzzing Method for Trusted Execution Environment Kernels [J of Software: Evaluation and Proces 26]](https://onlinelibrary.wiley.com/doi/abs/10.1002/smr.70085)
+TEE用のFuzzing
+
+*[Designing and Evaluating Live Migration of Confidential Virtual Machines for Commodity Arm CCA-based Platforms [IEEE Trans Comp 26]](https://ieeexplore.ieee.org/abstract/document/11406125)
+Arm CCA のライブマイグレーションサポートの設計。
+興味あり。
+
+
+### 2026/02/21
 *[Verifiable Provenance of Software Artifacts with Zero-Knowledge Compilation [arXiv26]](https://arxiv.org/pdf/2602.11887)
 バイナリがソースコードに由来することを検証するソースコード来歴（source code provenance）のためのゼロ知識仮想マシン（zkVM）を使う研究。ちょっと惹かれる。
 コンパイラを zkVM 内で実行することにより、コンパイル済み出力とともに、当該コンパイルが主張されたソースコードおよび主張されたコンパイラを用いて実行されたことを証明する。
