@@ -13,7 +13,7 @@ github https://github.com/xmhuangzhen/Exia は何もない。
 *[PhantomMap: GPU-Assisted Kernel Exploitation [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f201-paper.pdf)
 Arm Mali GPU のメモリマッピング機構に関する包括的セキュリティ分析
 
-*[Root of trust: survey, taxonomy, and open challenges [Telecommunication Systems, 2026]])(https://link.springer.com/article/10.1007/s11235-025-01398-5)
+*[Root of trust: survey, taxonomy, and open challenges [Telecommunication Systems, 2026]](https://link.springer.com/article/10.1007/s11235-025-01398-5)
 Root of Trustのサーベイらしい。
 
 *[Pallas and Aegis: Rollback Resilience in TEE-Aided Blockchain Consensus [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f2443-paper.pdf)
