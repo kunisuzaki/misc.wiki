@@ -4,6 +4,45 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/03/07
+*[LLMGuard : Safeguarding Real-Time Inference for Large Language Models on Edge Devices [ACM Trans. Softw. Eng. Methodol 26]](https://dl.acm.org/doi/pdf/10.1145/3799230)
+古いIntel SGX v1を想定してもACM Transに通るのがちょっと驚き。ここが主眼ではなく、Arm Cortex-A TrustZone もあるけど。
+
+*[CRUTINIZER: Towards secure forensics on compromisedTrustZoneTrustZone [NDSS25]](https://www.ndss-symposium.org/wp-content/uploads/2025-147-paper.pdf)
+侵害されたTrustZoneのフォレンジックを可能にするSCRUTINIZER。
+CCAのことが言及されているけど、Scrutinizer MonitorはEL3に置くのだよね。
+
+*[RESPEC-CFA: Representation-Aware Speculative Control Flow Attestation [2026]](https://www.ifi.uzh.ch/dam/jcr:bfb09d55-0aa5-41a1-b67c-1ad6dbb3b766/RESPEC-CFA.pdf)
+Arm Cortex-M のControl Flow Attestationに興味あり
+
+*[SECV: Securing Connected Vehicles with Hardware Trust Anchors [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f106-paper.pdf)
+車外ネットワーク（Extra-Vehicle Networks: EVNs）と車内ネットワーク（In-Vehicle Networks: IVNs）でEVNを監視するためのArm Cortex-A Trustzoneを活用する話。
+
+*[SideSec: Detecting and Mitigating Microarchitectural Side-Channel Attacks in Cloud VMs via Entropy Monitoring and Dynamic VM Reallocation [IEEE ISED25]](https://ieeexplore.ieee.org/abstract/document/11404976)
+クラウド内のVMで再度チャネル攻撃を分岐パターンから検出して、VMを動的に再配置する。
+面白そう。
+
+*[Hardware-Enabled Root of Trust for Enhanced Security in Embedded Systems [IEEE ISED25]](https://ieeexplore.ieee.org/abstract/document/11405039)
+IMEI番号、MACアドレス、セキュアモジュールIDなどの不変のハードコードされた識別子を活用することでデバイス認証を強化する、ハードウェア対応のルートオブトラストメカニズム
+
+*[An Analysis of Matter IoT Security Against International Standards and Regulatory Framework [Workshop on Security and Privacy in Standardized IoT (SDIoTSec) Co-located with NDSS26]](https://sdiotsec.github.io/accepted_papers/sdiotsec26-final66.pdf)
+スマートホームのプロトコルであるMatter 仕様を18 の国際的フレームワークと比較し、コンプライアンス状況およびセキュリティ上のギャップを特定する。
+Matterを研究している学生がいるので興味深い。
+
+*[A TEE-Based Architecture for Confidential and Dependable Process Attestation in Authorship Verification [arXiv26]](https://arxiv.org/pdf/2603.00178)
+継続的にTEEのプロセスアテステーションを行うアーキテクチャ。
+
+*[MlsDisk: Trusted Block Storage for TEEs Based on Layered Secure Logging [USENIX FAST26]](https://www.usenix.org/system/files/fast26-xu.pdf)
+SGX-PFSは機密性、完全性、鮮度、整合性（Confidentiality, Integrity, Freshness, Consistency: CIFC）を保証するが、Merkle ハッシュツリーのため、I/O 性能が低い。
+out-of-place loggingによるログ構造にすることで改善する提案。
+
+*[Privacy-Preserving Proof of Human Authorship via Zero-Knowledge Process Attestation [arXiv26]](https://arxiv.org/pdf/2603.00179)
+キーストロークのダイナミクス、タイピングパターンなどベースにするProcess Attestationは個人の特定につながる可能性がある。
+基礎データを一切開示しないゼロ知識証明を用いて解決する。
+Groth16 証明を用いて実装。
+1時間のタイピングに対する証明生成は30秒未満、192バイトの証明を8.2ミリ秒で検証可能。
+実用的なプライバシー設定（ε ≥ 1.0）においても、精度低下は5%未満。
+
 ### 2026/02/28
 *[EXIA: Trusted Transitions for Enclaves via External-Input Attestation [NDSS26]](https://www.ndss-symposium.org/wp-content/uploads/2026-f2421-paper.pdf)
 TEE で保護されたアプリケーションに対するすべての書き込みを検証対象とするExternal-Input Attestation
