@@ -5,6 +5,38 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/03/07
+*[Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet [arXiv26]](
+https://arxiv.org/abs/2603.08163)
+
+[Covenant AI社](https://covenant.co)のオンライン分散学習モデルのCovenant-72B。
+ライブブロックチェーンプロトコルによってサポートされるオープンでパーミッションレスな参加を同時に可能にした、世界最大規模のグローバル分散型事前トレーニング。
+
+*[Secure Attestation Framework for Intelligent Transportation Systems - Advancing Swarm Attestation Through the Application of Homomorphic Hashing [University of Gothenburg 2026]](https://odr.chalmers.se/server/api/core/bitstreams/f6ac80a6-bee7-4b85-a761-0c86afaeb4a2/content)
+準同型ハッシュ(Homomorphic Hash)を使ったAttestationに興味あり。
+準同型ハッシュのオープンソースはLtHashが有名。
+https://github.com/lukechampine/lthash
+準同型ハッシュの解説
+「認証基盤のセキュリティとハッシュ関数」
+https://hack.nikkei.com/blog/nid_hash/
+
+*[Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems [arXiv26]](https://arxiv.org/abs/2603.02451)
+分散型システムの完全性を断続的かつ効率的に検証するComposable Attestationの提案。
+個別のコンポーネントを独立して証明しながら、システム全体の信頼性を統合的に保証。
+面白そう。
+
+*[Anonymous Integrity Auditing Scheme based on Trusted Execution Environment for Distributed Edge Computing [IEEE Trans. on Dependable and Secure Computing 26]](https://ieeexplore.ieee.org/abstract/document/11419839)
+レプリカデータの真正性を確保するAnonymous Integrity Auditing Scheme (ATRIA)。
+匿名性と追跡可能性のバランスをとるプライバシー保護型のID管理ソリューション。
+これも面白そう。
+
+*[Sharing is caring: Attestable and Trusted Workflows out of Distrustful Components [arXiv26]](https://arxiv.org/abs/2603.03403)
+機密性と信頼を分離する機密コンピューティングアーキテクチャであるMica。
+Arm CCA上にMicaを実装。
+
+*[SCALE: Tackling Communication Bottlenecks in Confidential Distributed Machine Learning [HPCA26]](https://ieeexplore.ieee.org/abstract/document/11408582)
+Nvidia GPU H100/H200をConfidentail Computingで使うための通信オーバーヘッド解析論文。
+
+### 2026/03/07
 *[LLMGuard : Safeguarding Real-Time Inference for Large Language Models on Edge Devices [ACM Trans. Softw. Eng. Methodol 26]](https://dl.acm.org/doi/pdf/10.1145/3799230)
 古いIntel SGX v1を想定してもACM Transに通るのがちょっと驚き。ここが主眼ではなく、Arm Cortex-A TrustZone もあるけど。
 
