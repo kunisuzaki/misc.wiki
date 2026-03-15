@@ -5,6 +5,17 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/03/07
+*[Detecting Inconsistencies in ARM CCA’s Formally Verified Specification [ASPLOS26]](https://github.com/islet-project/scope)
+タイトルは「形式検証済み仕様における矛盾点の検出」であり、かなり攻撃的。
+出たら読む。
+論文はないが、githubでコードが出ている。
+
+*[virtCCA: Virtualizing Arm CCA with TrustZone [arXiv26]](https://arxiv.org/html/2306.11011v3)
+まだ実機が無いArm CCAをTrustZone を使用して仮想化する研究。
+コードを探すとSDKやDriverが見つかる。
+https://github.com/openeuler-mirror/virtCCA_sdk
+https://github.com/openeuler-mirror/virtCCA_driver
+
 *[Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet [arXiv26]](
 https://arxiv.org/abs/2603.08163)
 
