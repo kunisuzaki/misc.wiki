@@ -4,7 +4,35 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/03/07
+
+### 2026/03/21
+*[FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation [arXiv26]](https://arxiv.org/pdf/2603.09046)
+TrustZoneでLLMを入れるにはメモリとNPUの分離が柔軟性に欠けるため、大きなオーバーヘッドが発生する。Flexive Resource Isolationメカニズムを導入し、
+①Flexive Secure Memory（Flex-Mem）
+②Flexive Secure NPU（Flex-NPU）
+を実現したFlexServe。上海交通大学。
+
+*[TeeM³: Core-Independent and Cooperating Trusted Execution Environments [ASPLOS26]](https://dl.acm.org/doi/abs/10.1145/3779212.3790232)
+Abstructだけでは分かり難いが、TEEを実現する新しいアーキテクチャらしい。
+Artifactのソースは出ている。
+https://zenodo.org/records/17936497
+
+*[Trust-V: Toward Secure and Reliable Storage for Trusted Execution Environments [ASPLOS26]](https://dl.acm.org/doi/abs/10.1145/3779212.3790242)
+TEEの永続データの完全性を保証する、TEEのランタイムストレージ分離メカニズムであるTrusted Storageを提案。
+
+*[WorksetEnclave: Towards Optimizing Cold Starts in Confidential Serverless with Workset-Based Enclave Restore [ASPLOS26]](https://dl.acm.org/doi/abs/10.1145/3779212.3790249)
+SGXをサーバレスで使うとコールドスタート時の起動レイテンシとエンクレーブページキャッシュ (EPC) の過剰な消費が問題となる。
+WorksetEnclave は、スナップショットベースのアプローチを利用して、起動時間とエンクレーブメモリ使用量の両方を最適化
+
+*[The Use of Hardware Security Mechanisms (Secure Enclave) for Secure Storage of CryptographicKeys on Mobile Devices [UL Open Access 26]](https://ulopenaccess.com/papers/ULIRS_V03I01/ULIRS20260301_014.pdf)
+モバイルデバイスでの鍵管理比較で
+Apple Secure Enclave (SEP)
+Samsung Knox Vault
+Google Titan M2 
+を比較しているのが興味深い。
+
+
+### 2026/03/14
 *[Detecting Inconsistencies in ARM CCA’s Formally Verified Specification [ASPLOS26]](https://github.com/islet-project/scope)
 タイトルは「形式検証済み仕様における矛盾点の検出」であり、かなり攻撃的。
 出たら読む。
