@@ -4,6 +4,16 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/03/21
+*[Rootkit and Bootkit Detection Using TEE–TPM Architecture with Machine Learning and Blockchain Verification [IEEE Knowledge and Smart Technology (KST26)](https://ieeexplore.ieee.org/abstract/document/11432384)
+タイトルは惹かれるがAbstractからだと良く分からない。
+TEE＋TPMでRootkit / Bootkitを検出する？
+
+*[Trusted Execution for Secure and Privacy-Preserving Data Handling in Internet of Medical Things [ACM Trans. Privacy and Security 26]](https://dl.acm.org/doi/pdf/10.1145/3803554)
+メディカルIoTでTEEを使った時系列データ管理システム(time-series data management system: DMS) は興味がある。
+
+*[LiteAtt: Secure and Seamless IoT Services Using TinyML-based Self-Attestation as a Primitive [arXiv26]](https://arxiv.org/pdf/2603.19727)
+Arm Cortex-M TrustZoneを使ってSRAMをデバイス上で迅速に評価する、検証者不要のハイブリッド自己認証（SA）フレームワークであるLiteAttを提案
 
 ### 2026/03/21
 *[FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation [arXiv26]](https://arxiv.org/pdf/2603.09046)
