@@ -5,6 +5,65 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/03/21
+*[Making Hardware Features Bespoke: Operating System Support for Bes-Mode Processes [ACM Trans on Computer Systems 2026]](https://dl.acm.org/doi/pdf/10.1145/3802921)
+現代はプロセッサは高機能化やセキュリティ機能など機能過多(feature burden)であり、それによる性能低下や脆弱性がある。アプリから不要なものを取り除く新しいオペレーティングシステム（OS）の抽象化「Bespoke Process (bes-proc)」と、それを支えるシステム「IANVS」を提案。
+このOSではプロセスごとに「機能プロファイル」を定義し、必要な機能のみを有効にした専用の実行環境を構築する
+
+*[Mind the Gap: Where TEE Attestations Fall Short and Why We Need Proof of Cloud [SysTex26]](https://www.net.in.tum.de/fileadmin/bibtex/publications/papers/Rezabek-SysTEX-2026.pdf)
+TEEの実行がクラウドで行われていることを証明する方法。既に提案されている IntelのPlatform Ownership Endorsement (POE) とFlashbotsの Data Center Execution Assurance (DCEA) を比較。
+POEではCPUがプラットフォームを識別するPIID (Platform Instance Identity)が必要なので既存のCPUではできない。DCEAはIntel TXT（Trusted Execution Technology）などのDRTM（Dynamic Root of Trust Measurement）を利用して、ハイパーバイザーが正しく動作していることを証明するので実装可能。
+
+*[Walma: Learning to See Memory Corruption in WebAssembly [arXiv26]](https://arxiv.org/pdf/2603.24167)
+機械学習を活用してメモリスナップショットを分類することでメモリ破損と外部からの改ざんを検出する"WebAssembly Linear Memory Attestation"のためのフレームワークである Walma を提案。
+
+*[On Securing the Software Development Lifecycle in IoT RISC-V Trusted Execution Environments  [SenSys26]](https://arxiv.org/pdf/2603.17757)
+Enclaveのライフサイクル管理に不可欠な更新と移行のためのメカニズムは存在しない。
+RISC-V TEEの信頼できるファームウェア層であるセキュリティモニタ（SM）をSecure Enclaveの更新、セキュアな移行、状態の継続性、および信頼できる時刻を実現する3つのモジュール拡張機能する。
+
+*[Space Fabric: A Satellite-Enhanced Trusted Execution Architecture [arXiv26]](https://arxiv.org/pdf/2603.23745)
+宇宙空間で使うTEEのためのAttestation。話が壮大で面白い。
+単一ベンダーへの依存を減らすため、Space Fabricは信頼アンカーをNXP SE050とTROPIC01という2つの独立したセキュアエレメントに分散させ、両方のセキュアエレメントがattestation evidenceに共同署名する。
+暗号鍵はすべて、打ち上げ後に同一場所に配置されたセキュアエレメント内で生成され、地球上で署名鍵にアクセスさせない。
+プロトコルは
+Satellite Execution Assurance Protocol (SEAP)
+を想定。
+私のSysTex24論文”Delegating Verification”も参照さえていてよい。
+
+*[Bridging remote attestation and secure software updates in embedded systems [International Journal of Information Security 26]](https://link.springer.com/article/10.1007/s10207-026-01233-1)
+Attestationは重要だが、組み込みシステムで不可欠なソフトウェアアップデートに対する明示的なサポートが欠けている。
+TPMをベースとしたアップデート前後の期待される状態の両方を考慮した”RASUES”の提案。
+
+*[Towards Remote Attestation of Microarchitectural Attacks: The Case of Rowhammer [arXiv26]](https://arxiv.org/pdf/2603.24172)
+Attestationを阻害するRowhammer攻撃に対する検出するHammerWatchの提案。
+ECC DRAMからのマシンチェック例外(Machine-Check
+Exceptions: MCE)とPer-Row Activation Counting(PRAC)からのカウンタベースのインジケータを活用し、TPMハッシュチェーンを使用してカーネルレベルの攻撃者からこれらの測定値を保護。
+TPMとRowhammerを組み合わせた話は興味あり。
+
+*[Gyokuro: Source-assisted Private Membership Testing using Trusted Execution Environments [arXiv26]](https://arxiv.org/pdf/2603.23226)
+データ項目を開示することなく特定のデータ項目がデータベースに含まれているかどうかを検証する Source-assisted Private Membership Testing (SPMT) protocolをTEE内で強固にする提案。
+githubソースコード
+https://github.com/Jumpst3r/Gyokuro-Core
+ETHの中塚さんの論文。
+
+*[SoK: Understanding zkVM: From Research to Practice [AsiaCCS26]](https://eprint.iacr.org/2026/525.pdf)
+ゼロ知識仮想マシン(zkVM)についてのSoK論文。
+３つのレイヤ(1) ISAレイヤ(2) VMレイヤ(3) 証明レイヤに分けてパフォーマンス、スケーラビリティ、ユーザビリティへの影響を解説。
+似た論文として
+SoK: understanding zk-SNARKs: the gap between research and practice [USENIX Sec 26]
+https://www.usenix.org/conference/usenixsecurity25/presentation/liang-sok
+がある。
+
+*[Instruction-Level Exploratory Testing Framework for ARMv8-A Processors [ResearchSquare26]](https://assets-eu.researchsquare.com/files/rs-8542085/v1_covered_33b040f2-a810-4393-a3f6-df7f446faddd.pdf?c=1775037932)
+ARMv8-Aプロセッサ上でこれらの文書化されていない動作を明らかにし、特性を明らかにするために設計された命令レベルテストフレームワークを提案。
+githubソース
+https://github.com/Yang-xinzhe/armv8-hidden-inst-detector
+
+*[Multi-Language Implementations of NIST FIPS 203/204/205 with Hybrid Key Exchange, Composite Signatures, and TLS 1.3 Integration [2026]](https://d197for5662m48.cloudfront.net/documents/publicationstatus/312120/preprint_pdf/5c6e7be2b3b81bfafe72d65c6cff0490.pdf)
+耐量子暗号の実装をプログラミング言語(Python,Go,Java,JS,Rust,Swift, .NET, PHP)ごとに調査した論文。
+Githubでソースあり。
+https://github.com/liviuepure/PQC-Standards-Implementation
+
+### 2026/03/21
 *[Rootkit and Bootkit Detection Using TEE–TPM Architecture with Machine Learning and Blockchain Verification [IEEE Knowledge and Smart Technology (KST26)](https://ieeexplore.ieee.org/abstract/document/11432384)
 タイトルは惹かれるがAbstractからだと良く分からない。
 TEE＋TPMでRootkit / Bootkitを検出する？
