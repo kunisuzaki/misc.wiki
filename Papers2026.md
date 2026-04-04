@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/03/21
+### 2026/04/04
 *[Making Hardware Features Bespoke: Operating System Support for Bes-Mode Processes [ACM Trans on Computer Systems 2026]](https://dl.acm.org/doi/pdf/10.1145/3802921)
 現代はプロセッサは高機能化やセキュリティ機能など機能過多(feature burden)であり、それによる性能低下や脆弱性がある。アプリから不要なものを取り除く新しいオペレーティングシステム（OS）の抽象化「Bespoke Process (bes-proc)」と、それを支えるシステム「IANVS」を提案。
 このOSではプロセスごとに「機能プロファイル」を定義し、必要な機能のみを有効にした専用の実行環境を構築する
@@ -63,7 +63,7 @@ https://github.com/Yang-xinzhe/armv8-hidden-inst-detector
 Githubでソースあり。
 https://github.com/liviuepure/PQC-Standards-Implementation
 
-### 2026/03/21
+### 2026/03/28
 *[Rootkit and Bootkit Detection Using TEE–TPM Architecture with Machine Learning and Blockchain Verification [IEEE Knowledge and Smart Technology (KST26)](https://ieeexplore.ieee.org/abstract/document/11432384)
 タイトルは惹かれるがAbstractからだと良く分からない。
 TEE＋TPMでRootkit / Bootkitを検出する？
