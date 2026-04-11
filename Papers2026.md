@@ -5,6 +5,23 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/04/04
+*[HPCCFA: Leveraging Hardware Performance Counters for Control Flow Attestation [arXiv26]](https://arxiv.org/pdf/2603.29749)
+RISC-V Keystoneでパフォーマンスカウンタを用い、ROP/JOP などで制御フローが壊れたか検出する制御フローアテステーション。
+同じマシン上で 2 つの enclave （監視される側が TRACEE、検証する側が TRACER）を動かす。
+決定論的に振る舞うパフォーマンスカウンタを監視する。
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+
+### 2026/04/04
 *[Making Hardware Features Bespoke: Operating System Support for Bes-Mode Processes [ACM Trans on Computer Systems 2026]](https://dl.acm.org/doi/pdf/10.1145/3802921)
 現代はプロセッサは高機能化やセキュリティ機能など機能過多(feature burden)であり、それによる性能低下や脆弱性がある。アプリから不要なものを取り除く新しいオペレーティングシステム（OS）の抽象化「Bespoke Process (bes-proc)」と、それを支えるシステム「IANVS」を提案。
 このOSではプロセスごとに「機能プロファイル」を定義し、必要な機能のみを有効にした専用の実行環境を構築する
