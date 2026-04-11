@@ -10,15 +10,45 @@ RISC-V Keystoneでパフォーマンスカウンタを用い、ROP/JOP などで
 同じマシン上で 2 つの enclave （監視される側が TRACEE、検証する側が TRACER）を動かす。
 決定論的に振る舞うパフォーマンスカウンタを監視する。
 
-*[
+*[A New vTPM Architecture with Strong Isolation for the Cloud [ICA3PP 2025]](https://imt-atlantique.hal.science/hal-05287039v1)
+Intel SGXのEnclaveにTPMする提案。TDXのconfidential VMではなく通常のVMが対象。個々のVMとvTPMの紐づけが明確でない。Hypervisorで行っていたら信頼できない。紐づけは非常に重要。このため、
+Confidential VMではVM内に特権レベルを作ってvTPMを一体化している。例えば、
+AMD SEV SNPではVMP
+Intel TDXではTD Parititioning
+Arm CCAではPlane
+がある。
 
-*[
+*[TDXRay: Microarchitectural Side-Channel Analysis of Intel TDX for Real-World Workloads [IEEE SP26]](https://tdxray.cpusec.org/assets/tdxray_sp26.pdf)
+confidentail VM内のLLM (llama)プロンプトが解析できるTDXRay。
+Intel TDX物理的な共有リソースであるキャッシュ、インターコネクト、メモリコントローラをサイドチャネル攻撃する。
+SEPTrace、Load+Probe、TSX-Probe、MWAITProbeの４つのサイドチャネル攻撃プリミティブで解析する。
+ソースコード
+https://tdxray.cpusec.org/
+https://github.com/hoseinyavarzadeh/tdxray
 
-*[
+*[Styx: Collaborative and Private Data Processing With TEE-Enforced Sticky Policy [arXiv26]](https://arxiv.org/pdf/2604.04082)
+Intel SGXを使って機密データと処理のそれぞれのポリシーを両方に対応(Sticky Policy)するサンドボックス環境するStyx。
+実装はWebAssemblyらしい。
 
-*[
+*[WireTrust: A TrustZone-Based Non-bypassable VPN Tunnel [Nordsec25]](https://link.springer.com/chapter/10.1007/978-3-032-14782-0_16)
+Cortex-A TurstZoneを使ってWireGuardを強化する。OSが侵害された場合でもトンネルを迂回しようとする試みをブロックする。
+ソースコードがあるがNXP Nitrogen8Mボード用らしい。
+https://github.com/wiretrust/wiretrust
 
+*[Towards efficient malicious-secure multi-party private set union: Harnessing trusted execution environments [Information Security and Applications 26]](https://www.sciencedirect.com/science/article/abs/pii/S2214212626000906)
+互いのデータを秘密にしたまま計算できる暗号技術Multi-party Private Set union (MPSU)は計算オーバーヘッドが大きい。
+この問題をPass(EUROCRYPT 2017)の理想的な機能定義に基づいて TEE を MPSU と統合し、悪意のある攻撃者から保護する。実装はIntel SGX。
 
+*[Ticket to Hide: Practical, Private Proofs of Provenance for TLS [ePrint26]](https://eprint.iacr.org/2026/540.pdf)
+TLS接続を譲渡するためにクライアントがTLSアプリケーションデータの出所を証明し、任意のプロパティを検証者に開示するTLS Oracle(DECO Protocl [CCS2020])を拡張するものらしい。
+ソースコードもある。https://github.com/ryanjlittle/ticket-to-hide
+
+*[Rollbaccine: Herd Immunity against Storage Rollback Attacks in TEEs [ACM Management of Data 2026]](https://dl.acm.org/doi/pdf/10.1145/3786693)
+TEEはクラッシュ後に永続ストレージを以前の状態に戻すことができるディスクロールバック攻撃からアプリケーションを保護できない。
+これを解決するロールバック耐性を提供するDeviceMapperであるRollbaccineの永安。
+AMD SEV-SNPで実装。
+githubでAzure用のソースが出ている。
+https://github.com/davidchuyaya/rollbaccine
 
 
 ### 2026/04/04
