@@ -4,6 +4,22 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/04/18
+*[Efficient e = 3 Threshold RSA via Integer Coordinates for Intel SGX [ePrint26]](https://eprint.iacr.org/2026/685.pdf)
+SGX Enclaveでは SIGSTRUCT で使う RSA 公開指数を e=3 に固定しているため標準のe=65537 が使えず、複数の当事者が協力して暗号操作するThreshold RSA signaturesが使えない。この問題を解決する論文。
+
+*[CAGE-V: Confidential Computing Architecture supporting Guest Enclaves for RISC-V [Asia CCS26]
+https://tugraz.elsevierpure.com/de/publications/cage-v-confidential-computing-architecture-supporting-guest-encla/
+Abstractのみなので詳細が分からなくが、タグ付きメモリを使用をTEEらしい。
+
+*[TrustSpace: Trusted memory space against control hijacking attacks [Journal of Systems Architecture 26]](https://www.sciencedirect.com/science/article/abs/pii/S1383762126001190)
+Arm TrustZoneではノーマル側の割込みで起動するものがあるが、OSのデバイスドライバの脆弱性を悪用して割り込みフローの重要なデータ（割り込みスタック内の戻りアドレスなど）を変更することで、割り込みフローを乗っ取る。キュアモニタコール（SMC）ではなく、悪意のある関数を実行するように割り込みフローをリダイレクトできてしまう。
+TrustSpace は割り込み終了時に変更されたアドレスをバックアップアドレスに置き換えることで、SMC 関数を正しく呼び出す。
+
+*[CACTEE: Confidential Asset Certification using Trusted Execution Environments [SysTex26]](https://iakkus.github.io/papers/2026-systex-akkus-cactee.pdf)
+SBOMやMLBOM(Machine Learning Bill of Materials)は依存関係をより透明化することで、所有権と説明責任に焦点を当てるが、透明性と機密性の間に矛盾がある。
+様々な機密資産に対して、様々な特性に関する第三者検証可能な証明書を作成する汎用システムCACTEEの提案
+
 ### 2026/04/11
 *[HPCCFA: Leveraging Hardware Performance Counters for Control Flow Attestation [arXiv26]](https://arxiv.org/pdf/2603.29749)
 RISC-V Keystoneでパフォーマンスカウンタを用い、ROP/JOP などで制御フローが壊れたか検出する制御フローアテステーション。
