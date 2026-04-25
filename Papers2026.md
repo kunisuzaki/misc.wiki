@@ -4,6 +4,26 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2026/04/25
+*[Cerisier: A Program Logic for Attestation in a Capability Machine [arXiv26]](https://arxiv.org/abs/2604.13638)
+既存の形式検証技術でアテステーションに関するモジュール推論や、信頼できるコード、信頼できないコード、
+およびアテステーションされたコードを組み合わせたシステムのエンドツーエンドの特性証明はサポートされていない。
+信頼できるコード、信頼できないコード、およびアテステーションされたコードに関するモジュール推論のための最初のプログラムロジックであるCerisierの提案。
+ソースコードはあるが実際のSGXやSEV-SNPには対応していないようだ
+https://github.com/logsem/cerisier
+
+*[Performance Analysis and Security Evaluation of RFC 9783 PSA Attestation Tokens in Resource-Constrained IoT Environments [IEEE ACDSA26]](https://ieeexplore.ieee.org/abstract/document/11467770)
+リソース制約のある IoT デバイス(Arm Cortex-M)に実装された RFC 9783 PSA アテステーショントークンの包括的なパフォーマンス分析とセキュリティ評価
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2026/04/18
 *[Efficient e = 3 Threshold RSA via Integer Coordinates for Intel SGX [ePrint26]](https://eprint.iacr.org/2026/685.pdf)
 SGX Enclaveでは SIGSTRUCT で使う RSA 公開指数を e=3 に固定しているため標準のe=65537 が使えず、複数の当事者が協力して暗号操作するThreshold RSA signaturesが使えない。この問題を解決する論文。
