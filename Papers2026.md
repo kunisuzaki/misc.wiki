@@ -16,12 +16,45 @@ https://github.com/logsem/cerisier
 *[Performance Analysis and Security Evaluation of RFC 9783 PSA Attestation Tokens in Resource-Constrained IoT Environments [IEEE ACDSA26]](https://ieeexplore.ieee.org/abstract/document/11467770)
 リソース制約のある IoT デバイス(Arm Cortex-M)に実装された RFC 9783 PSA アテステーショントークンの包括的なパフォーマンス分析とセキュリティ評価
 
-*[
+*[M-AuRA: Mutual Authentication and Remote Attestation over EDHOC [IEEE Trans Computer 2026]](https://ieeexplore.ieee.org/abstract/document/11457387)
+COSE上でエフェメラルディフィーヘルマン（EDHOC）プロトコル(IETF RFC9528, 2024)を活用する軽量相互Remote AttestationであるM-AuRA。
+ソースコード　https://github.com/lake-wg/ra
+この論文のベースはIEEE ISCC 2025 で発表されている。
+AuRA: Remote Attestation over EDHOC for Constrained
+Internet-of-Things Use Cases [ISCC 2025]
+https://hal.science/hal-05114120v1/document
 
-*[
+*[Leveraging Confidential Computing to Enhance Data Privacy in Hyperledger Fabric [MDPI Blockchains 26]](https://www.mdpi.com/2813-5288/4/2/4)
+SGXのGramineにHyperledger Fabric (HLF) 上に構築し、アプリケーションレベルのメカニズムだけでは実現できないレベルのデータプライバシーを保証
 
-*[
+*[Security Comments on “Resisting Compromise in Remote Swarm Attestation: Dependable and Secure Key Computation for Prover and Verifier” [IEEE Trans Dependable and Secure Computing 26]](https://ieeexplore.ieee.org/abstract/document/11482471)
+2025年に出版された論文へのコメント論文(2ページ)。
+過去の露文の主張(known session-specific temporary information (KSSTI) 攻撃耐性)が十分でないと述べている。
 
+*[A Survey of Trust Chain in Secure Embedded Systems: From Secure Boot to TEE Applications [IEEE ACCESS 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11483123)
+セキュアブートからTEEアプリまでの信頼の連鎖に関するサーベイ論文。
+私のFOSDEM2025での発表も参照されている。ありがたい。
+
+*[Process Control Block Designs in Embedded Operating Systems: A Comparative Review [ACDSA26]](https://ieeexplore.ieee.org/abstract/document/11467928)
+組込みOSでのPCB（プロセスコントロールブロック）のサーベイ。
+体系的な分析が少なく、ニッチかなりマニアックな分野に思えるけど重要そう。
+
+*[A Case Study in Firmware Verification: Applying Formal Methods to Intel TDX Module [Tools and Algorithms for the Construction and Analysis of Systems(TACAS 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-22749-2_3)
+最先端のC言語プログラムアナライザ6種類をTDXモジュールファームウェアに適用。
+ファームウェア特有の課題を明確にした。
+
+*[Bringing Confidential Computing to Android [MobiSys26]](https://www.shwetashinde.org/publications/aster_mobisys26.pdf)
+AndroidにArm CCAをベースとしてPVMのAsterを実装する研究。ETHのShweta Shinde先生。
+https://aster-cca.github.io/
+
+*[PowerHooK: Enabling Software-Based Power Side Channels Against AMD SEV Technologies via Transient-Execution Replay [WOOT 26]](https://tugraz.elsevierpure.com/en/publications/powerhook-enabling-software-based-power-side-channels-against-amd/)
+AMD SEV-SNPに対する電力サイドチャネル攻撃PowerHooK。
+AES-NIに対して攻撃してAESキーを取得。
+
+*[FABRICKED: Misconfiguring Infinity Fabric to Break AMD SEV-SNP [USENIX Sec26]](https://www.shwetashinde.org/publications/fabricked_usenix26.pdf)
+チップレット間を繋ぐInfinity Fabricのルーティング設定において、システム管理プロセッサ（PSP）がメモリへの書き込みを行う際、本来のDRAM規則よりもMMIO（入出力）規則を優先するという設計上の挙動を特定。
+攻撃者は、本来信頼されていないUEFIファームウェアを悪用してこの通信経路を不正に書き換えることで、セキュリティの根幹となるRMP(reverse map table)を汚染することが可能。
+Github https://fabricked-attack.github.io/
 
 
 ### 2026/04/18
