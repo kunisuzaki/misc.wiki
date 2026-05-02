@@ -6,6 +6,29 @@
 
 
 ### 2026/04/25
+*[Keystone with Linux PREEMPT_RT: Real-Time Enclaves on RISC-V? [SysTex26]](https://dl.acm.org/doi/epdf/10.1145/3805690.3805735)
+RISC-VのTEEであるKeystoneでLinuxのリアルタイムスケジューリングが影響するかの話。リアルタイムプロセスが一つだと問題がないが、複数だと問題が出るようだ。
+githubにはHiFive Unmatched Rev. Bで有効なイメージファイルがある。
+https://github.com/ReSP-Lab/2026-systex-keystone-rt-linux
+
+*[Mind the Gap: Where TEE Attestations Fall Short and Why We Need Proof of Cloud [SysTex26]](https://systex-workshop.github.io/2026/papers/systex26-paper66.pdf)
+TEEがクラウドで実行されていることを証明するクラウド証明（Proof of Cloud）の比較。対象は二つ。
+IntelのPlatform Ownership Endorsement(POE) [Intel 25]
+FlashbotsのData Center Execution Assurance (DCEA) [arXiv25]
+
+*[On Attestation Dilution [SysTex26]](https://systex-workshop.github.io/2026/papers/systex26-paper24.pdf)
+アテステーション希釈(Attestation Dilution)
+アテステーションではバイナリのハッシュを含むがクローズドソフトでは中身は保証できない。
+ユーザが検証できないアテステーションの数を希釈とする。Arm CCAを例にして面白い。
+要素は下記。
+Application Processor (AP) 
+RMMRuntime Security Engine (RSE)
+System Control Processor (SCP)
+Configuration
+
+
+
+### 2026/04/25
 *[Cerisier: A Program Logic for Attestation in a Capability Machine [arXiv26]](https://arxiv.org/abs/2604.13638)
 既存の形式検証技術でアテステーションに関するモジュール推論や、信頼できるコード、信頼できないコード、
 およびアテステーションされたコードを組み合わせたシステムのエンドツーエンドの特性証明はサポートされていない。
@@ -71,7 +94,8 @@ TrustSpace は割り込み終了時に変更されたアドレスをバックア
 
 *[CACTEE: Confidential Asset Certification using Trusted Execution Environments [SysTex26]](https://iakkus.github.io/papers/2026-systex-akkus-cactee.pdf)
 SBOMやMLBOM(Machine Learning Bill of Materials)は依存関係をより透明化することで、所有権と説明責任に焦点を当てるが、透明性と機密性の間に矛盾がある。
-様々な機密資産に対して、様々な特性に関する第三者検証可能な証明書を作成する汎用システムCACTEEの提案
+様々な機密資産に対して、様々な特性に関する第三者検証可能な証明書を作成する汎用システムCACTEEの提案。
+githubにConfidential Asset Certificationのソースがある。https://github.com/Nokia-Bell-Labs/confidential-asset-certification-using-tees
 
 ### 2026/04/11
 *[HPCCFA: Leveraging Hardware Performance Counters for Control Flow Attestation [arXiv26]](https://arxiv.org/pdf/2603.29749)
