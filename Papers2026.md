@@ -42,17 +42,36 @@ OpenCV、mlpack、emlearnに対応する脆弱性を発見。
 githubには何もない。
 https://github.com/UzL-ITS/TrEEStealer
 
-*[
+*[StepOverflow: PMC Overflows on AMD SEV [SysTex26]](https://dl.acm.org/doi/abs/10.1145/3805690.3805727)
+AMD SEV-SNP のPerformance Monitoring Counter(PMC) のオーバーフローを利用するサイドチャネル攻撃を実証。
 
-*[
+*[TAT: Attesting Trajectory Integrity of Industrial Robotic Arms [USENIX Sec26]](https://www.usenix.org/conference/usenixsecurity26/presentation/yao)
+論文が当日にならないと公開されないUSENIX Sec論文。
+産業用ロボットアームの動作が意図した経路に沿っていることを保証する軌道整合性（Trajectory Integrity）
 
-*[
+*[Plug'n'Trust: Fine-Grained USB Device Isolation for ARM TrustZone [International Conference on Information Systems Security and Privacy (CISSP26)]](https://www.scitepress.org/Papers/2026/142499/142499.pdf)
+通常のTrustZoneでは個々のUSBデバイスの制御ができない問題を解決。
+TusbEE はTrustZone内に最小限の信頼できる USB ドライバを実装し、標準の xHCI USB ホスト コントローラと直接やり取りできるようする。ドライバはバスをきめ細かく制御し、TEEが割り当てたUSBデバイスを残りの非セキュアな周辺機器から分離。
+TusbEEがUSB 3.0デバイスにおいて、最大22.7%のパフォーマンスオーバーヘッドで実用的なUSBデバイス分離を実現することが実証。
+面白いがRaspberry Pi4で実装などちょっと不思議なところがある。
 
-*[
+*[DistShield: Distribution Preserving Model Obfuscation for Real-Time TEE-Shielded Secure Inference on IoT devices [IEEE IoT Journal 26]](https://ieeexplore.ieee.org/abstract/document/11493442)
+IoTにおけるオンデバイス推論はネットワーク遅延などのメリットがある一方で、モデル盗難のリスクがある。
+その解決策として重要なパラメータを難読化し、TEEで難読化解除キーを保護する方法があるが、分布異常から推論が可能。
+分布を維持する難読化で対処するDistShieldの提案。
 
-*[
+*[Research on a realtime detection scheme for trusted computing architecture of ARM-Linux-based localization-oriented devices [International Conference on Computer Application and Information Security (ICCAIS 2025)]](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14170/141701Q/Research-on-a-realtime-detection-scheme-for-trusted-computing-architecture/10.1117/12.3109274.pdf)
+TPMベースのIMA(Integrity Measurement Architecture)ではなく、
+中国のTrusted Cryptography Modules (TCM)ベースのLightweight Trust Measurement (LTM)を使った
+Lightweight Real-time Trusted Detection (LRTD)
+OSも中国製LinuxであるKylinosを使っている。
+ICCAISは中国系の国際会議？
+https://www.iccaise.com/
 
-*[
+*[TrustSeed: Lightweight Attestation Protocol for Ensuring LLM Integrity [DATE26]](https://past.date-conference.com/proceedings-archive/2026/DATA/1124.pdf)
+LLMの完全性を保証するTrustSeed。
+TEEを使っているようで実装もNvidia JetsonやAMD Ryzen とあるが、何のCPUのTEEを使ってるか書いてない。
+良く査読が通ったと思う。
 
 
 
