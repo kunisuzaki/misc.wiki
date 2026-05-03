@@ -26,6 +26,36 @@ RMMRuntime Security Engine (RSE)
 System Control Processor (SCP)
 Configuration
 
+*[UncoreBleed: AEX-Free, High-Resolution, and Low-Noise Side-Channel Attacks on SGX Enclaved Execution [USENIX Sec26]](https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_chen-decheng.pdf)
+コア外(uncore)のPMC(Performance Monitoring Counter)を使ったSGX Enclaveへのサイドチャネル攻撃。
+TLBlur [USENIX Sec25]との比較が面白い。
+https://github.com/TLBlur-SGX/tlblur
+Authorの一人はBlackHat Asiaで我々の発表に興味を持った人だ。
+
+*[Breaking Isolation: Last-level Cache Side-Channel Attacks on AWS Nitro Enclaves [SysTex26]](https://dl.acm.org/doi/epdf/10.1145/3805690.3805729)
+Nitro Enclaves は専用CPUコアを使用し、Nitroハイパーバイザを介してメモリ分離を強制することで他のインスタンスとの共有キャッシュはないとされるが、AWS EC2 VMとエンクレーブがLLCを共有していることを示し、エンクレーブのアクティビティを実用的に監視できることを実証した
+
+*[TrEEStealer: Stealing Decision Trees via Enclave Side Channels [arXiv26]](https://arxiv.org/pdf/2604.18716)
+Intel SGXで保護された機械学習のDecision Trees (DT)を盗むための高精度抽出攻撃 TrEEStealer。
+SEV-Stepフレームワークとパフォーマンスカウンタを用いた先行研究を踏襲。
+OpenCV、mlpack、emlearnに対応する脆弱性を発見。
+githubには何もない。
+https://github.com/UzL-ITS/TrEEStealer
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 
 
 ### 2026/04/25
