@@ -73,8 +73,57 @@ LLMの完全性を保証するTrustSeed。
 TEEを使っているようで実装もNvidia JetsonやAMD Ryzen とあるが、何のCPUのTEEを使ってるか書いてない。
 良く査読が通ったと思う。
 
+*[SoK: The Cyber Attack Surface of Unmanned Vehicles (UxVs) [IEEE Euro SP 26]](https://www.researchgate.net/profile/Alessandro-Cantelli-Forti-2/publication/404081368_SoK_The_Cyber_Attack_Surface_of_Unmanned_Vehicles_UxVs/links/69e8dd21f8b7442ba1a15536/SoK-The-Cyber-Attack-Surface-of-Unmanned-Vehicles-UxVs.pdf)
+ドローンに対するサイバー攻撃サーベイ論文。
+起動時にAttestationする話は興味あり
 
+*[SKernel: An Elastic and Efficient Secure Container System at Scale with a Split-Kernel Architecture [EuroSys26]](https://dl.acm.org/doi/epdf/10.1145/3767295.3769332)
+セキュアコンテナシステムであるSKernel。
+SKernelはゲストカーネルを
+SKernel-R（ホストとの連携によるリソース管理）とSKernel-D（ホストの関与なしに高性能なI/O操作を実行）の2つのコンポーネントに分離。
+SKernel-Vは軽量ハイパーバイザーとしてSKernel-Rに対応する。
 
+*[Pyramid: A Secure, Resource-Efficient, and Pluggable Kubernetes for Multi-Tenancy [EuroSys 26]](https://dl.acm.org/doi/abs/10.1145/3767295.3769324)
+TEE(ADM SEV-SNP)とKubernetes(k8s)を組み合わせた
+プラグイン可能なコンテナオーケストレーションシステム「Pyramid」の提案。
+shadow Podは実際のPodから機密情報を除去した「脱感作（desensitized）」されたオブジェクトに興味あり。
+
+*[TrustWeave: Integrity Measurement and Attestation For Multi-Cloud LLMs [EuroSys26]](https://dl.acm.org/doi/abs/10.1145/3767295.3803586)
+通常Linux IMA(Integrity Measurement Architecture)ではTPMにMeasurementを記録するが、TrustWeaveはIntel TDX が提供するRTMR (Runtime Measurement Register)に記録する。面白い！
+更にマルチクラウドのLLMに適用している。
+
+*[TEE-based On-demand Key Distribution for Hierarchical In-Vehicle Zonal Architecture [DATE26]](https://past.date-conference.com/proceedings-archive/2026/DATA/649.pdf)
+現在の車では階層型ゾーンE/Eアーキテクチャになっているが、中央コンピュータとゾーンコントローラ間のサブマスター鍵の生成と配布を保護するために、TEE のハードウェアレベルのセキュリティを活用し、各ゾーンの分離をする。
+NVIDIA Jetson AGX OrinでOP-TEEを使って実装。
+
+*[An Efficient Secure Boot Mechanism Leveraging DICE as a Use Case [DATE26]](https://past.date-conference.com/proceedings-archive/2026/DATA/483.pdf)
+Arm Cortex-MでのDICE(Device Identifier Composition Engine)の実装。
+OpenDICE, Zephyr, MCUboot, mbedTLSを活用。
+Verifierに何と使うのか知りたい。
+
+*[The PMP Snapshot Engine: Fast and Fault-Resilient PMP Reconfiguration for RISC-V [DATE26]](https://past.date-conference.com/proceedings-archive/2026/DATA/551.pdf)
+32bit RISC-V (CV32E40S)のPMPのスナップショットを取る。PMPはRISC-VのTEEであるKeystoneやMultiZoneでも活用されている。
+githubによるとRTOSのContext Switchのアクセラレータとして使うらしい。
+https://github.com/Quantum-Computer-Engineering/PMP-Snapshot-Engine
+
+*[Resolving Conflicts Between RTOS Timekeeping and Uninterruptable Trusted Computing [arXiv26]](https://arxiv.org/pdf/2604.24277)
+ARM TrustZone-MでのSecure WorldとNormal Worldの時間管理の問題を解決する。
+RTOSは、独自の時間概念（時刻保持）を進めるために定期的な割り込み（SysTick）に依存するが、これがTEEでの割込み処理と競合する。
+ソースコードが公開とあるが、既にない。
+https://anonymous.4open.science/r/securesystick-B6BC/README.md
+
+*[TCNN: A TEE-Based Efficient and Secure Neural Network Inference Framework in the Cloud [2026]](https://fyust.edu.cn/gjhyqk/cscwd2026/papers/paper_784.pdf)
+GPUをTEE 側に着けるのではなく、GPUに与える処理を暗号化している？
+クラウドとあるが、特定ベンダーではなく、自前のSGXとNvidia A100で評価。
+
+*[Agentic Witnessing: Pragmatic and Scalable TEE-Enabled Privacy-Preserving Auditing [arXiv26]](https://arxiv.org/pdf/2604.24203)
+機密データの監査と言う矛盾に挑む論文。
+ゼロ知識証明ではロジックの監査には適さないため、 Agentic Witnessingを開発。
+3つのエージェント
+検証者（データセットの特性をチェックしたいエージェント）
+証明者（データセットの所有者）
+監査者（データセットを検査するエージェント。TEEで実行）
+で構成される。
 
 
 ### 2026/04/25
