@@ -150,7 +150,7 @@ SGXのGramineにHyperledger Fabric (HLF) 上に構築し、アプリケーショ
 
 *[Security Comments on “Resisting Compromise in Remote Swarm Attestation: Dependable and Secure Key Computation for Prover and Verifier” [IEEE Trans Dependable and Secure Computing 26]](https://ieeexplore.ieee.org/abstract/document/11482471)
 2025年に出版された論文へのコメント論文(2ページ)。
-過去の露文の主張(known session-specific temporary information (KSSTI) 攻撃耐性)が十分でないと述べている。
+過去の論文の主張(known session-specific temporary information (KSSTI) 攻撃耐性)が十分でないと述べている。
 
 *[A Survey of Trust Chain in Secure Embedded Systems: From Secure Boot to TEE Applications [IEEE ACCESS 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11483123)
 セキュアブートからTEEアプリまでの信頼の連鎖に関するサーベイ論文。
