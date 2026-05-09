@@ -4,8 +4,40 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/05/09
+*[AgenTEE: Confidential LLM Agent Execution on Edge Devices]](European Workshop on Machine Learning and Systems. 2026)
+https://dl.acm.org/doi/pdf/10.1145/3805621.3807660
+低レイテンシとユーザープライバシー向上のためエッジデバイス上で直接AI Agentを実行するため、Arm CCAを使う提案。
+Arm CCAがスマホ等に入ることが予想できる論文。
 
-### 2026/04/25
+*[Privacy-Preserving and Scalable Verification via Zero-Knowledge Proofs for Client-Side Programmable Execution [IEEE Computer Supported Cooperative Work in Design 26]](https://fyust.edu.cn/gjhyqk/cscwd2026/papers/paper_766.pdf)
+Clinet側のプログラムが意図した通り実行しているかにゼロ知識簡潔非対話型を適用し、再実行やコード開示なしに信頼できる検証。
+Execution CorrectnessのためのZKP。
+
+*[BLUEPRINT, BOOTSTRAP, AND BRIDGE: A SECURITY LOOK AT NVIDIA GPU CONFIDENTIAL COMPUTING [MLSys2026]](https://gzs715.github.io/pubs/GPUCC_MLSYS26.pdf)
+VIDIA GPU Confidential Computing (GPU-CC) の解説。
+GPU内のCPUの解説が良い。Foundation Security Processor (FSP)やGPU System Processor (GSP)など普段は見えないところ。
+Attestationの解説もある。
+著者らは
+NVIDIA GPU Confidential Computing Demystified [arXiv25]
+https://arxiv.org/html/2507.02770v1
+も執筆。NvidiaのGPU中身の解説。お勧め！
+
+*[Keystone-Vault: Hardware-Assisted Efficient Intra-Enclave Isolation for RISC-V TEEs [IEEE Trans. Comp 2026]](https://ieeexplore.ieee.org/abstract/document/11506026)
+RISC-V Keystone Enclave内でのきめ細かな分離を可能にするKeystone-Vaultを提案。Donkyメモリ保護キーメカニズムを再実装。
+Donky memory protectionはUSENIX Sec20論文。
+https://www.usenix.org/conference/usenixsecurity20/presentation/schrammel
+
+*[KingsGuard: Enclave Data Protection Under Real-World TEE Vulnerabilities [CCS26]](https://arxiv.org/pdf/2605.00613)
+エンクレーブ内での機密データの伝播を体系的に監視および制御する新しいTEE設計であるKINGSGUARDを提案。
+ハードウェアにおけるきめ細かなデータフロー追跡とチェックを強制することで、機密データがエンクレーブ境界から漏洩しないことを保証。
+実装はRISC-V  Shakti-Cをベース。
+
+*[Characterizing Trust Boundary Vulnerabilities in TEE Container Systems: An Empirical Study [ACM FSE26]](https://users.cs.duke.edu/~dz132/pub/fse26.pdf)
+TEE containersの体系的な評価を可能にするため、分離境界を正確に検証・ベンチマークする自動アナライザー「TBouncer」を開発。
+OSインタフェース、暗号化I/O、オーケストレーション層という3つの主要な信頼境界を定義し、GramineやOcclum、CoCoといった主要なシステムを検証。
+
+### 2026/05/02
 *[Keystone with Linux PREEMPT_RT: Real-Time Enclaves on RISC-V? [SysTex26]](https://dl.acm.org/doi/epdf/10.1145/3805690.3805735)
 RISC-VのTEEであるKeystoneでLinuxのリアルタイムスケジューリングが影響するかの話。リアルタイムプロセスが一つだと問題がないが、複数だと問題が出るようだ。
 githubにはHiFive Unmatched Rev. Bで有効なイメージファイルがある。
