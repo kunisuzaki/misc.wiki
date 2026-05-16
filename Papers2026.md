@@ -4,6 +4,55 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/05/16
+*[When Agents Handle Secrets: A Survey of Confidential Computing for Agentic AI [arXiv2026]](https://arxiv.org/pdf/2605.03213)
+エージェント型AIのためのConfidential Comutingのサーベイ論文。
+対象TEEはIntel SGX、Intel TDX、AMD SEV-SNP、ARM TrustZone、ARM CCA、NVIDIA H100など。
+防御技術の比較が面白い。
+TEESlice [ACM Trans Software Engineering and Methodology 25], CMIF [DASFAA 25], TEECHAT [ICML 25], Omega [arXiv25], AttestMCP [arXiv26], CAEC [arXv25], BlockA2A [arXiv25] 学習と推論で使われるCCをサーベイし直して欲しいぞ。
+
+*[A Systematic Literature Review on the Taxonomy of Ransomware Attacks[Frontiers in Computer Science and Artificial Intelligence 26]](https://al-kindipublisher.com/index.php/fcsai/article/view/12571/11320)
+ランサムウェアのサーベイ論文。
+分類図を作って欲しい。
+
+*[Securing ATM Transactions: Integrating Cryptographic Protocols and AI-Enhanced Approaches [ World Conference on Computational Science and Technology (WcCST26)]](https://ieeexplore.ieee.org/abstract/document/11496156)
+ATMの脆弱性を掘り下げ、暗号とAIを融合させてデータ保護を強化する安全なATMフレームワークを設計する。
+ATMの現状は公開されないので興味あり。
+
+*[Constraining Host-Level Abuse in Self-Hosted Computer-Use Agents via TEE-Backed Isolation [arXiv26]](https://arxiv.org/pdf/2605.06393)
+OpenClawなど、自己ホスト型コンピュータ利用エージェント(Self-hosted computer-use agents :SHCUAs)はコマンドを直接実行できて危険。
+本論文では各自実行環境のTEEを使った操作モデルをIntel TDXとOpenClawを使って評価。
+
+*[TIRA: Task-Based Intermittent Remote Attestation [SenSys26]](https://dl.acm.org/doi/full/10.1145/3774906.3802751)
+起動時の静的認証(static attestation)とタスク遷移時の動的認証(dynamic attestation)を提供する初のリモート認証フレームワーク。
+TI MSP430ベースのプラットフォーム上でフレームワークを実装。
+
+*[CCX: Enabling Unmodified Intel SGX Applications on Arm CCA[arXiv26]](https://arxiv.org/pdf/2605.07548)
+ソースコードの変更なしに既存のSGXアプリケーションをArm CCA上で実行できるようにするフレームワークであるCCXの設計と実装。githubでソースあり。
+CCX Functional QEMU Prototype 
+https://github.com/ma-schulze/ccx  
+CCX Performance Prototype 
+https://github.com/ma-schulze/ccx_nitrogen8m
+
+*[FISEL: Isolate and secure processes from privileged　attackers using eBPF [COMPSAC26]](https://hal.science/hal-05616332/document)
+LinuxのeBPFをArm TrustZone内で安全に実行する提案。
+類似研究B-Box [USENIX Sec 24]
+B-Boxはソースあり。
+https://gitlab.com/brown-ssl/beebox
+
+*[EquiLink Bridge: A Semi-Custodial Approach to Cross-Chain Transactions via TEE [IEEE Transactions on Services Computing 26]](https://ljiao.github.io/papers/tsc26-tee.pdf)
+現在のブロックチェーンはカストディアル型と非カストディアル型に分けられるが、それぞれで長短がある。
+Intel SGXをTEEとして活用して両方の利点を組み合わせたセミカストディアル型ブリッジであるEquiLinkを提案。
+github https://github.com/Stdwill/EquiLink-bridge
+
+*[Evolution of Remote Attestation: A Systematic Literature Review of Post-2020 Approaches [4th International Workshop on Trends in Digital Identity 2026]](https://seclab.cs.hm.edu/assets/pdf/fw-rea-2026.pdf)
+Remote Attestationのサーベイ。
+TEEやTPMなど対象に分かれてのサーベイも欲しい。
+
+*[The role of Remote Attestation in CRA compliance: don't just claim it, prove it [2026]](https://biblio.ugent.be/publication/01KRGJ9SHJ935Y5DQWJ82174RS)
+欧州のサイバーレジリエンス法（CRA）が求めるデータやシステムの完全性保護で、リモートアテステーション（遠隔検証）を用いて客観的に証明することの重要性を説明。
+
+
 ### 2026/05/09
 *[AgenTEE: Confidential LLM Agent Execution on Edge Devices]](European Workshop on Machine Learning and Systems. 2026)
 https://dl.acm.org/doi/pdf/10.1145/3805621.3807660
