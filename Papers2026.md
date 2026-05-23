@@ -21,17 +21,30 @@ Dilithium-3 と Kyber-768 を既存の TEE アーキテクチャに統合する�
 Confidential Containerを管理するための OCI 互換ランタイムアーキテクチャである EBCC（Enclave-Backed Confidential Containers）の提案。
 RISC-V Keystone バックエンド上で EBCC を実装。
 
-*[
+*[Insecure Despite Proven Updated: Extracting the Root VCEK Seed on EPYC Milan via a Software-Only Attack [arXiv26]](https://arxiv.org/pdf/2605.12990)
+AMD SEV-SNPのe AMD Secure Processor (ASP)上でコード実行を実現するMilanLaunchy攻撃の論文。
+本来はベンダーロックされたプラットフォームセキュアブート（PSB）のバイパスする。
+Attestationの証明で使うVECK Seedを盗むことが出来る。
+github https://github.com/muyan29/MilanLaunchy
 
-*[
+*[Towards Secure and Efficient Driver Support for Embedded TEE Systems [IEEE Trans on Dependable and Secure Computing 2026]](https://ieeexplore.ieee.org/abstract/document/11520890)
+Arm TrustZoneをベースにTEEドライバとREEドライバのペアを生成し、連携させることで、安全かつ効率的なTEEドライバサポートを実現するツインドライバアプローチを提案。
 
-*[
+*[FISEL: Isolate and secure processes from privileged attackers using eBPF and Linux Security Modules [2026]](https://hal.science/hal-05621816/document)
+従来のSandboxは悪意のあるアプリを隔離するものに対して、TEEなどは悪意のあるシステムからアプリを守るので reverse sandbox と定義。
+提案するFISELではソフトウェアベースのreverse sandboxを提案。
+LinuxのeBPF技術とLinux Security Module (LSM) を用いて厳格なアクセス制御を提供する。
 
-*[
+*[SoK: All You Ever Wanted to Know About Bootloader Security But Were Afraid to Ask [IEEE S&P 2026]](https://machiry.github.io/files/soksp2026.pdf)
+ブートローダのSoK論文。EDKII, CoreBoot, GRUB, U-Boot, MCUboot, SeaBios, Windows Boot Manageなどが挙がっていて面白そう。
+githubにBootloader Collectionがある。
+https://github.com/BreakingBoot/oss-bootloaders　
 
-*[
-
-
+*[TEE. fail: Breaking Trusted Execution Environments via Memory Bus Interposition [IEEE S&P Poser2026]](https://www.ieee-security.org/TC/SP2026/downloads/posters/sp2026posters-final75.pdf)
+TEEに関する3つの疑問。
+最新のTEEハードウェアに対する物理攻撃の真のコストはどれくらいか？
+このような攻撃は低予算のアマチュアでも実行可能か？
+もし可能であれば、どのようにすれば最善の防御策となるか？
 
 
 ### 2026/05/16
