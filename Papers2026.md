@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/05/16
+### 2026/05/23
 *[BREAKFAST: Confused Deputy Attack on Infinity Fabric to Break AMD SEV-SNP [IEEE S&P 26]](https://xca-attacks.github.io/breakfast/breakfast_oakland26.pdf)
  IEEE S&P 26 Distinguished Paper Award. 
 AMD SEV-SNPは信頼できるコプロセッサPSP(Platform Security Processor)が本来必要のないメモリ操作に対しても特権的なセキュリティ属性を伝播させてしまう脆弱性を使った攻撃。
