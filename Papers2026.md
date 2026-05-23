@@ -5,6 +5,36 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/05/16
+*[BREAKFAST: Confused Deputy Attack on Infinity Fabric to Break AMD SEV-SNP [IEEE S&P 26]](https://xca-attacks.github.io/breakfast/breakfast_oakland26.pdf)
+ IEEE S&P 26 Distinguished Paper Award. 
+AMD SEV-SNPは信頼できるコプロセッサPSP(Platform Security Processor)が本来必要のないメモリ操作に対しても特権的なセキュリティ属性を伝播させてしまう脆弱性を使った攻撃。
+ソースソードはgithubにある。https://xca-attacks.github.io/breakfast/ 
+この論文はUSENIX Sec 2026のFABRICKED: Misconfiguring Infinity Fabric to Break AMD SEV-SNPとも関連あり。
+https://xca-attacks.github.io/fabricked/
+両方ともETH ZurichのShweta Shinde研究室。
+
+*[On the Feasibility of Deploying Lattice-Based PQC in ARM TrustZone TEEs: A Systematic Vulnerability Assessment [ICISC 2025]](https://link.springer.com/chapter/10.1007/978-981-95-8034-7_8)
+Dilithium-3 と Kyber-768 を既存の TEE アーキテクチャに統合すると重大な脆弱性が生じることを実証らしい。
+拒否サンプリングによる署名操作ごとの0.192ビットのリークにより、50,000回の観測で鍵の復元が可能とあるが、これがTEEとどう関係するのは理解できない。
+
+*[EBCC: Enclave-Backed Confidential Containers via OCI-Compatible Runtime Integration [arXiv26]](https://arxiv.org/pdf/2605.13676)
+Confidential Containerを管理するための OCI 互換ランタイムアーキテクチャである EBCC（Enclave-Backed Confidential Containers）の提案。
+RISC-V Keystone バックエンド上で EBCC を実装。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+
+### 2026/05/16
 *[When Agents Handle Secrets: A Survey of Confidential Computing for Agentic AI [arXiv2026]](https://arxiv.org/pdf/2605.03213)
 エージェント型AIのためのConfidential Comutingのサーベイ論文。
 対象TEEはIntel SGX、Intel TDX、AMD SEV-SNP、ARM TrustZone、ARM CCA、NVIDIA H100など。
