@@ -10,6 +10,54 @@
 BaoはArm 32/64やRISC-V 32/64に対応している。
 https://github.com/bao-project/bao-hypervisor
 
+*[Palladium: Guarding Neural Network Training with Confidential Computing [IEEE Trans. on Dependable and Secure Computing 2026]](https://ieeexplore.ieee.org/abstract/document/11524063)
+SGXでニューラルネットの学習を守る研究。
+Core i7-10700 2.90 のSGXを使っているのが気になる。なぜ古くてメモリが少ないTEEでニューラルネットするのかな。
+
+*[Deep Learning-Driven Trust Management Model for Secure Cloud Computing with Virtual Trusted Platform Modules (vTPMs) and Software Guard Extensions (SGX) Integration [IEEE Research Methodologies in Knowledge Management, Artificial Intelligence and Telecommunication Engineering (RMKMATE2026)]](https://ieeexplore.ieee.org/abstract/document/11518674)
+SGXとvTPMの統合には興味あり。深層学習と関係するのだろう？
+
+*[Polars inside Intel SGX2 Enclaves: An Empirical Study of Confidential Analytical Query Processing [arXiv26]](https://arxiv.org/pdf/2605.21797)
+Azure Blob Storageを搭載したTPC-H SF30上でGramineを介してIntel SGX2エンクレーブ内で動作するArrowネイティブのDataFrameエンジンであるPolars。
+ライバルはDuckDB-SGX2
+
+*[Automated Repair of TEE Partitioning Issues via DSL-Guided and LLM-Assisted Patching [arXiv26]](https://arxiv.org/pdf/2605.22087)
+TEEアプリケーションにおける不適切なパーティショニング問題を自動的に修復するフレームワークであるTEERepair の提案。
+TrustZone OP-TEEベースらしい。
+これ面白そう。
+githubソースコード
+https://github.com/CharlieMCY/TEERepair
+
+*[Finding Missing Input Validation in TEEs via LLM-Assisted Symbolic Execution [IEEE FORGE 26]](https://arxiv.org/pdf/2605.22058)
+TEEアプリケーションにおける入力検証の欠落問題を検出する、大規模言語モデル（LLM）支援型の新しいシンボリック実行フレームワークであるSymTEE。
+githubソース
+https://github.com/CharlieMCY/SymTEE
+これはTEERepairと同じ筆者。
+
+*[TzPy: Python Runtime for Edge Code Deployment on TrustZone [ACM Trans. Embedd. Comput. Syst.2026]](https://dl.acm.org/doi/pdf/10.1145/3817117)
+ARM TrustZone上でのセキュアなエッジコード展開のために設計されたPythonランタイムであるTzPy。
+展開されたPythonコードの静的整合性と、制御低トレースによるランタイム制御低の両方を検証するリモートアテステーションもある。
+
+*[Poster: RICe: Runtime Integrity for Containers leveraging eBPF and IMA Appraisal [IEEE S&P 2026]](https://www.ieee-security.org/TC/SP2026/downloads/posters/sp2026posters-final35.pdf)
+eBPFとIMA評価を活用したコンテナ向けランタイム整合性 RICe の提案。
+
+*[The Hardware Isolation Gap: A Systematic Survey of BitLocker Forensics in the TPM 2.0 Era [Electronics 2026]](https://www.mdpi.com/2079-9292/15/9/1959)
+BitLockerとTPMの18年間にわたる攻撃ベクトル（2006年～2025年）を詳細に分析。
+面白そう。
+
+*[Resolving Conflicts Between RTOS Timekeeping and Uninterruptable Trusted Computing [arXiv26]](https://arxiv.org/abs/2604.24277)
+ARM TrustZone-MのRTOSでは独自の時間概念（時刻保持）を進めるために定期的な割り込み（SysTick）に依存しているが、TEE側ではこの処理ができない。
+これを解決する提案。
+
+*[Shielded but Lightweight: Building Practical Confidential Containers with ARM CCA [arXiv26]](https://arxiv.org/pdf/2605.26018)
+Arm CCA(Confidential Compute Architecture)をベースとした軽量な機密コンテナランタイムであるFasco。
+
+*[
+
+*[
+
+*[
+
 
 ### 2026/05/23
 *[BREAKFAST: Confused Deputy Attack on Infinity Fabric to Break AMD SEV-SNP [IEEE S&P 26]](https://xca-attacks.github.io/breakfast/breakfast_oakland26.pdf)
