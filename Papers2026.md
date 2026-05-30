@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/05/23
+### 2026/05/30
 *[Towards a Formal Verification of the Bao Hypervisor [Foundations and Practice of Security(FPS 2025)]](https://link.springer.com/chapter/10.1007/978-3-032-20018-1_9)
 静的分割ハイパーバイザーであるBaoの形式検証論文。
 BaoはArm 32/64やRISC-V 32/64に対応している。
@@ -52,11 +52,13 @@ ARM TrustZone-MのRTOSでは独自の時間概念（時刻保持）を進める�
 *[Shielded but Lightweight: Building Practical Confidential Containers with ARM CCA [arXiv26]](https://arxiv.org/pdf/2605.26018)
 Arm CCA(Confidential Compute Architecture)をベースとした軽量な機密コンテナランタイムであるFasco。
 
-*[
+*[Approaches for Running WebAssembly Across the Computing Continuum with GPU-Backed TEEs [Advanced Information Networking and Applications(AINA 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-23335-6_29)
+CPU TEE のリモートアテステーションと NVIDIA GPU TEE　(H100) リモートアテステーションを統合し、仮想マシンとアクセラレータ間で信頼の連続チェーンを可能にする WebAssembly ベースのアーキテクチャを設計
 
-*[
-
-*[
+*[KingsGuard: Enclave Data Protection Under Real-World TEE Vulnerabilities [CCS ’26]](https://arxiv.org/abs/2605.00613)
+エンクレーブ内での機密データの伝播を体系的に監視および制御する新しいTEE設計であるKingsGuard。
+データフロー追跡とチェックを強制。
+RISC-Vプロセッサ上で実装だが、TEEのアーキテクチャはオリジナルらしい。KeystonでもCoVEでもない。
 
 
 ### 2026/05/23
