@@ -5,6 +5,13 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/05/23
+*[Towards a Formal Verification of the Bao Hypervisor [Foundations and Practice of Security(FPS 2025)]](https://link.springer.com/chapter/10.1007/978-3-032-20018-1_9)
+静的分割ハイパーバイザーであるBaoの形式検証論文。
+BaoはArm 32/64やRISC-V 32/64に対応している。
+https://github.com/bao-project/bao-hypervisor
+
+
+### 2026/05/23
 *[BREAKFAST: Confused Deputy Attack on Infinity Fabric to Break AMD SEV-SNP [IEEE S&P 26]](https://xca-attacks.github.io/breakfast/breakfast_oakland26.pdf)
  IEEE S&P 26 Distinguished Paper Award. 
 AMD SEV-SNPは信頼できるコプロセッサPSP(Platform Security Processor)が本来必要のないメモリ操作に対しても特権的なセキュリティ属性を伝播させてしまう脆弱性を使った攻撃。
