@@ -4,6 +4,35 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/06/06
+*[AnBridge: Protecting On-Device AI with Android Virtualization Framework [DSN26]](https://engineering.purdue.edu/dcsl/publications/papers/2026/anbridge-dsn26.pdf)
+AndroidはAndroid Host を信頼しないpVM (protected VM)の作成を可能にするが、新しいプログラミングモデルのため、今までのコードがそのまま使えない。
+このため、既存のAndroidデバイス上AIコードをpVMへ移行するプロセスを簡素化するために、新しいpVMプログラミングモデルと関連する通信ミドルウェアを提案。
+
+*[Cocktail Security Scheme for Patching the Bus Vulnerability of Chiplet ICs [VLSI Symposium on Technology, Systems and Applications (VLSI TSA26)]](https://ieeexplore.ieee.org/abstract/document/11528052)
+ChipletベースのICでは、通信バス配線が組み立て時にセキュリティ攻撃にさらされる。
+このため、SoC内部の機密情報は、TrustZoneとTriviumおよびGrain-128aの2つの軽量ストリーム暗号アルゴリズムで保護。
+
+*[Understanding the Performance Implications of Oblivious RAM (ORAM) [International Symposium on Performance Analysis of Systems and Software (ISPASS26)]](https://ieeexplore.ieee.org/abstract/document/11527246)
+TEE内のアクセスパターンを解析されないようにOblivious RAM (ORAM)が使われるが、その性質がよく理解されていない。
+TEE用のORAM Benchmarkの提案。10 のベンチマークにわたって、7 つの基本的な ORAM スキームのパフォーマンスを分析。
+
+*[Protecting On-Device AI Inference: A Systematic Review of Attacks and Defence Mechanisms [arXiv26]](https://arxiv.org/pdf/2605.29450)
+AIに対する攻撃として、①知的財産の窃取、②敵対的攻撃、③データのプライバシー侵害、などがある。
+これを防御するのにトラステッド実行環境（TEE）、準同型暗号化、難読化、差分プライバシーなどがどのように使わているかの包括的調査。
+
+*[CELLM: Confidential and Efficient Lightweight LLM Inference in TEEs [International Symposium on Quality Electronic Design (ISQED26)]](https://ieeexplore.ieee.org/abstract/document/11534707)
+Intel Trust Domain Extensions (TDX) を使用してTEE 対応環境で軽量 LLMを評価。
+LLM モデルのメモリ使用量を分析してプライベートメモリの割り当てをガイドし、CPU のみ、CPU-GPU ハイブリッド、および TEE ベースの設定間でトークン/秒 (TPS) を比較。
+
+*[Formal Verification of Secure Encrypted Virtualization [arXiv26]](https://arxiv.org/pdf/2606.01381)
+AMD SEV（Secure Encrypted Virtualization）の仕様を設計レベルと属性レベルで抽象化し、数学的モデルを用いて厳密な検証。
+悪意のあるハイパーバイザが存在する場合でもデータやコードが保護されるかを分析。
+
+*[TrustSearch: Toward Secure and Efficient Reverse Image Search via SGX [IEEE Transactions on Information Forensics and Security 2026]](https://ieeexplore.ieee.org/abstract/document/11536867)
+画像の機密性を保護するだけでなく、類似する既存の保存画像を識別する逆画像検索は暗号技術だけでは難しい。
+Intel SGXのEnclave内で逆画像検索を実現する方式提案。
+
 ### 2026/05/30
 *[Towards a Formal Verification of the Bao Hypervisor [Foundations and Practice of Security(FPS 2025)]](https://link.springer.com/chapter/10.1007/978-3-032-20018-1_9)
 静的分割ハイパーバイザーであるBaoの形式検証論文。
