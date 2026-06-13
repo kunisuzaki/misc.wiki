@@ -37,16 +37,32 @@ TEEとしてはIntel SGX、TDX、およびHygon CSVで61ノードの大規模ク
 Confidential Containers (CoCo) はゲストOSスタックのみを証明する「VMごとに1つのPod」という厳格なモデルを強制するため、コンテナレベルのIDは検証されず、VMごとのリソースオーバーヘッドが法外に高い。
 複数のPodが単一のConfidential VMを共有しながら、それぞれが独立したハードウェアで裏付けられたID証明を保持できるようにすることで、Intel TDX上でPodレベルのリモート認証を可能にするKubernetesプラットフォームであるdstack-capsuleを提案。
 
-*[
+*[CoCoRADE: Introducing Replay Protection for Data-at-Rest of Confidential Virtual Machines [AsiaCCS26]](https://dl.acm.org/doi/pdf/10.1145/3779208.3785385)
+Confidential VM1ではディスクをFull Disk Encryption (FDE) とAuthenticated Disk Encryption (ADE) で守っているがリプレイ攻撃に対する保護を提供しないCoCoREDEの提案。
+ConfidentialVMのFDEに鍵管理サービス（KMS）する
+TKS (Trusted Key Store)の話は面白い。
+githubソース
+https://github.com/Fraunhofer-AISEC/CoCoRADE
 
-*[
+*[Overseer: Enforcing fine-grained memory access control across execution environments [AsiaCCS26]](https://dl.acm.org/doi/pdf/10.1145/3779208.3807496)
+TEEからREEはメモリアクセスが出来るのでBoomerang [NDSS17]やHPE [Horizontal Privilege Escalation]ができる。
+この攻撃を防ぐためにTEEによる不正な物理メモリマッピングを防止する監視メカニズムであるOverseerの提案。
 
-*[
+*[Sheriff: Arresting the Confused Deputy Undermining Ultra-low SWaP Device Trusted Execution Environments [AsiaCCS26]](https://dl.acm.org/doi/pdf/10.1145/3779208.3785277)
+超小型・軽量・低消費電力（UlSWaP:Ultra-low Size, Weight, and Power。例:TI MSP430 processor）IoTデバイスにTEEが導入されているが、信頼できるソフトウェアを間接的な攻撃手段として利用する攻撃、すなわちConfused Deputy攻撃に対しては保護されていない。
+セキュアメモリゾーンとの間のすべての（予期されるものと予期されないもの両方を含む）制御フローに、必須のイントロスペクションポイントを作成して監視するSheriffの提案。
 
-*[
+*[Two-Way Confidential VMs (2cVM): Collaborative Confidential Computing for Mutually Distrustful Parties [IEEE Access 26]](https://arxiv.org/pdf/2606.10615)
+2つのConfidentialVMを協調させる方式提案。
+Attested Composition Agreementに興味あり。
 
+*[OpenPCC: Open and Confidential LLM Serving on Commodity TEEs [arXiv26]](https://arxiv.org/pdf/2606.11145)
+クラウド推論サービス（CIS）に送信されるデータには機密情報が含まれる。
+Apple Private Cloud Compute（PCC）やGoogle Private AI Computeがあるが、ベンダー固有であるため、市販のTEEを使用するOpenPCCを提案。
 
-
+*[NXT: Sharable Trusted Execution Environment for Multi-Tenant NPU Cluster [IEEE Trans. Computers 26]](https://ieeexplore.ieee.org/abstract/document/11553562)
+複数のテナントがTEE-NPUクラスタを安全に共有できるようにする、ディスクリートNPU向けの新しいTEEであるNXT（NPU eXtension for Trust）の提案。
+gem5 シミュレータで評価
 
 
 
