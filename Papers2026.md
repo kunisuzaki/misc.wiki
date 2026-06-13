@@ -5,6 +5,52 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/06/06
+*[PS-UIE: Privilege-Separated Integrity Enforcement for User-Space Executable Objects in Confidential VM [arXiv26]](https://arxiv.org/abs/2606.04549)
+AMD SEV-SNPのVMPLを活用する論文。
+LinuxをVMPL1で実行し、それより高いVMPL0でユーザー空間実行可能オブジェクトの整合性を強制するアプローチ。
+特権分離型ユーザー空間整合性強制 (PS-UIE: Privilege-Separated User-space Integrity Enforcement) を提案。
+
+*[The RISC-V TEE Landscape: A Survey of Isolation Architectures, Extended Security Mechanisms and Open Research Challenges [International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA26)]](https://ieeexplore.ieee.org/abstract/document/11537069)
+RISC-V TEEのサーベイ。なぜこの会議？
+この第2著者は
+A Survey of RISC-V Secure Enclaves and Trusted Execution Environments [Electronics2025]
+https://www.mdpi.com/2079-9292/14/21/4171
+の筆頭でもある。
+別のサーベイとしては
+A Survey on RISC-V Security: Hardware and Architecture [arXiv26]
+https://arxiv.org/abs/2606.04549
+がある。
+
+*[DIST-FL: Enhancing Security for TEE-based Aggregation in Federated Learning [arXiv26]](https://arxiv.org/pdf/2606.04899)
+SGXへのrollback攻撃やI/O manipulationを悪用したFederated Learningへの攻撃紹介。ライアント選択やリプレイ集約を操作し、システムの堅牢性とプライバシーを侵害できることを示します。
+対応にはFederated Learningにappend-only ledgerを追加するらしい。
+
+*[AutoSecGPU: Lightweight GPU-TEE [ICT Systems Security and Privacy Protection(SEC 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-27993-4_33)
+NVIDIA RTX 3090 GPUを搭載したARMプラットフォーム上にAutoSecGPUのプロトタイプを実装。
+TEEはTrustZoneがCCAかがAbstractでないのは残念。
+
+*[TeeDAO: A Decentralized Autonomous Organization for Heterogeneous TEEs [arXiv26]](https://arxiv.org/pdf/2606.04912)
+異種TEEを活用した分散型信頼システムに分散型プロアクティブ秘密共有（DPSS）およびセキュアマルチパーティ計算（MPC）適用したTeeDAOの提案。
+TEEとしてはIntel SGX、TDX、およびHygon CSVで61ノードの大規模クラスを実現。
+
+*[Implement Kubernetes Pod-Level Remote Attestation for Confidential Workloads on dstack [arXiv26]](https://arxiv.org/pdf/2606.03323)
+Confidential Containers (CoCo) はゲストOSスタックのみを証明する「VMごとに1つのPod」という厳格なモデルを強制するため、コンテナレベルのIDは検証されず、VMごとのリソースオーバーヘッドが法外に高い。
+複数のPodが単一のConfidential VMを共有しながら、それぞれが独立したハードウェアで裏付けられたID証明を保持できるようにすることで、Intel TDX上でPodレベルのリモート認証を可能にするKubernetesプラットフォームであるdstack-capsuleを提案。
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+
+
+
+### 2026/06/06
 *[AnBridge: Protecting On-Device AI with Android Virtualization Framework [DSN26]](https://engineering.purdue.edu/dcsl/publications/papers/2026/anbridge-dsn26.pdf)
 AndroidはAndroid Host を信頼しないpVM (protected VM)の作成を可能にするが、新しいプログラミングモデルのため、今までのコードがそのまま使えない。
 このため、既存のAndroidデバイス上AIコードをpVMへ移行するプロセスを簡素化するために、新しいpVMプログラミングモデルと関連する通信ミドルウェアを提案。
