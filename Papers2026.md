@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/06/06
+### 2026/06/13
 *[PS-UIE: Privilege-Separated Integrity Enforcement for User-Space Executable Objects in Confidential VM [arXiv26]](https://arxiv.org/abs/2606.04549)
 AMD SEV-SNPのVMPLを活用する論文。
 LinuxをVMPL1で実行し、それより高いVMPL0でユーザー空間実行可能オブジェクトの整合性を強制するアプローチ。
