@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/06/13
+### 2026/06/20
 *[Deduplication-while-Storage: A New Encrypted Deduplication Storage Paradigm [IEEE Transactions on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11554977)
 暗号化されたデータ重複排除。
 Intel SGXを利用するシールドストレージシステムであるSGX-DwS (deduplication-while-storage)を提案。
