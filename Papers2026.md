@@ -21,16 +21,10 @@ dGPU 向けの軽量 GPU-TEE である LGT4CG を提案。
 Phytium 2000-PlusプラットフォームにNVIDIA RTX 3090で実現。
 TEEがTrustZoneなのか、CCAなのか分からない。
 
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
+*[Di5Guise: 5G Privacy with vSIM [PETS26?]](https://arxiv.org/pdf/2606.16943)
+現在のeSIMではeUICC識別子からなる固定のデバイスプロファイルと加入者プロファイルを永続的に紐付ける。携帯電話事業者の立場の攻撃者は、加入者のIDを単一のデバイスに関連付けてトレースが可能。
+Di5GuiseはデバイスIDと加入者IDを分離することで、この相関関係を根本から断ち切る提案。
+Di5Guiseでは仮想化されたSIMカードであるvSIMを提供。
 
 
 ### 2026/06/13
