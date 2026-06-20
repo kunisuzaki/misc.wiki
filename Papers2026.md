@@ -5,6 +5,35 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/06/13
+*[Deduplication-while-Storage: A New Encrypted Deduplication Storage Paradigm [IEEE Transactions on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11554977)
+暗号化されたデータ重複排除。
+Intel SGXを利用するシールドストレージシステムであるSGX-DwS (deduplication-while-storage)を提案。
+
+*[An OpenSSL Engine for Secure and Transparent Offloading of Cryptographic Operations to OP-TEE in Embedded IoT Platforms [IEEE Internet of Things Journal 2026]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11556238)
+OpenSSLは完全にユーザー空間で実行されるため、暗号鍵や中間データが、OSの侵害や特権マルウェアの存在下で潜在的に危険にさらされる可能性がる。
+暗号化処理を安全かつ透過的にArm Cortex-AのTrustZoneで動くOP-TEEにオフロードできるポータブルなOpenSSLエンジンを提案。
+
+*[Modular Architecture for Interoperable and Continuous Remote Attestation [ACM SaT-CPS '26]](https://dl.acm.org/doi/abs/10.1145/3806008.3811706)
+さまざまなアテステーション テクノロジーでデバイスを検証するための主要な原則を網羅する抽象的なアテステーションモデル提案。
+
+*[LGT4CG: Lightweight GPU-TEE for cloud GPUs [Journal of Systems Architecture 26]](https://www.sciencedirect.com/science/article/pii/S1383762126002043)
+dGPU 向けの軽量 GPU-TEE である LGT4CG を提案。
+Phytium 2000-PlusプラットフォームにNVIDIA RTX 3090で実現。
+TEEがTrustZoneなのか、CCAなのか分からない。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+### 2026/06/13
 *[PS-UIE: Privilege-Separated Integrity Enforcement for User-Space Executable Objects in Confidential VM [arXiv26]](https://arxiv.org/abs/2606.04549)
 AMD SEV-SNPのVMPLを活用する論文。
 LinuxをVMPL1で実行し、それより高いVMPL0でユーザー空間実行可能オブジェクトの整合性を強制するアプローチ。
