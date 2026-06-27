@@ -5,6 +5,64 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/06/20
+*[GEnclave: User/Kernel-Level Enclave within Confidential VMs[JIP26]](https://www.jstage.jst.go.jp/article/ipsjjip/34/0/34_514/_pdf)
+コンフィデンシャルVMでもゲストOSは通常なのでアプリを守る必要がある。このため、cVM内部での分離(intra-VM isolation)によってゲストOSから保護できるGEnclaveを提案。
+実装にはAMD EPYCプロセッサの仮想マシン特権レベル(VMPL: Virtual Machine Privilege Leve)を活用。
+慶応の畑さん、石黒さん、河野先生
+
+*[Bilateral-verifiable and robust secure aggregation via TEE for asynchronous federated learning [Journal of Information Security and Applications 2026]](https://www.sciencedirect.com/science/article/abs/pii/S2214212626001729)
+セキュアな集約プロトコルは連合学習におけるプライバシー保護を大幅に強化するが、ビザンチン障害に対するシステムの耐性を制限する。
+TEE内でワンパスの安全な集約を実現し、ビザンチン障害検出メカニズムを組み込む方式提案。
+
+*[ENVOT: Attestation of IoT Swarms for Anomalies Using ENsemble Classifier and VOTing Mechanism [IEEE Open Journal of the Computer Society 2026]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11563635)
+Swarm Attestationの論文。メモリ負荷を減らす提案。
+250台のデバイスで評価。
+
+*[Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving [arXiv26]](https://arxiv.org/pdf/2606.17421)
+クラウドホスト型LLMは機密性に問題あり。
+End-to-EndのTEE(Intel TDX)内のLLMでFHEを採用するBifrostの提案。
+
+*[SwarmIT: Turn Your Collection of Robots into a Robust and Programmable Swarm Testbed [ DCOSS-IoT 2026]](https://inria.hal.science/hal-05661394/document)
+ARM TrustZone for Cortex-Mを活用したロボット制御。
+一方のコアでユーザーアプリケーションを実行し、もう一方のコアをSwarmITが使用してテストベッドのバックエンドと無線通信を行い、ユーザーとの接続を常時維持。
+Swarmとあるがattestationではない。
+
+*[A systematic survey of side-channel attack surfaces in Intel TDX [Computers & Security 26]](https://www.sciencedirect.com/science/article/abs/pii/S0167404826002002)
+Intel TDXへのサイドチャネル攻撃サーベイ。
+3つの解析フレームワーク　PCAモデルの提案。
+P: Observation Primitive
+C: C: Leakage Channel
+A: Observability Amplification
+
+*[Bridging Trust and Efficiency: TEE-Accelerated Nonlinear Evaluation in Multiparty Computing [IEEE ISCAS26]](https://ieeexplore.ieee.org/abstract/document/11561937)
+現在の MPC システムはオブリビアストランスファー (OT) や Beaverトリプルなどの通信集約型のプリミティブに依存しており計算能力が限られる。
+TEEを活用してセキュリティオーバーヘッドを最適化する。
+
+*[WasmStone: Enabling Transparent Execution of Standalone WebAssembly Applications in Keystone [ARES26]](https://hal.science/hal-05663708/)
+WebAssembly (Wasm) とオープンソースの RISC-V Trusted Execution Environment (TEE) フレームワークである Keystone を組み合わせた、新しいセキュアな抽象化レイヤーの提案。
+VisionFive 2でKeystoneが走るのかな？
+
+*[Hares: A Framework for Transparent and Cross-Architecture Enclave Offloading [Middleware26]](https://ssrg.ece.vt.edu/papers/middleware26.pdf)
+TEE機能を持たない組み込みデバイスにTEEを利用可能にする”Hares”の提案。
+サーバー上のリモートTEEへ透過的にオフロードすることを可能にする。
+Open EnclaveやIntel SGXといった既存のTEE SDKとの互換性あり。
+ソースコード https://github.com/ssrg-vt/hares
+
+*[COKEMON: Configurable Kernel Monitoring by Decoupling Isolation [USENIX Sec26]](https://www.shwetashinde.org/publications/cokemon_usenix26.pdf)
+LinuxのようなモノリシックOSは、セキュリティ上の脆弱性の影響を受けやすい。５つの特徴を考慮して、「隔離の強制」と「監視機能の管理」を切り離すCOKEMONの提案。Arm CCAをベースの開発。
+1) selective permissions
+2) non-privileged management
+3) static isolation boundaries
+4) architecturally-supported atomic switching
+5) device support
+ETHのShinde先生の論文。
+ソースコード(まだ無い) https://cokemon-sectrs.github.io/
+
+*[Secure Smart Energy Forecasting with SGX-Protected Federated Learning [ACM Sustainability Week '26]](https://dl.acm.org/doi/full/10.1145/3765611.3815135)
+スマートメーターから電力消費でプライバシーが侵害できる。
+SGXをベースとしたプライバシー保護型のクロスデバイス連合学習システムを提案。
+
+### 2026/06/20
 *[Deduplication-while-Storage: A New Encrypted Deduplication Storage Paradigm [IEEE Transactions on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11554977)
 暗号化されたデータ重複排除。
 Intel SGXを利用するシールドストレージシステムであるSGX-DwS (deduplication-while-storage)を提案。
