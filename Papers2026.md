@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/06/20
+### 2026/06/27
 *[GEnclave: User/Kernel-Level Enclave within Confidential VMs[JIP26]](https://www.jstage.jst.go.jp/article/ipsjjip/34/0/34_514/_pdf)
 コンフィデンシャルVMでもゲストOSは通常なのでアプリを守る必要がある。このため、cVM内部での分離(intra-VM isolation)によってゲストOSから保護できるGEnclaveを提案。
 実装にはAMD EPYCプロセッサの仮想マシン特権レベル(VMPL: Virtual Machine Privilege Leve)を活用。
