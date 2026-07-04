@@ -4,6 +4,26 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/07/04
+[Implement Kubernetes Pod-Level Remote Attestation for Confidential Workloads on dstack [arXiv26]](https://arxiv.org/abs/2606.03323)
+通常はConfidential Containers (CoCo) にゲストOSスタックのみを証明する「VMごとに1つのPod」でオーバーヘッドが大きい。
+これを改善するためにIntel TDXの複数のPodが単一のConfidential VMを共有するが、それぞれが独立したハードウェアで裏付けられたID証明を保持できるようにする提案。
+動的なPod ID（pod_uid、pod_spec_hash、workload_id）はTDX Quoteのreport_dataフィールドに埋め込まれ、リクエストごとにハードウェアによって署名する。
+
+[GroupTEE: Efficient Group-Oriented Secure Channel Establishment for TEEs [International Conference on Computational Science (ICSS26)]](https://link.springer.com/chapter/10.1007/978-3-032-29921-5_17)
+相互に信頼していないエンクレーブ間でグループ指向の安全なチャネルを確立するGroupTEEの提案。
+
+[Unprivileged Topology Certificates for Cloud GPU Attestation [arXiv26]](https://arxiv.org/pdf/2606.24934)
+GPUの性能をFingerprintとするAttestationらしい。
+ベンダーの秘密鍵を必要とせずに、クラウドGPUの同一性、ハードウェアクラス、および大まかな設置場所を検証。
+Attestationが信頼できるかは置いておいて、面白い提案。
+
+[CoTrust: Privacy-Preserving Collaboration Between Large and Small Language Models in Trusted Execution Environments [ACL26]](https://aclanthology.org/2026.findings-acl.1078.pdf)
+LLMをTEE内にすべて置くことはプライバシーから重要がだコストが大きい。
+TEE内でLLMとSLM（小規模言語モデル）を組み合わせるプライバシー保護型の協調推論フレームワーク CoTrust の提案。
+
+
+
 ### 2026/06/27
 *[GEnclave: User/Kernel-Level Enclave within Confidential VMs[JIP26]](https://www.jstage.jst.go.jp/article/ipsjjip/34/0/34_514/_pdf)
 コンフィデンシャルVMでもゲストOSは通常なのでアプリを守る必要がある。このため、cVM内部での分離(intra-VM isolation)によってゲストOSから保護できるGEnclaveを提案。
