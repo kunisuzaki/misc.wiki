@@ -26,7 +26,7 @@ SGX内にライブライOSを入れるとTCBが大きくなる。TCBを動的に
 Confidentail AIではCPUとGPUのTEEを組み合わせたエンドツーエンドのワークフローが多い。この解析。
 Christof Fetzer先生＠ドレスデン工科大
 
-*[Intra-handshake.fail (CVE-2026-33697):High-severity CVE in Attested TLS [ResearchGate26]])
+*[Intra-handshake.fail (CVE-2026-33697):High-severity CVE in Attested TLS [ResearchGate26]](
 https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS/links/6a42e97d6d8ade5852c062b3/Intra-handshakefail-CVE-2026-33697-High-severity-CVE-in-Attested-TLS.pdf)
 Muhammad Usama Sardar先生のAttested TLSの研究。
 
