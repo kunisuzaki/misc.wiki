@@ -4,6 +4,49 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/07/11
+*[Understanding Code Similarity across Instruction Set Architectures: An Empirical Study [ACM Software Engineering 2026]](https://dl.acm.org/doi/pdf/10.1145/3808119)
+命令セットアーキテクチャによるバイナリ類似度の調査。
+
+*[Know Thy Neighbor: Cross-TEE Mutual Attestation [arXiv26]](https://arxiv.org/pdf/2607.00695)
+同種または異種のTEEタイプ上で動作するTAインスタンスの相互アテステーションを実現する形式検証済みのプロトコルである「Hema（Heterogeneous Mutual Attestation）」を提案。
+これは面白いかも。
+
+*[SecPerf: Demystifying Cost of Confidential HPC [IEEE IPDPS26]](https://ieeexplore.ieee.org/abstract/document/11575406)
+ハイパフォーマンスコンピューティングの世界でもConfidental Computingが来ている。そのための性能ベンチマークであるSecPerfの提案。
+
+*[SGX-MB: A Secure Framework for Middleboxes Leveraging Intel [ACM Secure Development Conference (SecDev ’26)]](https://dl.acm.org/doi/pdf/10.1145/3805773.3805992)
+TLSの終端をSGXベースのMiddleBoxにすることで侵入検知システム（IDS）も活用で出来るようにする提案。
+
+*[Reducing the TCB of SGX-Oriented LibOSes at Runtime [ACM Software Engineering 2026]](https://dl.acm.org/doi/pdf/10.1145/3808122)
+SGX内にライブライOSを入れるとTCBが大きくなる。TCBを動的に調整できるランタイム・フレームワーク「DynaTCB」を提案。はプログラムの実行時の挙動に応じてTCBを動的に調整。
+面白い。
+
+*[EnclaveX: End-to-End Confidential AI with CPU/GPU TEEs [arXiv26]
+https://arxiv.org/pdf/2606.31408
+Confidentail AIではCPUとGPUのTEEを組み合わせたエンドツーエンドのワークフローが多い。この解析。
+Christof Fetzer先生＠ドレスデン工科大
+
+*[Intra-handshake.fail (CVE-2026-33697):High-severity CVE in Attested TLS [ResearchGate26]])
+https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/408219182_Intra-handshakefail_CVE-2026-33697_High-severity_CVE_in_Attested_TLS/links/6a42e97d6d8ade5852c062b3/Intra-handshakefail-CVE-2026-33697-High-severity-CVE-in-Attested-TLS.pdf)
+Muhammad Usama Sardar先生のAttested TLSの研究。
+
+*[GroupTEE: Efficient Group-Oriented Secure Channel Establishment for TEEs [ACM ICCS 26]](https://www.iccs-meeting.org/archive/iccs2026/papers/167830242.pdf)
+GroupTEEはCA認証IDとリモートアテステーションを信頼バインディングメカニズムに統合。
+githubにソースが無い。
+https://github.com/IIEJan/GroupTEE
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
 ### 2026/07/04
 *[Implement Kubernetes Pod-Level Remote Attestation for Confidential Workloads on dstack [arXiv26]](https://arxiv.org/abs/2606.03323)
 通常はConfidential Containers (CoCo) にゲストOSスタックのみを証明する「VMごとに1つのPod」でオーバーヘッドが大きい。
