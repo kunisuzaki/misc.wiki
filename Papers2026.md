@@ -32,19 +32,42 @@ https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/408219182_Int
 Muhammad Usama Sardar先生のAttested TLSの研究。
 
 *[GroupTEE: Efficient Group-Oriented Secure Channel Establishment for TEEs [ACM ICCS 26]](https://www.iccs-meeting.org/archive/iccs2026/papers/167830242.pdf)
-GroupTEEはCA認証IDとリモートアテステーションを信頼バインディングメカニズムに統合。
+GroupTEEはCA認証IDとリモートアテステーションを信頼バインディングメカニズムに統合。Authenticated Group Key Agreement (AGKA)をしりたい。
 githubにソースが無い。
 https://github.com/IIEJan/GroupTEE
 
-*[
+*[Cloud Safety: A Hardware Perspective [ACM SecDev26]](https://dl.acm.org/doi/pdf/10.1145/3805773.3806640)
+ハードウェアの危険性という観点からクラウドの安全性を検証し、障害（Hazard）のパターンを網羅する。
+面白そう。
 
-*[
+*[Augment Mutual TLS Authentication with HW Rooted Identity [ACM SecDev26]](https://dl.acm.org/doi/pdf/10.1145/3805773.3806639)
+次期IPMIでRedfishの脆弱性CVE-2024-54085はサーバ管理で深刻である。
+パスワードの代わりに、ハードウェアを信頼の起点（Root of Trust）とする証明書ベースの相互TLS認証。DICE（Device Identifier Composition Engine）方式のID生成と最小限の運用者向けPKI（公開鍵基盤）を基盤とする。
+ゼロタッチ・エンロールメント（自動登録）の仕組みを活用することで、ラックのプロビジョニングや修理後のデバイス再導入の工程を簡素化。
+短い論文だが面白い。著者はMicrosoft所属。
 
-*[
+*[Software-defined SEV for Confidential VMs Based on the Delegation Architecture in RISC-V [HAP26]](https://www.ksl.ci.kyutech.ac.jp/papers/2026/ma2shita-hap2026.pdf)
+小規模で信頼されたソフトウェアモジュールと最小限のハードウェア拡張を用いてCVM向けの委任型アーキテクチャを実現する、Software-defined SEV（SD-SEV）を提案。RISC-Vで実装。
 
-*[
+*[Can We Construct an Identity List Resistant to Malware Compromise? [Advanced Information Networking and Applications(AINA 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-23311-0_1)
+筑波大の表先生の単独著者論文。Intel TDXを活用。
+ID登録サーバーがマルウェアに侵害された場合でも個人情報を正しく登録できるID登録システムを提案。
+eIDハードウェアとTEEを信頼のアンカーとして使用し、eIDハードウェアによる認証からデータベース（DB）への登録まで信頼チェーンを構築。
 
-*[
+*[Confidential data anonymisation using trusted execution environments [IEEE Access 2026]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11592331)
+匿名化処理自体を外部委託するのにSGXを活用する話。
+Gramine Shielded Containers (GSC)を活用。
+日立製作所の論文。
+
+*[RemOTA: Remote attestation for detecting use-after-free in low-power microcontrollers [Computers & Security 26]](https://www.sciencedirect.com/science/article/abs/pii/S0167404826002051)
+マイクロコントローラ(Arm Cortex-M)における動的メモリ割り当てと使用をキャプチャし、解放後使用エラーの検出を可能にする、Remote AttestaionであるRemOTA
+
+*[Efficient Revocable Attribute-Based Encryption with Intel SGX [Chinese Journal of Electronics 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11595436)
+まず、Chinese Journal of ElectronicsがIEEE Exploreに掲載されているので驚いた。
+内容はIntel Software Guard Extensions (SGX) 向けに設計された、格子ベースかつ権限取り消し可能な暗号文ポリシーABE方式である「TR-ABE（Trusted Environment Revocable ABE）」を提案。
+
+*[TComEC: Trusted Communication Scheme for Edge Computing Using TEE and TPM [IEEE Computer Supported Cooperative Work in Design (CSCWD26)]](https://ieeexplore.ieee.org/abstract/document/11581592)
+エッジサーバーのTEE(AMD SEV)とエンドデバイスのトラステッドプラットフォームモジュール（TPM）を統合した信頼できるチャネル方式を提案。
 
 
 ### 2026/07/04
