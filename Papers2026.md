@@ -22,8 +22,7 @@ TLSの終端をSGXベースのMiddleBoxにすることで侵入検知システ�
 SGX内にライブライOSを入れるとTCBが大きくなる。TCBを動的に調整できるランタイム・フレームワーク「DynaTCB」を提案。はプログラムの実行時の挙動に応じてTCBを動的に調整。
 面白い。
 
-*[EnclaveX: End-to-End Confidential AI with CPU/GPU TEEs [arXiv26]
-https://arxiv.org/pdf/2606.31408
+*[EnclaveX: End-to-End Confidential AI with CPU/GPU TEEs [arXiv26]](https://arxiv.org/pdf/2606.31408)
 Confidentail AIではCPUとGPUのTEEを組み合わせたエンドツーエンドのワークフローが多い。この解析。
 Christof Fetzer先生＠ドレスデン工科大
 
