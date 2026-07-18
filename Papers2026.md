@@ -19,16 +19,21 @@ OpenID Connect（OIDC）トークンの検証とユーザー情報へのアク�
 車載で使われているOSの脆弱性調査論文。
 色々なOSが解析されて興味深い。
 
-*[
+*[KS-CFA: Control-Flow Attestation via Symbolic Replay Against Control-Flow Bending Attacks [arXiv26]](https://arxiv.org/pdf/2607.07926)
+制御フローグラフを変えずに悪意のある実行するcontrol-flow bending (CFB) attacks はControl-Flow Attestationでは防げない。このためシンボリック実行による特定を組み合わせたKS-CFAの提案。
 
-*[
+*[Secure Boot Encryption with Linux[Springer Nature 2026]](https://link.springer.com/book/10.1007/979-8-8688-2818-8)
+購入した。
+キーワードにTPM、dm-crypt、Chain of Trustなどが並んでおり、そそられる。
 
-*[
+*[SITI-Wrap: Secure Integrity for Third-Party IOMMUs [IEEE Trans. on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11599474)
+頼できないサードパーティIOMMUをSoCに安全に組み込むことを可能にする、新しいハードウェア設計ソリューションであるSITI-Wrapを提案。
 
-*[
+*[How to make Secure Storage fast for DBMSs in Intel SGXv2 [ACM DaMoN ’26]](https://dl.acm.org/doi/pdf/10.1145/3789237.3809121)
+SGX標準のストレージ機構は、機密性と完全性を即座に提供できるが、高いオーバーヘッドがある。オーバーヘッドを分析し、安全かつ高速なDBMSストレージを実現するための新しい手法を提案。
 
-*[
-
+*[Déjà Vu: Prevailing security vulnerabilities in TZ-assisted TEE systems [Journal of Systems Architecture 2026]](https://www.sciencedirect.com/science/article/pii/S1383762126002328)
+Arm Cortex-A TrustZoneの2019年から2026年半ばまでの520件のバグ報告を分析し、TrustZoneを活用したTEEの包括的な再評価。Sandro Pinto先生
 
 
 ### 2026/07/11
