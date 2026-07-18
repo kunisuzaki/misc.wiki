@@ -4,6 +4,33 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/07/18
+*[TaintSGX: Global ICFG modeling and taint analysis for SGX application [Journal of Systems and Software 2026]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226002657)
+SGXアプリケーションにおけるプライバシー漏洩検出をサポートする汎用静的解析フレームワークであるTaintSGX。Inter-procedural Control Flow Graphs (ICFGs)による解析。
+52件の直接的なプライバシー漏洩と356件の制御フロー関連のプライバシー漏洩を検出。
+
+*[Proposal of an Identity Verification System Using Trusted Execution Environment in the Japan's Digital Authentication App [International Journal of Networking and Computing 2026]](https://www.jstage.jst.go.jp/article/ijnc/16/2/16_118/_article/-char/ja)
+AWS Nitro Enclaves（Trusted Execution Environment (TEE)）と日本のデジタル認証アプリAPIを統合した、初のサーバー側アーキテクチャを提案。
+OpenID Connect（OIDC）トークンの検証とユーザー情報へのアクセスをTEE内に完全に限定する。
+
+*[A Privacy-Preserving and Non-Interactive Outsourced Tree Evaluation Scheme Via Trusted Execution Environments [IEEE Trans Cloud Computing 2026]](https://ieeexplore.ieee.org/abstract/document/11596555)
+
+*[Monitoring Vulnerabilities in Next-Generation Automotive Operating Systems [arXiv26]](https://arxiv.org/pdf/2607.07226)
+車載で使われているOSの脆弱性調査論文。
+色々なOSが解析されて興味深い。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2026/07/11
 *[Understanding Code Similarity across Instruction Set Architectures: An Empirical Study [ACM Software Engineering 2026]](https://dl.acm.org/doi/pdf/10.1145/3808119)
 命令セットアーキテクチャによるバイナリ類似度の調査。
