@@ -5,6 +5,32 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/07/18
+*[Cross-Application Key Abuse Attack against Hardware-backed Android Keystore [IEEE ICC26]](https://ieeexplore.ieee.org/abstract/document/11588010)
+Android KeystoreはArm TrustZoneで鍵を守っているが、悪意のあるアプリケーションからの鍵の悪用を防ぐことはできないことを示す論文。
+UID スプーフィングとユーザー認証バイパスで実証した。
+これは重要な論文。
+
+*[WarpGuard: Towards Control-Flow Attestation for Heterogeneous CPU-GPU Execution [arXiv26]](https://arxiv.org/pdf/2607.13640)
+現状でCPUとGPUが混在するワークロードの実行を統合的に検証する手段がない。
+従来の制御フローアテステーション(CFA)はCPU側のみであったらが、GPU側にも適用するWarpGuardの提案。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+### 2026/07/18
 *[TaintSGX: Global ICFG modeling and taint analysis for SGX application [Journal of Systems and Software 2026]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226002657)
 SGXアプリケーションにおけるプライバシー漏洩検出をサポートする汎用静的解析フレームワークであるTaintSGX。Inter-procedural Control Flow Graphs (ICFGs)による解析。
 52件の直接的なプライバシー漏洩と356件の制御フロー関連のプライバシー漏洩を検出。
