@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/07/18
+### 2026/07/25
 *[Cross-Application Key Abuse Attack against Hardware-backed Android Keystore [IEEE ICC26]](https://ieeexplore.ieee.org/abstract/document/11588010)
 Android KeystoreはArm TrustZoneで鍵を守っているが、悪意のあるアプリケーションからの鍵の悪用を防ぐことはできないことを示す論文。
 UID スプーフィングとユーザー認証バイパスで実証した。
@@ -12,23 +12,31 @@ UID スプーフィングとユーザー認証バイパスで実証した。
 
 *[WarpGuard: Towards Control-Flow Attestation for Heterogeneous CPU-GPU Execution [arXiv26]](https://arxiv.org/pdf/2607.13640)
 現状でCPUとGPUが混在するワークロードの実行を統合的に検証する手段がない。
-従来の制御フローアテステーション(CFA)はCPU側のみであったらが、GPU側にも適用するWarpGuardの提案。
+従来の制御フローアテステーション(CFA)はCPU側のみであったらが、GPU側にも適用するWarpGuardの提案。CPU側のControl Flow解析にはDynamoRIO を使い、
+GPU側のControl Flow解析にはNVBit (NVidia Binary Instrumentation Tool)を使う。
+NVBitのページ　https://github.com/nvlabs/nvbit　最新は1.8が202604にリリース。
 
-*[
+*[SLIM: Secure and Efficient Inference for Large Language Models on Untrusted Devices via TEEs [International Conference on Machine Learning (ICML26)]](https://openreview.net/pdf?id=sSB49OQ1nn)
+LLMをTEEで安全に実行することは可能だがTEEとのオーバーヘッドが大きく、性能に問題がある。
+TEEとのやり取りを最小限に抑える安全な推論フレームワークであるSLIMを提案。
+SGXとA100で実装
+ソースコード
+https://github.com/nuanyang-wei/SLIM
 
-*[
+*[CROSS-TEE: A Distributed Trusted Execution Environment Architecture for Cross-Module Automotive Security [IEEE Trans. Information Forensics and Security 26]](https://ieeexplore.ieee.org/abstract/document/11612930)
+車載の分散TEEアーキテクチャ論文。
+CROSS-TEEのプロトタイプはルネサスRA6M5とRaspberry Pi 3 Model B開発ボードを使用して構築。
 
-*[
+*[Soft Error Rate Evaluation and Silent Data Corruption Detection for Reliable TFHE Computations on GPUs [IEEE Trans. on Dependable and Secure Computing 2026]](https://ieeexplore.ieee.org/abstract/document/11614168)
+GPU内の宇宙線等のエラーの調査論文。
+加速陽子照射実験により完全準同型暗号GPU処理ソフトエラー率を評価。京大論文。
 
-*[
+*[SecSGX: Fine-Grained Monitoring for Runtime Integrity Verification in SGX [International Conference on Intelligent Computing(ICIC 2026)]](https://dl.acm.org/doi/10.1007/978-981-92-3423-3_29)
+SGXにおけるランタイム完全性検証のためのきめ細かい監視フレームワークであるSecSGXを提案。
+SGXのControl Flow Attestationかな。
 
-*[
-
-*[
-
-*[
-
-
+*[SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA platforms [ACM Trans. Reconfig. Technol. Syst. 2026]](https://dl.acm.org/doi/pdf/10.1145/3831250)
+FPGA専用プラットフォームでの使用を想定して開発されたTEEアーキテクチャであるSoTTEE
 
 ### 2026/07/18
 *[TaintSGX: Global ICFG modeling and taint analysis for SGX application [Journal of Systems and Software 2026]](https://www.sciencedirect.com/science/article/abs/pii/S0164121226002657)
