@@ -5,6 +5,27 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/07/25
+*[Shielding MCP Tool: A Secure Execution Framework Using TEE and Automated Trimming [Australasian Conference Information Security and Privacy (ACISP 2026)]](https://dl.acm.org/doi/abs/10.1007/978-981-92-3012-9_17)
+LLMから外部のツールを使うためのModel Context Protocol (MCP)が信頼できないので、TEEを活用して MCP サーバーを保護するフレームワークである ShieldMCP
+
+*[Vordr: Verifiable, Scalable and Anonymous Remote Attestation for Confidential Virtual Machines [ePrint26]](https://eprint.iacr.org/2026/1472)
+confidential VM上のLinux IMAベースのTPM AttestationとSGXを連動させる話らしい。
+Note: Rejected from ACM CCS 2026. で笑った。:-)
+ソースコード
+https://anonymous.4open.science/r/vordr-4242/README.md
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+### 2026/07/25
 *[Cross-Application Key Abuse Attack against Hardware-backed Android Keystore [IEEE ICC26]](https://ieeexplore.ieee.org/abstract/document/11588010)
 Android KeystoreはArm TrustZoneで鍵を守っているが、悪意のあるアプリケーションからの鍵の悪用を防ぐことはできないことを示す論文。
 UID スプーフィングとユーザー認証バイパスで実証した。
