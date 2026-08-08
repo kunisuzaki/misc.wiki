@@ -56,6 +56,18 @@ RV-TEEは Runtime Verification Trusted Execution Environmentの略。
 推論パイプラインの最も機密性の高い部分を2つの隔離されたエンクレーブ（入力エンクレーブと出力エンクレーブ）に限定するSplit Inferenceの提案。
 RISC-VのKeystoneを活用。
 
+*[Advanced Security through Hardware Capabilities: A Comprehensive Survey on CHERI Technology [ACM Computing Surveys, 2026]](https://dl.acm.org/doi/pdf/10.1145/3833870)
+ハードウェアケーパビリティを有効にしたCHERI（Capability Hardware Enhanced RISC Instructions）のサーベイ論文。Sandro Pinto先生。
+7.5 CHERI for TEEが興味深い。
+
+*[D-MUTRA: DLT-based MUTual Remote Attestation for Multi-Agent Systems [arXiv2026]](https://arxiv.org/pdf/2608.01938)
+マルチエージェントシステム(MAS)でRemote Attestationを使うには
+①完全性の保証は起動時またはアプリケーションロード時に限定
+②中央集権型の信頼できる検証者またはセキュリティハードウェアに依存。
+③Attestation Recordは透明性と監査可能性が欠ける
+問題がある。
+これを解決する相互認証プロトコルを導入するブロックチェーンベースのフレームワークであるD-MUTRAを提案。
+
 
 ### 2026/07/25
 *[Shielding MCP Tool: A Secure Execution Framework Using TEE and Automated Trimming [Australasian Conference Information Security and Privacy (ACISP 2026)]](https://dl.acm.org/doi/abs/10.1007/978-981-92-3012-9_17)
