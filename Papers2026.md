@@ -4,6 +4,59 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/08/08
+*[Implicit end-point attestation for trusted channel establishment in the keystone TEE [Computer Networks 2026]](https://www.sciencedirect.com/science/article/pii/S1389128626006158)
+リモートアテステーションとプラットフォーム上で安全に生成・保存された鍵ペアに対する証明書の発行を統合したプロトコルの提案。KeystoneなのでRISC-Vベース。
+ソースコードがあるが2年前。
+https://github.com/torsec/test-trust-chan
+
+*[Encifher: A Trusted-Execution Coprocessor for Confidential Computation on Solana [ePrint26]](https://eprint.iacr.org/2026/1504.pdf)
+スマートコントラクトの分散型金融(DeFi)アプリケーションであるSolana向けの機密性コプロセッサであるEncifherの提案。
+
+*[MTTZ: A Multi-Threading Framework for Parallel Processing in ARM TrustZone [IEEE Internet of Things Journal 2026]](https://ieeexplore.ieee.org/abstract/document/11625728)
+ARM TrustZone 用の新しいマルチ スレッド フレームワークである MTTZ を提案。
+(1) TEE ドライバ レイヤーの安全で効率的なスレッドモニタ。TEEと連携してマルチ スレッドの作成を管理し、作成オーバーヘッドを大幅に削減します。
+(2) 包括的な並列および並行処理メカニズム。スレッド レベルの並列処理と軽量コルーチンの並行処理により、オーバーヘッドの少ないマルチ タスク処理を実現。 
+(3) クロスワールドライブラリロード方法
+
+*[SMARM+: Analyzing and Enhancing Shuffled Measurements for Remote Attestation in Real-Time IoT Settings [arXiv26]](https://arxiv.org/pdf/2607.23698)
+従来のRemote Attestationでは、アトミックかつ割り込み不可能なメモリ測定が必要となるため、リアルタイムワークロードとの共存が困難。
+SMARMは秘密裏にシャッフルされたブロック順序でメモリを測定することでこの制約を克服し、割り込み不可能な期間を単一ブロック測定の期間に短縮。
+しかし、SMARMは元々マイクロカーネルベースのシステム向けに設計されたものであり、RTOS駆動のリアルタイム環境では研究されていない。
+本研究では、リアルタイムRTOSベースの環境におけるSMARMの体系的なSMARM+の提案。
+FreeRTOSとZephyrを実行する市販のARM TrustZone-Mハードウェア上でSMARMを実装。
+
+*[Decentralized Compute on Untrusted Hardware Using Intel TDX and Encrypted CVMs [arXiv26]](https://arxiv.org/pdf/2607.21865)
+Intel Trust Domain Extensions (TDX)、Intel Trust Authority (ITA)、およびNVIDIA Confidential Computing (CC) を活用した分散型機密コンピューティングプラットフォームを紹介。
+このプラットフォームは既に稼働しており、Targonで一般公開。
+https://targon.com/
+この論文はTargonからも公開されている。
+https://targon.com/releases/intel-whitepaper
+
+*[BHARAT-TPM: Micro-Architecture Design of AXI Enabled AES Hardware Accelerator for RISC-V Trusted Platform Module [IEEE VLSI SATA 26]](https://ieeexplore.ieee.org/abstract/document/11610302)
+RISC-VベースのTPM実装論文。AESのハードウェアアクセラレーションが主。
+
+*[A UVM 1.2 Verification Environment for ARMv8-M PACBTI and TrustZone Security Architecture: Implementation and Coverage Analysis [IEEE VLSI SATA 2026]](https://ieeexplore.ieee.org/abstract/document/11610568)
+ARMv8-M PACBTI (ポインタ認証/分岐ターゲット識別) 拡張機能とTrustZoneセキュア特権サブシステムのメモリ領域監視機能の両方を検証するための、UVM 1.2 制約付きランダム検証環境の提案。
+
+*[Implementation and Analysis of Secure Boot Mechanisms on BeagleBone Black ARM Embedded Platform [IEEE  Computer Networks, Big Data and IoT (ICCBI26)]](https://ieeexplore.ieee.org/abstract/document/11619863)
+U-bootとFITイメージ技術を使用して、BeagleBone Black ARM組み込みプラットフォーム上でセキュアブート関連メカニズムを実装および分析。
+
+*[Fully Oblivious Differential Privacy for Frequency Estimation in the Augmented Shuffle Model with Trusted Processors [USENIX Sec26]](https://www.usenix.org/conference/usenixsecurity26/presentation/murakami)
+差分プライバシーでシャッフラーがプロトコルを遵守し、データ収集者と共謀しないことをどのように保証するかが問題となる。
+これをTEEであるIntel SGXで解決するために新しいプライバシー概念であるFODP（Fully Oblivious DP）を導入する。
+統計数理研究所の村上隆夫さん。
+
+*[RV-TEE for Post-Quantum Digital Signatures: Trustworthy Dilithium Deployment [VORTEX 2026]](https://staff.um.edu.mt/__data/assets/pdf_file/0020/537122/Vortex26.pdf)
+ECOOPのワークショップであるVORTEXの論文。
+RV-TEEは Runtime Verification Trusted Execution Environmentの略。
+
+*[Securing data confidentiality for on-device inference using multi-enclave trusted execution environments [Cluster Computing 26]](https://link.springer.com/article/10.1007/s10586-026-06361-w)
+オンデバイス機械学習（ODML）でTEEを使う話。
+推論パイプラインの最も機密性の高い部分を2つの隔離されたエンクレーブ（入力エンクレーブと出力エンクレーブ）に限定するSplit Inferenceの提案。
+RISC-VのKeystoneを活用。
+
+
 ### 2026/07/25
 *[Shielding MCP Tool: A Secure Execution Framework Using TEE and Automated Trimming [Australasian Conference Information Security and Privacy (ACISP 2026)]](https://dl.acm.org/doi/abs/10.1007/978-981-92-3012-9_17)
 LLMから外部のツールを使うためのModel Context Protocol (MCP)が信頼できないので、TEEを活用して MCP サーバーを保護するフレームワークである ShieldMCP
@@ -13,17 +66,6 @@ confidential VM上のLinux IMAベースのTPM AttestationとSGXを連動させ�
 Note: Rejected from ACM CCS 2026. で笑った。:-)
 ソースコード
 https://anonymous.4open.science/r/vordr-4242/README.md
-
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
 
 ### 2026/07/25
 *[Cross-Application Key Abuse Attack against Hardware-backed Android Keystore [IEEE ICC26]](https://ieeexplore.ieee.org/abstract/document/11588010)
