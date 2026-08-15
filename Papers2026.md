@@ -4,6 +4,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/08/15
+*[RFC 9999: Remote ATtestation procedureS (RATS) Conceptual Message Wrapper (CMW)](https://dl.acm.org/doi/abs/10.17487/RFC9999)
+IETFのRATSの関するRFCだが、ACMのURLにある。何故？
+共通構造を提供する概念メッセージラッパー（CMW: Conceptual Message Wrapper）の紹介。
+CMWはバイナリオブジェクト表現（CBOR）タグ、対応するJSON Webトークン（JWT）およびCBOR Webトークン（CWT）クレーム、そしてX.509拡張機能を定義する。
+これらのメカニズムを組み合わせることで、CMWをCBORベースのプロトコル、JWTおよびCWTを使用するWeb API、X.509証明書などのPKIXアーティファクトで使用できる。
+
+*[A Challenge-Nonce Freshness Gap in Project Veraison's TPM Reference Schemes, Found by Appraising Application-Layer Action Evidence End-to-End [arXiv26]](https://arxiv.org/pdf/2608.03534)
+VeraisondではTPMリファレンススキームがチャレンジ・ノンスによる鮮度（Freshness）確認を怠っており、リプレイ攻撃に対して脆弱であること発見。
+用途はAIエージェントの行動記録（Action Evidence Package: AEP）の信頼性を、TPMベースのリモートアテステーションしたいらしい。
+
+*[AMD SEV-SNP: A Confidential Computing Primer [arXiv26]](https://arxiv.org/pdf/2608.04039)
+AMD SEV-SNPの技術的解説書。46ページ。
+
+*[MC-ORAM: A Mask-Assisted and Counter-Based Non-Deterministic ORAM Inside VM-Based TEEs [ISCA26]](https://ieeexplore.ieee.org/abstract/document/11617525)
+Oblivious RAMをVM型TEEに実装する効率的な方法提案。
+従来のOblivious RAMでは64bit Counterで効率が悪いが、マスキング支援によるより短いカウンタベースの設計。
+USENIX Sec26での村上さんの論文はSGXのOblivious RAMだった。
+
+*[Advanced Security through Hardware Capabilities: A Comprehensive Survey on CHERI Technology [ACM Computing Surveys 2026]](https://dl.acm.org/doi/pdf/10.1145/3833870)
+ Capability Hardware Enhanced RISC Instructions (CHERI) のサーベイ論文。
+USENIX Sec26でもCHERI論文があった。
+
+*[Towards Secure Live Enclave Introspection [IEEE Trans on Dependable and Secure Comp 2026]](https://ieeexplore.ieee.org/document/11641026)
+SGX Enclaveに対するIntrospection技術Hyper-SMILE。Enclave内に監査可能な小さなアンカーを実行する。
+
 ### 2026/08/08
 *[Implicit end-point attestation for trusted channel establishment in the keystone TEE [Computer Networks 2026]](https://www.sciencedirect.com/science/article/pii/S1389128626006158)
 リモートアテステーションとプラットフォーム上で安全に生成・保存された鍵ペアに対する証明書の発行を統合したプロトコルの提案。KeystoneなのでRISC-Vベース。
