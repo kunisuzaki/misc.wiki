@@ -4,6 +4,48 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/08/22
+*[Counters and Nonces for Mitigating Ciphertext Side Channels [ePrint 26]](https://eprint.iacr.org/2026/1632.pdf)
+AMD SEV/Intel TDXなどで用いられている決定論的メモリ暗号化のリスクを回避するためにメモリ暗号化に鮮度情報を追加するが、このオーバーヘッドが大きい。
+ECCメモリ領域を再利用して乱数ナンスまたはカウンタを効率的に格納する方法を提案。
+
+*[ENOLA: Linear-Space and Low-Overhead Control-Flow Attestation for Microcontroller-based Systems [arXiv26]](https://arxiv.org/pdf/2501.11207)
+コントロールフローアテステーションを効率化する論文。
+Basic Block毎に対してlinear transmission complexityを適用することで効率化する。ソースコードは
+[https://github.com/orgs/CactiLab/repositories?q=ENOLA-Efficient-CFA-for-EmbeddedSystems](https://t.co/jBzHYaCh9P)
+まだない。
+
+*[A Runtime Decentralized Attestation and Coordinated Repair Framework for Securing Automotive ECUs [arXiv26]](https://arxiv.org/pdf/2608.11489)
+自動車用ECU向けのruntime decentralized attestation および協調修復フレームワーク(coordinated repair framework)を統合したあDACER。
+Raspberry Pi 3BのCortex-A TrustZoneでOP-TEEをベースにした実装。
+
+*[Confidential Computing with Attested Key Release for Zero-Trust Industrial Cyber-Physical Systems [International Conference on Electrical, Computer and Energy Technologies (ICECET26)]](https://ieeexplore.ieee.org/abstract/document/11632522)
+産業用サイバーフィジカルシステムでの(operational technology)で必要となるattested key release (AKR)とConfidential Computingを結ぶ論文らしい。
+
+*[RealmEye: Virtual Machine Introspection for Arm CCA Realm VMs [arXiv26]](https://arxiv.org/pdf/2608.12822)
+VM イントロスペクション (VMI)をArm CCAに入れる提案。
+AMD SEV-SNPではVMPLが使えるが、CCAではそのような機能がない。このため、R-EL2 の Realm Management Monitor (RMM) 内に配置する。
+Arm Fixed Virtual Platform (FVP)で評価しているが、OpenCCAの活用も議論されている。
+
+*[Battlefield 5G: Dual-PKI and TPM-Based UE Attestation for Tactical 5G Standalone Networks [arXiv26]](https://arxiv.org/pdf/2608.11293)
+5G Authentication and Key Agreement (5G-AKA) は、ユニバーサル加入者識別モデル（USIM）に保存されている加入者認証情報を認証するが、物理デバイスを認証しない。
+デュアルX.509デバイス証明書チェックとTPMベースの起動証明を組み合わせた事前認証フレームワークであるBattlefield 5Gを提案。
+
+*[Inside 5G IoT Remote SIM Provisioning: Security Gaps and Efficiency Trade-offs [IEEE Consumer Electronics Magazine26]](https://ieeexplore.ieee.org/abstract/document/11654567)
+5GでリモートSIMプロビジョニング（RSP）メカニズムの必要性がプロトコルレベルの脅威がある。ProVerifベースの記号解析と再現可能なベンチマークを組み合わせたIoT-RSPの統合的な調査結果。
+
+*[PriPTune: Privacy-Preserving LLM Fine-Tuning Service Framework Via Blockchain and TEE-GPU Collaborative Computing [IEEE Trans. on Services Computing 26]](https://ieeexplore.ieee.org/abstract/document/11655548)
+TEE-GPU 協調コンピューティングを組み合わせたプライバシー保護 LoRA 微調整フレームワークである PriPTune を提案。
+
+*[RSS: Robust Signing Service using Threshold Signatures and TEEs [ePrint26]](https://eprint.iacr.org/2026/1670.pdf)
+閾値署名 (Threshold signatures)は各キーシェアはプロトコルを実行するソフトウェアおよびインフラストラクチャの侵害に対して依然として脆弱。信頼実行環境（TEE）内でキーシェアの生成と署名を実行する閾値署名サービスRSSを提案。
+
+*[TZRIMA: A Runtime Integrity Measurement Architecture for ARM TrustZone-Based TEE [IEEE Trans. Dependable and Secure Computing 26]](https://ieeexplore.ieee.org/abstract/document/11657576)
+TEE内の2つのサブシステム、セキュア測定エージェント（SMA）とリモート認証エージェント（RAA）で構成される、ARM TrustZoneベースのTEE向けランタイム整合性測定アーキテクチャ（TZRIMA）を提案。
+ソースコードがある。
+https://github.com/BJTU-STIC/TZRIMA
+論文ではOP-TEEも修正するが、このソースにはなさそう。
+
 ### 2026/08/15
 *[RFC 9999: Remote ATtestation procedureS (RATS) Conceptual Message Wrapper (CMW)](https://dl.acm.org/doi/abs/10.17487/RFC9999)
 IETFのRATSの関するRFCだが、ACMのURLにある。何故？
