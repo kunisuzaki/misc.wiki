@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/08/22
+### 2026/08/29
 *[A Query Execution Integrity Proof Protocol Using TDX Remote Attestation [ARES Workshop TRUSTBUS 26]](https://dl.acm.org/doi/10.1007/978-3-032-35586-7_23)
 Intel Trust Domain Extensions 'TDX)のリモートアテステーションは起動時の静的な状態に限定。TDXアテステーションをクエリ実行の粒度まで拡張し、実行内容の完全性を保証するプロトコルであるQueryAttestを提案。
 
@@ -37,10 +37,25 @@ TEE内部で管理される暗号学的コミットメントと外部の軽量�
 ZFSを拡張したShieldZFS
 https://github.com/dgiantsidi/ShieldFS
 
-*[
+*[Decentralizing Trust: Distributed Signature Activation Modules for Resilient [ARES Workshop CyResTrust26]](https://dl.acm.org/doi/10.1007/978-3-032-35576-8_16)
+欧州のeIDASで活用されるSignature Activation Modules (SAMs) の研究。
+SAMはリモート電子署名やリモートシールを行う際、署名アプリケーションと暗号化ハードウェア（HSM）の間に位置して署名鍵へのアクセスや利用を厳格に制御・承認するセキュリティコンポーネント（中間モジュール）。
 
+*[LIGHTeX: A Lightweight Framework for Extending Applications into Trusted Execution [IEEE Trans. on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11660854)
+既存のアプリケーションをSGXのEnclaveに拡張する軽量フレームワークであるLIGHTEXを提案。
+比較対象はSCONE, Graphene-SGX, Panoply, TrustShadow 。
 
+*[Formal Specification of Trusted Execution Environment APIs and Model Checking of Trusted Applications [ACM Journals Formal Aspects of Computing 2026]](https://dl.acm.org/doi/pdf/10.1145/3837076)
+標準TEE APIに合わせた形式的な実行可能モデルは十分に開発されていないため、項書き換え系と呼ばれるプログラミング言語Maudeを使用してTEE APIの形式仕様を提示
 
+*[Hardware-Rooted Security for Aviation Cyber-Physical Systems: Trusted Computing, PKI Lifecycle Management, and Attestation-Based SBOM Compliance [ARES Workshop AviHealthSec26]](https://dl.acm.org/doi/10.1007/978-3-032-35579-9_10)
+航空機はセキュリティより安全性が重要視されるが、Trusted Platform Module (TPM 2.0)とDevice Identifier Composition Engine (DICE)を活用した場合の効果調査。
+
+*[TArCS: Trusted and Attack-Resilient Clock Source with TEE and RDMA [Advanced Parallel Processing Technologies(APPT 2026)]](https://link.springer.com/chapter/10.1007/978-981-92-4805-6_33)
+TEEとリモートアテステーションを活用して時刻ソースの機密性と完全性を確保し、RDMAを使用して幅広い時刻攻撃に対する耐性を強化する新しいフレームワークである、信頼できる攻撃耐性クロックソース（TArCS）
+
+*[fRE: A TEE-Based Firmware Resilience Engine with Efficient Local Detection and Recovery [ARES Workshop CyResTrust26]](https://dl.acm.org/doi/10.1007/978-3-032-35576-8_17)
+ファームウェアが侵害された場合でも安全かつ動作可能な状態を維持するように設計された信頼できるコンポーネントであるTCGのResilience Engine(RE)をArm Cortex-M TrustZoneを使って実装する。
 
 ### 2026/08/22
 *[Counters and Nonces for Mitigating Ciphertext Side Channels [ePrint 26]](https://eprint.iacr.org/2026/1632.pdf)
