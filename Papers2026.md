@@ -5,6 +5,44 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/08/22
+*[A Query Execution Integrity Proof Protocol Using TDX Remote Attestation [ARES Workshop TRUSTBUS 26]](https://dl.acm.org/doi/10.1007/978-3-032-35586-7_23)
+Intel Trust Domain Extensions 'TDX)のリモートアテステーションは起動時の静的な状態に限定。TDXアテステーションをクエリ実行の粒度まで拡張し、実行内容の完全性を保証するプロトコルであるQueryAttestを提案。
+
+*[Towards Zero Trust Attestation for Confidential VMs in Public Clouds [ARES Workshop TRUSTBUS 26]](https://dl.acm.org/doi/10.1007/978-3-032-35576-8_15)
+Fraunhofer-AISECの論文。
+再現可能なソフトウェアビルドからその値を決定論的に事前計算する方法が気になる。
+ハイパースケーラー(AWS, Azure, GCP)におけるCVMソリューションの包括的な評価も気になる。
+ソースコード https://github.com/Fraunhofer-AISEC/cmc
+
+*[HIEST: Hierarchical Attestation to Support Trusted Dynamic Workloads [ARES Workshop CyResTrust26]](https://dl.acm.org/doi/10.1007/978-3-032-35576-8_13)
+既存のAttestationは最初の実行レイヤに限定しているため、PythonインタープリタなどのProcess VM (PVM)はコードまで計測されない問題がある。
+実行スタックを連鎖させる階層型認証メカニズムであるHIESTを提案。
+ソースコード https://github.com/ardhipoetra/hierarchy-attest-src/
+
+*[Machine Learning Property Attestation Using TEEs [Master thesis Aalto Univ 2026]](https://aaltodoc.aalto.fi/items/31a4f01f-3a4a-4a8d-ba99-468794f3d853)
+MLモデルの学習および推論パイプライン全体にわたって、様々な種類の特性に対する証明を効率的に提供するLaminatorの提案。
+ソース https://ssg-research.github.io/mlsec/mlattestation/
+ https://github.com/ssg-research/laminator
+
+*[Attested WebAssembly for Serverless Computing [Master thesis Aalto Univ 2026]](https://aaltodoc.aalto.fi/items/75374b9e-734f-45c5-af4a-a325ab2505c1)
+サーバーレスコンピューティングのwasmCloud ではコンポーネントの物理的な場所が特定されない透過性があるが、これではハードウェア由来のアテステーションが信頼できない。また、RA-TLS のハンドシェイク内設計では、リレー攻撃に対して脆弱である。
+本提案はIntel TDX Attestationを Noise プロトコルにバインドし、リレー攻撃を阻止するハンドシェイク後認証プロトコル(post-handshake attestation protocol)を提案。
+
+*[Evaluation of Trusted Computing Technologies for Cyber-Physical Systems [ARES Workshop SecIndustry26]](https://dl.acm.org/doi/10.1007/978-3-032-35576-8_20)
+リソース制約のあるサイバーフィジカルシステムのコンテキストで、DICE(Device Identifier Composition Engine)とDPE (DICE Protection Environment)のセキュリティ特性を評価。
+
+*[Securing Filesystems for Confidential Computing [arXv26]](https://arxiv.org/abs/2608.19924)
+Confidential Computingでのロールバック・リプレイ・フォーク攻撃への耐性があるファイルシステムの提案。
+TEE内部で管理される暗号学的コミットメントと外部の軽量な登録サービスCommitments Registry (CORE)がある。
+ZFSを拡張したShieldZFS
+https://github.com/dgiantsidi/ShieldFS
+
+*[
+
+
+
+
+### 2026/08/22
 *[Counters and Nonces for Mitigating Ciphertext Side Channels [ePrint 26]](https://eprint.iacr.org/2026/1632.pdf)
 AMD SEV/Intel TDXなどで用いられている決定論的メモリ暗号化のリスクを回避するためにメモリ暗号化に鮮度情報を追加するが、このオーバーヘッドが大きい。
 ECCメモリ領域を再利用して乱数ナンスまたはカウンタを効率的に格納する方法を提案。
