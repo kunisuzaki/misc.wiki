@@ -4,6 +4,73 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/09/05
+*[Trustworthy Secure and Measured Boot on a Raspberry Pi 4 [European Conference on Cyber Warfare and Security 2026]](https://publica.fraunhofer.de/entities/publication/c0f30601-5bb5-46f4-9c19-880b857c25b0)
+ラズパイ4のSecure BootとTPMのMeasure Bootを連携させる話。Ubootからの対応になり、コードもある。
+https://github.com/joholl/rpi4-uboot-tpm
+ラズパイのSecure Bootの解説ページ(2023年版)
+https://qiita.com/cyberomusubi/items/933443ea5def3d73deb2
+
+*[Leveraging Remote Attestation for Trustworthy Network Forensics [ARES Workshop WSDF/AI&CCPS]](https://dl.acm.org/doi/abs/10.1007/978-3-032-35579-9_31)
+メモリフォレンジックスでTPM+IMAによるMeasure Boot Remote Attestationを活用する話。
+フラウンフォーファーのCHARRA(Challenge/Response Remote Attestation with TPM2.0)を活用するところが気になる。
+https://github.com/Fraunhofer-SIT/charra
+
+*[Cloud Confidential Computing in the Wild: Technology Landscape and Practical Challenges [Electronics and Communication, Network and Computer Technology (ECNCT26)]](https://ieeexplore.ieee.org/abstract/document/11661517)
+Trusted Execution Environment (TEE)、Secure Multi-Party Computation (MPC)、Homomorphic Encryption (HE) などの機密コンピューティング技術を概説
+
+*[PQ-PRIVÉ: A Post Quantum Privacy-Preserving Swarm Attestation [ARES Workshop CyResTrust26]](https://dl.acm.org/doi/abs/10.1007/978-3-032-35576-8_14)
+既存の群認証方式であるPRIVÉ Swarm Attestationに耐量子機能を加えたPQ-PRIVÉ
+
+*[TEE-X: TEE-aware Acceleration Framework for Large Vision Models at the Edge [arXiv26]](https://arxiv.org/pdf/2608.22716)
+Vision Transformers (ViT) などの大規模な画像処理モデルに TEE を採用する。
+NVIDIA Jetson AGX Xavier上でパフォーマンスを最適化するように構成されたArm TrustZone用OP-TEE上で検証
+
+*[Automotive HSMs: Architectural Challengesand Security Implications [arXiv26]](https://arxiv.org/pdf/2608.25216)
+自動車用HSM (Hardware Security Module)のアーキテクチャ分析を行い、セキュアブートとハードウェア信頼の基盤の確立におけるHSMの役割を検証。
+
+*[PRISM: Lightweight Enclave Isolation with Prismatic Capabilities [arXiv2026]](https://arxiv.org/pdf/2608.26367)
+ユーザー空間エンクレーブを作成する CHERI 用 TEE アーキテクチャである PRISM。
+SGX的なEnclaveをRISC-V CHERIで作れるらしい。
+興味あり。
+
+*[Trusted Runtime Customizable TEE on FPGA-SoC with User-Controllable TPM [IEEE Trans. Computer 26]](https://ieeexplore.ieee.org/abstract/document/11667254)
+Trusted Runtime-Customizable TEE アプローチである TRCTEE を提案。
+FPGA-SoC TEE に対して完全な TPM 2.0 操作を提供する新しい FPGA-SoC-CtrlTPM アーキテクチャを提案。
+興味あり。
+
+*[Bootstrapping Mutual Attestation with Kleene’s Second Recursion Theorem [arXiv26]](https://arxiv.org/pdf/2608.20671)
+Acompanyの今村さんの論文。
+中央の信頼できるオペレーターが存在しないノード間の相互認証で参照値を相互に埋め込むと無限後退が発生する（参照値ブートストラップ問題）。これをクリーネの第2再帰定理によって解決。
+TPM 相互認証 PoC を実装に興味あり。
+ソースコード
+https://github.com/acompany-develop/mutual-attestation-kleene
+
+*[Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs [arXiv26]](https://arxiv.org/pdf/2608.26575)
+Confidential.ai 社の論文。
+NVIDIA Blackwell GPUでConfidential Computingを有効にすると、デフォルトのソフトウェア設定ではLLM推論のスループットが30%〜40%近く低下する。しかし、この性能低下は暗号化自体の負荷ではなく非効率なソフトウェアスタックに起因しており、適切な最適化やパッチを適用することで低下を1%〜3%程度にまで抑制できることが示されている。
+
+*[Architectural support for attestation: Custom ISA extensions for secure IoT devices [Journal of Systems Architecture 2026]](https://www.sciencedirect.com/science/article/abs/pii/S1383762126002912)
+安価な組込みデバイスではTEEなどのハードウェア機能がない。
+ハードウェアの信頼の基点にアンカーされたソフトウェア測定およびダイジェスト難読化のためのカスタム特権命令を導入することにより、命令セットアーキテクチャ（ISA）レベルでのリモート認証のネイティブサポートを提案。
+
+*[Not to Break, but to Attest: Adversarial Probes for Privacy-Preserving LLM Verification [arXiv26]](https://arxiv.org/pdf/2608.27954)
+企業のプライバシーや知的財産を守りながら、AIが改ざんやすり替えられていないかを検証するための新しいセキュリティ監査技術を提案。
+モデルの変化による出力の差異を増幅させる「対抗探針（Adversarial Probes）」とゼロ知識証明（zk-SNARKs）を組み合わせることで、モデルの重みを公開せずに安全かつ高感度な同一性証明を実現
+
+*[Securing FIDO2 Credentials Using Intel SGX [Security and Cybersecurity in the AI and Digital Context (CYBERSEC 2026)]](https://tmato.es/assets/docs/dtr_fidosgx.pdf)
+FIDO2で使う暗号鍵をSGXで管理する話。
+
+*[Reducio: Optimized Confidential Serverless Cloud Deployments for Enterprise Customers [arXiv 2026]](https://arxiv.org/pdf/2608.30171)
+サーバレスコンピューティングをConfidentail Computingで行うと安全性を保つために各CVMに大量のメモリが専有される。このため、カーネルの特権剥奪（Kernel Deprivileging）を提案。
+特権をあえて剥奪することで信頼境界（セキュアな領域とそうでない領域）を仮想マシンの「内部」に作り、既存のハイパーバイザを変更することなく、軽量かつ安全な関数隔離を実現。
+このアイデア面白そう。
+
+*[Building the Truman Show: A TrustZone-Based Framework for Lightweight Out-of-band Kernel Security Monitoring [arXiv26]](https://arxiv.org/pdf/2608.29758)
+Arm Cortex-M TrustZoneを用いたLightweight Out-of-band OS monitor (LOOM)の提案。OP-TEE上に実装。
+私の Reboot-Oriented IoT [ACSAC2020] に似ている。
+https://dl.acm.org/doi/epdf/10.1145/3427228.3427293
+
 ### 2026/08/29
 *[A Query Execution Integrity Proof Protocol Using TDX Remote Attestation [ARES Workshop TRUSTBUS 26]](https://dl.acm.org/doi/10.1007/978-3-032-35586-7_23)
 Intel Trust Domain Extensions 'TDX)のリモートアテステーションは起動時の静的な状態に限定。TDXアテステーションをクエリ実行の粒度まで拡張し、実行内容の完全性を保証するプロトコルであるQueryAttestを提案。
