@@ -5,6 +5,41 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/09/05
+*[Latice: Enabling Scalable Enclaves for Commercial RISC-V Platforms [ACM ACM Trans. Arch. Code Optim. 2026]](https://dl.acm.org/doi/pdf/10.1145/3844614)
+商用RISC-V CPUにTEEを実現する提案。
+PMPを拡張して非連続メモリ領域も扱えるDPMP (Dynamic Physical Memory Permission)とOpenSBIの改良で実現できるらしい。VisionFive 2で実装されている。
+ソースコードはあるがReadmeが...
+https://github.com/LatticeEnclave/Lattice
+ソースを見るとQEMUでもOKらしい。
+興味あり。
+
+*[Type-Directed, Secure-by-Construction Enclave Partitioning for LLVM [arXiv26]](https://arxiv.org/pdf/2609.02048)
+LLVM IRを基盤としてアプリケーションをSGX Enclave内コンポーネントとそれ以外に分ける方式提案。
+エンクレーブを意識しない（enclave-oblivious）計算モデル「SIR」と
+エンクレーブを意識した（enclave-aware）計算モデル「SIREN」
+を使って安全なエンクレーブ対応プログラムが自動生成。
+これはツールを確認したい。
+
+*[NACRE: Rethinking Confidential Containers through Native Architectural Support [arXiv26]](https://arxiv.org/pdf/2609.03849)
+コンフィデンシャルコンテナーで必要なるCPUサポートの再考を促す論文。
+ネイティブなコンフィデンシャル・コンテナを実現するためのRISC-Vハードウェア・ソフトウェア協調設計である「NACRE」を提案。
+
+*[Hoss: Fast Oblivious Semantic Search with Heterogeneous GPU-CPU-TEE Architecture [arXiv26]](https://arxiv.org/pdf/2609.04522)
+セマンティックサーチ最先端のCompassはORAM（Oblivious RAM）でアクセスパターンを秘匿するが遅い。
+このためGPU-CPU-TEEにオフロードするが下位層にアクセスする場合にのみ、アクセスパターンを秘匿するoblivious primitivesを呼び出す。
+TEE+ORAMの時代なのか。
+
+*[Performance Study of Serverless Workloads in Confidential Virtual Machines [arXiv26]](https://arxiv.org/pdf/2609.04478)
+Confidential VMでのサーバレスコンピューティングの性能調査。Confidential VMではメモリ重複排除が無効化され、メモリの再利用性が低下するため、大きなメモリ・オーバーヘッドが生じる。
+
+*[TPMSpy: Validation of Measured Boot Systems by Low-Level Tracing of TPM Usage [arXiv26]](https://arxiv.org/pdf/2609.05011)
+TPMの実質的なセキュリティは、実装が「想定される条件下で」「想定されるコンポーネント」を測定しているかどうかに依存するため、体系的な調査をした。
+ソースコードあり。
+https://github.com/crocs-muni/tpmspy
+これも面白い。
+
+
+### 2026/09/05
 *[Trustworthy Secure and Measured Boot on a Raspberry Pi 4 [European Conference on Cyber Warfare and Security 2026]](https://publica.fraunhofer.de/entities/publication/c0f30601-5bb5-46f4-9c19-880b857c25b0)
 ラズパイ4のSecure BootとTPMのMeasure Bootを連携させる話。Ubootからの対応になり、コードもある。
 https://github.com/joholl/rpi4-uboot-tpm
