@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/09/05
+### 2026/09/12
 *[Latice: Enabling Scalable Enclaves for Commercial RISC-V Platforms [ACM ACM Trans. Arch. Code Optim. 2026]](https://dl.acm.org/doi/pdf/10.1145/3844614)
 商用RISC-V CPUにTEEを実現する提案。
 PMPを拡張して非連続メモリ領域も扱えるDPMP (Dynamic Physical Memory Permission)とOpenSBIの改良で実現できるらしい。VisionFive 2で実装されている。
