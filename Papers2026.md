@@ -5,6 +5,38 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/09/12
+*[TEESec: Pre-Silicon Vulnerability Discovery for Trusted Execution Environment [ISCA23]](https://moeinghaniyoun.github.io/files/TEESec.pdf)
+TEE: Trusted Execution Environmentsの設計段階でデータの漏洩などのマイクロアーキテクチャ上の脆弱性を自動的かつ系統的に検出する。
+Chipyard フレームワーク上に実装し、TEEと基礎となるマイクロアーキテクチャの双方を共同で検証。明示的なメモリアクセスだけでなく、プリフェッチャやページテーブルウォークといった暗黙的なメモリアクセスパスも含めて網羅的にテスト。github https://github.com/MoeinGhaniyoun/TEESec
+
+*[From HAL to SMC: a normal-world view of ARM TrustZone on Android [Oregon State U. 2026]](https://ir.library.oregonstate.edu/concern/defaults/f4752s11r?locale=en)
+Arm Cortex-A TrustZoneの3つのSecure OS(Qualcomm QSEE、Samsung TEEGris、および Google Trusty) のSoftware Stack実装の調査。
+QSEE はユーザー空間で書き込み可能なページの物理アドレスをセキュア世界に渡す。
+TEEGrisはデータ ページを共有しながらコマンドメタデータをカーネルの循環バッファにコピーする。
+Trusty はメッセージ データをカーネル所有の仮想キュー バッファにコピーする。
+
+*[“They don’t care about this”: A Systematic Study of TEE Build Reproducibility in the Wild [arXiv26]](https://arxiv.org/pdf/2609.11411)
+Trusted Execution Environments (TEEs) の信頼性はコードとデプロイされたバイナリを一致させる再現可能なビルド(Reproducible Builds)に大きく依存するが、Intel SGXやAMD SEV-SNPなど115件の展開を対象とした調査では91%のプロジェクトが非再現。
+我々のAttestable Build Chain [DSN2026 HAP Workshop]も参照してほしい。
+https://lab.iisec.ac.jp/~suzaki_lab/PDF/DSN-HAP26_muto.pdf
+
+*[MicroHasTEE: Bare-Metal Haskell for Type-Level Peripheral Ownership on Armv8-M [arXiv26]](https://arxiv.org/pdf/2609.12580)
+Armv8-M向けArm TrustZoneのマルチパーティ・プログラミング・フレームワーク「MicroHasTEE」の提案。
+
+*[A new Remote Attestation scheme based on virtual TPMs for VM integrity protection [Journal of Cloud Computing 2026]](https://hal.science/hal-05748335/)
+Intel SGXエンクレーブ内で実行される隔離されたvTPMに基づく堅牢なリモートアテステーションプロトコルを提案。
+
+*[DDRop: Active Memory Interposer Attacks on Confidential VMs by Dropping DDR5 Writes [CCS26]](https://durham-repository.worktribe.com/output/5853689)
+TEEのメモリ暗号のcryptographic freshnessの欠如をついた攻撃。
+ターゲットとなるパリティ エラーを注入してキャッシュ ラインのライトバックをサイレントに破棄することで、暗号化の鮮度の欠如を利用して Intel TDX、Scalable SGX、および AMD SEV-SNP の整合性を破る新しいプリミティブである DDRop。
+
+*[SpliTEE: Improving LLM Inference on Trusted Hardware with Differentially Private GPU Outsourcing [arXiv 2026]](https://arxiv.org/pdf/2609.15039)
+LLMでユーザのプロンプトを保護する方式にTEE内で処理することがあるが、GPUが使えずに遅い。このため、差分プライバシーの技術を使ってGPUアウトソースできるようにする。
+Intel TDXを用いて実装しLlama-3.2-3BとQwen3-4Bで評価。これ面白い。
+ソース https://github.com/DPVault/SpliTEE
+
+
+### 2026/09/12
 *[Latice: Enabling Scalable Enclaves for Commercial RISC-V Platforms [ACM ACM Trans. Arch. Code Optim. 2026]](https://dl.acm.org/doi/pdf/10.1145/3844614)
 商用RISC-V CPUにTEEを実現する提案。
 PMPを拡張して非連続メモリ領域も扱えるDPMP (Dynamic Physical Memory Permission)とOpenSBIの改良で実現できるらしい。VisionFive 2で実装されている。
