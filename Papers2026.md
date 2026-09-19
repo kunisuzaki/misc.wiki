@@ -9,6 +9,10 @@
 TEE: Trusted Execution Environmentsの設計段階でデータの漏洩などのマイクロアーキテクチャ上の脆弱性を自動的かつ系統的に検出する。
 Chipyard フレームワーク上に実装し、TEEと基礎となるマイクロアーキテクチャの双方を共同で検証。明示的なメモリアクセスだけでなく、プリフェッチャやページテーブルウォークといった暗黙的なメモリアクセスパスも含めて網羅的にテスト。github https://github.com/MoeinGhaniyoun/TEESec
 
+*[SessionLatch: Transparent TLS Attestation for Confidential Virtual Machines [arXiv26]]([https://arxiv.org/pdf/2609.09668)
+Remote Attestation TLSのID Crysis問題(AsisaCCS 2026)を解決するSessionLatchの提案。Confidential VMのインスタンス毎に ephemeral key を作って識別する。
+これは面白い。
+
 *[From HAL to SMC: a normal-world view of ARM TrustZone on Android [Oregon State U. 2026]](https://ir.library.oregonstate.edu/concern/defaults/f4752s11r?locale=en)
 Arm Cortex-A TrustZoneの3つのSecure OS(Qualcomm QSEE、Samsung TEEGris、および Google Trusty) のSoftware Stack実装の調査。
 QSEE はユーザー空間で書き込み可能なページの物理アドレスをセキュア世界に渡す。
