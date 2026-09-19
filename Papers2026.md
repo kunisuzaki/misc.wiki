@@ -9,7 +9,7 @@
 TEE: Trusted Execution Environmentsの設計段階でデータの漏洩などのマイクロアーキテクチャ上の脆弱性を自動的かつ系統的に検出する。
 Chipyard フレームワーク上に実装し、TEEと基礎となるマイクロアーキテクチャの双方を共同で検証。明示的なメモリアクセスだけでなく、プリフェッチャやページテーブルウォークといった暗黙的なメモリアクセスパスも含めて網羅的にテスト。github https://github.com/MoeinGhaniyoun/TEESec
 
-*[SessionLatch: Transparent TLS Attestation for Confidential Virtual Machines [arXiv26]]([https://arxiv.org/pdf/2609.09668)
+*[SessionLatch: Transparent TLS Attestation for Confidential Virtual Machines [arXiv26]](https://arxiv.org/pdf/2609.09668)
 Remote Attestation TLSのID Crysis問題(AsisaCCS 2026)を解決するSessionLatchの提案。Confidential VMのインスタンス毎に ephemeral key を作って識別する。
 これは面白い。
 
