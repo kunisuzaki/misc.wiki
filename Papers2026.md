@@ -4,7 +4,37 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/09/12
+### 2026/09/26
+*[FORTE: Fault-tOlerant RISC-V with Trusted Enclaves [UIUC 2026]](https://courses.grainger.illinois.edu/ece427/fa2026/projects/group3/)
+RISC-V TEEを使ったフォールトトレラント機構。
+オープンソースRISC-VのCORE-V Wally (cvw)をベースに構築。
+UIUCの講義Advanced VLSI System Designのレポート？
+
+*[A Secure Hardware Root-of-Trust Framework for System-on-Chip Architectures Using Lightweight Cryptographic Modules [National Journal of VLSI Systems and Integrated Circuit Design 2026]](https://www.vlsidesignjournal.com/index.php/pub/article/view/8)
+32-bit 200 MHz, on-chip memory of 512 KBのターゲットとするSoCに作るSecure Hardware Root-of-Trust (SHRoT)。Xilinx Artix-7 FPGA上で実装。
+
+*[Towards TEE-Certified DP: Verifiable Differentially Private Training on Legacy GPUs [arXiv26]](https://arxiv.org/pdf/2609.20532)
+差分プライバシーのためにCPU側のTEEと信頼できないGPUを組み合わせた検証可能なDPトレーニングフレームワーク。
+AMD SEV-SNP のconfidential VM とNVIDIA RTX PRO 6000 GPUでテスト。
+差分プライバシーのTEE＆GPUの話はSpliTEE [arXiv26]を連想した。
+
+*[Verifiable Computation with Trusted Execution Environments and On-Chain Digital Rights Tokens [arXiv 2026]](https://arxiv.org/pdf/2609.21728)
+TEEを使った検証可能な計算に惹かれる。
+ソース
+https://doi.org/10.5281/zenodo.21874955 (core library),
+https://doi.org/10.5281/zenodo.21874949 (enclave deployment service).
+
+*[TPM-Attest: Hardware-Rooted Integrity Attestation as a Kernel-Level Anti-Cheat Alternative for Linux [arXiv2026]](https://arxiv.org/pdf/2609.20909)
+LinuxでのマルチプレイヤーPCゲームのアンチチート問題に対処するTPM-Attest。
+ゲーム対策だがLinuxのIMA（Integrity Measurement Architecture）にindex-prefixed Merkle treeを使う話は興味あり。
+
+*[EarlyAttestationBleed: Three Critical-severity　Vulnerabilities of CVSS ≥ 9.0 in Confidential Computing [ReseachGate 26]](https://www.researchgate.net/profile/Muhammad-Sardar-6/publication/414529199_EarlyAttestationBleed_Three_Critical-severity_Vulnerabilities_of_CVSS_90_in_Confidential_Computing/links/6ab101625770bb0daed8f104/EarlyAttestationBleed-Three-Critical-severity-Vulnerabilities-of-CVSS-90-in-Confidential-Computing.pdf)
+コンフィデンシャル・コンピューティングの最先端実装である「Edgeless Systems Contrast」および「Ultraviolet Cocos AI」のCriticalに分類されるCVSS脆弱性についてMuhammad Usama Sardar氏の論文。
+
+*[TPM Attestation in Home Environments based on Online and Offline Technologies [Journal of Internet Services 2026]](https://journals-sol.sbc.org.br/index.php/jisa/article/view/7658)
+QRコードやBluetoothなどのオンラインおよびオフライン技術を適用し、家庭環境でTPMアテステーションをサポートするメカニズムを提案。
+
+### 2026/09/19
 *[TEESec: Pre-Silicon Vulnerability Discovery for Trusted Execution Environment [ISCA23]](https://moeinghaniyoun.github.io/files/TEESec.pdf)
 TEE: Trusted Execution Environmentsの設計段階でデータの漏洩などのマイクロアーキテクチャ上の脆弱性を自動的かつ系統的に検出する。
 Chipyard フレームワーク上に実装し、TEEと基礎となるマイクロアーキテクチャの双方を共同で検証。明示的なメモリアクセスだけでなく、プリフェッチャやページテーブルウォークといった暗黙的なメモリアクセスパスも含めて網羅的にテスト。github https://github.com/MoeinGhaniyoun/TEESec
