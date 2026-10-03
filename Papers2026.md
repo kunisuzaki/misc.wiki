@@ -4,6 +4,53 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/10/03
+*[A TEE-based multi-data-owner collaborative attribute revocation scheme for secure medical data sharing [Journal of Information Security and Applications, 2026]](https://www.sciencedirect.com/science/article/abs/pii/S2214212626002644)
+従来の属性ベース暗号化(ABE)のアクセス制御メカニズムは、計算オーバーヘッド、中央集権的な機関への依存といった問題がある。
+複数のデータ所有者向けにTEEベースの制御可能なデータ共有メカニズムを提案。
+
+*[A Blockchain-Based Identity Management System Resistant to Ransomware [International Symposium on Networks, Computers and Communications (ISNCC2026)]](https://ieeexplore.ieee.org/abstract/document/11693880)
+サイバー攻撃が発生した場合でも個人情報へのアクセスが維持されることを保証するメカニズムが必要。
+暗号化された個人情報をウォレットアドレスと関連付けて許可型ブロックチェーンに保存する個人情報管理システムを提案。
+提案システムの核心は、eIDハードウェアを使用してユーザーを認証し、TEEを信頼のアンカーとして、暗号化された個人情報をブロックチェーンに保存すること。
+My Number Card(eIDハードウェア)、Intel TDX、およびEthereumテストネットワークを使用して提案システムを実装および評価。
+筑波大、面先生の論文。
+
+*[Trusted execution environments for central banks [BIG2026]](https://www.bis.org/publications/paper-173-trusted-execution-environments-central-banks)
+国際決済銀行（BIS）によるTEEが中央銀行に対して責任を持って提供できる機能、最も効果的な条件、そして信頼対象を拡大することなくTEEを導入する方法の解説。
+第一にTEEが提供するコードの真正性・実行時の完全性・データ機密性という3つの主要な保証を定義し、エンクレーブと機密仮想マシン（CVM）という2つの異なるアーキテクチャスタイルを比較。
+第二に、クロスボーダーの統計分析や不正検知・システム的ストレス試験など、機微データを秘匿したまま共同作業を行うための具体的な中央銀行の利用ユースケース。
+第三に、リモートアテストを用いた信頼の確立や相互認証（mTLS）による通信経路の保護といった技術的基盤を説明。
+第四に、サイドチャネル攻撃やサプライチェーンの脆弱性といったリスクに対する多層的な防御策の必要性を指摘。
+
+*[INTCC: A Framework for Interactive Confidential Computing [arXiv26]](https://arxiv.org/abs/2609.35552)
+VM型TEEはVMの初期メモリ状態の完全性のみをRemote Attestationで保証するので、LLM開発で行う動的コード挿入、中間状態検査、ハイパーパラメータ調整などが保証できない。
+これを解決する対話型機密コンピューティングパラダイムを提案。
+面白いがVM型TEEではLinux IMAベースのruntime retemote attestationもあるのに言及がない。
+
+*[TEE Anchor: Cross-TEE Organizational Endorsement for Mitigating TEE Physical Attacks [arXiv26]](https://arxiv.org/pdf/2609.35919)
+既存のAttestationではマシンの組織所属を証明できない。そのため、攻撃者は物理的にアクセス可能なマシンを、正当な環境で運用されているマシンであるかのように偽装する余地がある。
+マシンを管理している組織を証明することで物理攻撃を軽減するメカニズムであるTEE Anchorを提案。
+Acompanyの櫻井さん論文。ソースコード　https://github.com/acompany-develop/tee-anchor
+
+*[DISCO*: Distributed and SCalable Oblivious Joins and Oblivious Primitives [SOSP26]](https://dl.acm.org/doi/10.1145/3830418.3843862)
+TEEはサイドチャネル攻撃に対して脆弱なのでoblivious computationと組み合わせることがあるが性能劣化がある。これを最新の方法で効率化する。
+Azure上のSGXの実装して評価。
+ソースコード　https://zenodo.org/records/22214076
+
+*[Turning Linux into a High-Performance Library OS with Flux [SOSP26]](https://dl.acm.org/doi/10.1145/3830418.3843881)
+現代の高性能アプリケーションはI/OなどOSを回避しているが、その回避方法はライブラリOSに依存している。
+LinuxベースのライブラリOSであるFluxは、スケジューリング、ユーザー空間割り込み配信、システムコールパスを再設計し、直接呼び出しシステムコールを放棄することなくLinuxのフォークセマンティクスをサポートする新しいプロセス抽象化。ソースコード　https://github.com/THU-OSLAB/flux
+
+*[Sockeye: Bug-finding and proofs for platform configurations and hardware based on reference manuals [SOSP26]](https://dl.acm.org/doi/10.1145/3830418.3843883)
+ハードウェアリファレンスマニュアルからソフトウェア動作に関する仮定、および望ましいセキュリティ特性（または非セキュリティ）を形式的に証明する。
+8つプラットフォームを対象にして、Arm TrustZoneが対象になっているのが面白い。
+
+*[Beyond the Hype: Empirical Analysis of Matter Standard’s Security and Privacy [SOSP26]](https://dl.acm.org/doi/10.1145/3777912.3809142)
+スマートホームのMatter標準に対してセキュリティとプライバシーに焦点を当て、Matterおよび非Matterエコシステムを実証的に分析。
+私の研究室でもMatterのセキュリティを調査していました。
+https://github.com/iisec-suzaki/Matter-Security
+
 ### 2026/09/26
 *[FORTE: Fault-tOlerant RISC-V with Trusted Enclaves [UIUC 2026]](https://courses.grainger.illinois.edu/ece427/fa2026/projects/group3/)
 RISC-V TEEを使ったフォールトトレラント機構。
