@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/10/03
+### 2026/10/10
 *[Extending eBPF observability to Non-standard execution environments [arXiv26]](https://arxiv.org/abs/2609.39530)
 TEEやLibOSなどの非標準実行環境（NEE: Non-standard execution environments）はLinuxから観測できない。
 eBPFベースの可観測性を実現する2つのメカニズムの提案。
