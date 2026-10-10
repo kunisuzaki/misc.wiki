@@ -5,6 +5,34 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/10/03
+*[Extending eBPF observability to Non-standard execution environments [arXiv26]](https://arxiv.org/abs/2609.39530)
+TEEやLibOSなどの非標準実行環境（NEE: Non-standard execution environments）はLinuxから観測できない。
+eBPFベースの可観測性を実現する2つのメカニズムの提案。
+(1) eBPFプログラムからNEEメモリに安全にアクセスするためのカーネルメモリ拡張
+(2) 軽量で柔軟なプローブ性能測定ユニット（LWFP PMU）
+著者はTU DresdenのChristof Fetzerのチーム。
+SGXで実装しているが、Intel SGXのデバッグモードを前提としているようでここまで言い切っていいのかな。
+
+*[Solving Attestation Fragility: A Software-Based Trust Anchor for Agile Confidential VMs [2026]](https://hs3-workshop.github.io/2026-papers/hs3-2026-funk-attestation.pdf)
+アテステーションの脆弱性(Attestation Fragility)とは
+カーネルを更新するたびに測定ハッシュ値が変化すること。
+ハードウェアを起点とする測定とOSを切り離すアーキテクチャ「anchor」を提案。
+kexecを活用した多段階ブートプロセスを採用し、最小限かつ静的な「信頼の起点（Trust Anchor）」を導入。
+ソースコード　https://github.com/ANCHOR-TDX/ANCHOR
+
+*[Finding missing input validation in TEEs via LLM-assisted symbolic execution [ACM FORGE26]](https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=12310&context=sis_research)
+TEEアプリケーションにおける入力検証の欠落問題を検出する、大規模言語モデル（LLM）支援型の新しいシンボリック実行フレームワークである"SymTEE"の提案。
+Arm Cortex-A TrustZoneのOP-TEEのアプリに対する入力検証。
+
+*[Attestable Audit: Property-Based Attestation for Proprietary Workloads without Artifact Disclosure [HASP26]](https://arxiv.org/pdf/2610.04480)
+現在のAttestationでは計測値と基準値の照合のみであり、測定されたバイナリが信頼できるかは別問題。
+この解決としてバイナリの作成を証明するAttestable Builds [CCS26]にTEE内で実行された自動監査（ファジング、静的解析、AIによるコード監査、形式手法など）の判定結果を付加するAtestable auditの提案。
+Acompanyの今村さんの論文。
+近いことを須崎研の武藤さんが,"Attestable Build Chain: Enabling Trust in Reproducible Builds [HAP26]"として出している。
+https://lab.iisec.ac.jp/~suzaki_lab/PDF/DSN-HAP26_muto.pdf
+
+
+### 2026/10/03
 *[A TEE-based multi-data-owner collaborative attribute revocation scheme for secure medical data sharing [Journal of Information Security and Applications, 2026]](https://www.sciencedirect.com/science/article/abs/pii/S2214212626002644)
 従来の属性ベース暗号化(ABE)のアクセス制御メカニズムは、計算オーバーヘッド、中央集権的な機関への依存といった問題がある。
 複数のデータ所有者向けにTEEベースの制御可能なデータ共有メカニズムを提案。
