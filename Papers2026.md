@@ -4,6 +4,32 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/10/17
+*[SAFES: A Cost-Effective and Extensible STaaS Architecture Leveraging SGX [European Conference on Software Architecture(ECSA 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-39236-7_23)
+組織は機密文書の保存と処理を行うStorage-as-a-Service (STaaS)にSGXを使う提案。
+
+*[FlowAttester: Towards a Runtime Flow Attestation Framework in Programmable NeoCloud Networks [Software Engineering of Emerging Technologies (SEET26)]](https://link.springer.com/chapter/10.1007/978-3-032-39763-8_12)
+Software-Defined Networking (SDN)のデータプレーンでフロールールが正しく適用されているかどうかを検証するメカニズムがない。
+TEE内で監視するFlowAttesterの提案。
+
+*[TRACE: Trust, Runtime Attestation, and Compliance Evidence [Technical report 2026]](https://agentrust-io.com/research/trace/v1/paper.pdf)
+AIエージェントの実行時に関する主張（ワークロードの識別情報、モデル、ポリシー、データクラス、ツールの実行記録、ビルドの来歴、評価結果など）を記録する形式を提案。
+話題のOPAQUE Systemsのテクニカルレポート。
+github 
+https://github.com/agentrust-io/trace-spec
+
+*[MIGraine: Practical Side-channel Attacks on NVIDIA Multi-Instance GPUs via Page Fault Contention [Microarchitecture Security Conference (uASC27)]](https://download.vusec.net/papers/migraine_uasc27.pdf)
+マルチテナントでGPU利用するためにNVIDIA GPUを分割する MultiInstance GPU (MIG) に対するサイドチャネル攻撃。本来なら隔離が重要なのが満たされていない。
+これは今後のConfidential ComputingでGPUを分割する場合に大きな課題になる。
+
+*[Protecting CPU AI On Edge TEEs: WebAssembly's Promise and Practical Challenges [arXiv26]](https://arxiv.org/pdf/2610.12050)
+WebAssemblyにコンパイルされたAIモデルをArm TrustZone上のOP-TEE環境において、WebAssembly Micro Runtime（WAMR）を用いて、修正を加えることなく実行可能にするソリューションを提案。
+
+*[Enabling Extended SGX Enclaves inside Confidential Virtual Machines [arXiv26]](https://arxiv.org/pdf/2610.12695)
+Intel SGXをVM型のTEEで実行させるTEEV​​isorの提案。使われているのがAMD SEV-SNPってのが面白い。
+NestedSGXやAMD SEV-SNPのVIMLを使っている。
+TU DresdenのChristof Fetzer先生。
+
 ### 2026/10/10
 *[Extending eBPF observability to Non-standard execution environments [arXiv26]](https://arxiv.org/abs/2609.39530)
 TEEやLibOSなどの非標準実行環境（NEE: Non-standard execution environments）はLinuxから観測できない。
