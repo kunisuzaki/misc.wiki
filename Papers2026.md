@@ -4,6 +4,37 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/10/24
+*[Extending Layered Attestation into ARM Application Run-Times [arXiv26]](https://arxiv.org/pdf/2610.17614)
+ARM Permission Overlay Extensions (POE) を使用して、プロセス内の仮想メモリ空間にRoot of Trustを作るARA (Application Runtime Anchor)の提案。
+”provide an open-source ARA prototype”がない。欲しい。
+
+*[Resource-constrained Remote Attestation of Smart Meters Using Merkle Trees in a Trusted Execution Environment [arXiv26]](https://arxiv.org/pdf/2610.16373)
+リソースが限られたスマートメーターに向けて、Arm Cortex-A TrustZone用OSのOP-TEEのRemote AttestationにMerkle Treeを組み合わせた手法の提案。
+
+*[Tasla: TPM-Backed Delegated Authentication for SIM-less IoT Devices in Private 5G Networks [IEEE Communications and Network Security (CNS26)]](https://ieeexplore.ieee.org/abstract/document/11720891)
+Local 5GではEAP-TLS認証によりSIMレスの産業用IoTデバイスが増えている。
+TPMが無いIoTでも使えるようにするため、TPM搭載プロキシに委任ってところがよくわからない。
+
+*[Flashpoint: Privileged-Software Isolation on RISC-V for Dynamic Root of Trust [ASPLOS27]](https://infoscience.epfl.ch/entities/publication/8a0c684b-87ae-4567-b3ce-df16cd89961f)
+RISC-V 上でMモードソフトウェアを隔離するFlashpoint。
+ソースコードではQEMU with swtpmで実行できるらしい。
+https://github.com/epfl-dcsl/flashpoint/
+
+*[ExclaveFL: Verifiable Claims for Federated Learning using Exclaves [SOCC 2026]](https://lsds.doc.ic.ac.uk/sites/default/files/socc26.pdf)
+Federated Learningでは学習計算を保護するためにTrusted Execution Environment: TEEが利用されてきたが再度チャネルなどの脆弱性がある。
+ExclaveFLはきめ細かなRuntime Attestationを用いることで、モデルに関する検証が可能。AMD SEV-SNPで検証。
+github URLがあるがアクセスできない。
+https://github.com/microsoft/exclave-fl
+
+*[Devil-in-FPGA: Coherent Trojans in Reconfigurable Heterogeneous Systems [ACSAC26]](https://cpslab.bu.edu/media/pdf/devil-in-fpga-acsac-2026.pdf)
+キャッシュ・コヒーレンスをサポートする市販のFPGAプラットフォーム上で、コヒーレンスに関与するトロイの木馬を定義・実装・実証
+
+*[ESAU: Expeditious Swarm Remote Attestation for Pub-Sub IoT Networks with Untrusted Cloud-based Proxy Verifier [arXiv26]](https://arxiv.org/pdf/2610.20047)
+TPMベースのSwarm Attestation?
+面白そうなのだが。
+
+
 ### 2026/10/17
 *[SAFES: A Cost-Effective and Extensible STaaS Architecture Leveraging SGX [European Conference on Software Architecture(ECSA 2026)]](https://link.springer.com/chapter/10.1007/978-3-032-39236-7_23)
 組織は機密文書の保存と処理を行うStorage-as-a-Service (STaaS)にSGXを使う提案。
