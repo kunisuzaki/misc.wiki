@@ -4,6 +4,29 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/10/31
+*[Confidential Computing Pipelines for Kubernetes Observability Data: An Attested Architecture for Logs, Metrics, Traces, and Audit Events [International Journal of Modern Computer Science and IT Innovations (IJMCSIT26)]](https://aimjournals.net/index.php/tpij/article/view/258/259)
+Kubernetesのオブザーバビリティパイプラインは各種のログを管理するが、そこに機密情報、プライバシーが含まれるため、TEEで対応するConfObs-TEEの提案。
+応用として面白いが、実装がしてない？
+
+*[LOCI: Enabling Shared Memory for Confidential Computing on AMD SEV-SNP [ACSAC26]](https://www.shwetashinde.org/publications/loci_acsac26.pdf)
+AMD SEV-SNPのConfidential VM間共有メモリの可能にするLOCI。VMPL(virtual machine privilege level)を活用する。
+ちなみにArm CCAではファームウェアの拡張によって共有メモリを実現する研究は提案されている。ACAI [USENIX Sec24], PORTAL[IEEE S&P 25]
+
+*[Evidence That Verifies Itself: Forensic Re-Verification of Confidential-Computing Attestation Across Four TEE Families [ResearchGate 26]](https://www.researchgate.net/profile/Serhii-Nikolaichuk/publication/416601953_Evidence_That_Verifies_Itself_Forensic_Re-Verification_of_Confidential-Computing_Attestation_Across_Four_TEE_Families_Serhii_Nikolaichuk/links/6ada2ea321cbf015d2a070ed/Evidence-That-Verifies-Itself-Forensic-Re-Verification-of-Confidential-Computing-Attestation-Across-Four-TEE-Families-Serhii-Nikolaichuk.pdf)
+AMD SEV-SNP, Intel SGX, Azure cGPU(H100),  AWS Nitroの４つタイプのAttstationの検証。「取得時点で真正であったか」、「どのマシンおよびインスタンスのものか」、「誰が、何を、何と照合して確認したか」、「ベンダーなしで再現可能か」、そして「意図的に確認対象から外されたものは何か」を調査。
+8ページと短いが面白い。
+
+*[Public Key Authenticated Encryption with Keyword Search Using Secure Hardware [Information and Communications Security 2026]](https://link.springer.com/chapter/10.1007/978-981-92-6840-5_5)
+公開鍵認証型暗号化とキーワード検索（PAEKS）ではキーワードに関する情報が漏洩しないようにする必要がある。このため、Intel SGXを使ってサーバーから検索結果を隠蔽するPAEKS方式を実現。筑波大面先生の論文。
+
+*[IRMA: Reducing I/O Tax in Confidential Computing with RDMA [ACSAC26]](https://www.shwetashinde.org/publications/irma_acsac26.pdf)
+Intel TDXとAMD SEV-SNPでRDMAを実現するIRMA。
+ETH Shweta Shinde先生。
+github ソース
+https://github.com/IRMA-CC
+
+
 ### 2026/10/24
 *[Extending Layered Attestation into ARM Application Run-Times [arXiv26]](https://arxiv.org/pdf/2610.17614)
 ARM Permission Overlay Extensions (POE) を使用して、プロセス内の仮想メモリ空間にRoot of Trustを作るARA (Application Runtime Anchor)の提案。
