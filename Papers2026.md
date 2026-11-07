@@ -4,6 +4,50 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/11/07
+*[Janus: Practical Load Balancing for Confidential Cloud Services [ACM SIGOPS ATC26]](https://www.ruichuan.org/papers/janus-atc26.pdf)
+コンフィデンシャルクラウドサービスにおいて、負荷分散（ロードバランシング）構成にリモートアッテステーション（Remote Attestation）とTLSの結合メカニズムを適用する際の課題を解決する。
+短命なRFC-9345委任証明書（DC）を発行することで、CAによる証明書発行のボトルネックを回避。
+プロキシモードとリダイレクトモードの両方の負荷分散方式をサポートしており、標準的なTLSおよびPKIのエコシステムとの互換性を完全に維持。
+github ソース
+https://github.com/Nokia-Bell-Labs/load-balancing-for-confidential-cloud-services
+
+*[PDCE: Policy-Driven Delivery and Controlled Execution of Confidential Data Services for Digital Asset Circulation [IEEE Trans Services Computing 26]](https://ieeexplore.ieee.org/abstract/document/11755413)
+デジタル資産の流通における機密データサービスのためのポリシー駆動型フレームワークであるPDCEを提案。
+オンチェーン合意をオフチェーン配信および信頼できる実行に継続的にリンクするポリシー依存のライフサイクルを確立
+
+*[Enclave-Anchored Hybrid Quantum-Safe Key Exchange for Untrusted Platforms [ACM Conference on Post-Quantum and Quantum-based Security (PQQS26)]](https://dl.acm.org/doi/abs/10.1145/3839338.3857251)
+MuckleTEEはセキュリティ上重要な状態のみを信頼できる実行環境(TEE)に限定し、その他の処理とネットワークを信頼できないドメインに委任する。
+ホストが完全に侵害された場合でもハイブリッド鍵交換のセキュリティを強化。
+
+*[Toward Trustworthy Simulation-Based Security Evaluation: A TPM-PUF Root of Trust for RISC-V in gem5 [TrustAICyberSec26]](https://dl.acm.org/doi/abs/10.1145/3847160.3848079)
+CCS併設ワークショップTrustAICyberSecの論文。
+RISC-V 上の TPM-PUF ルートオブトラスト。
+
+*[STAR: Scalable TEE-based Anonymous Rate-limiter [arXiv26]](https://arxiv.org/pdf/2610.38602)
+NICTの赤間さんの論文。
+TLS/HTTPフラッド攻撃などにはレート制限が不可欠だが、ユーザを特定するとプライバシーが損なわれる。
+既存方式にはスケーラビリティの課題やサービス提供者と認証機関が結託しないことを前提としている。サーバー側の「信頼実行環境（TEE）」を活用することで、こうした制約を克服する「STAR」を提案。
+github ソースコード
+https://github.com/nict-sflab/star
+
+*[Confidential Federated Learning for Vehicular Perception: An Intel TDX Cost and Placement Study [IEEE Open Journal of Vehicular Technology 26]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11763474)
+車両向け連合学習におけるIntel TDXについて、その配置を考慮した特性評価。
+車でサーバ用CPUであるIntel TDXを使うにびっくり。
+
+*[CVM-Store: A Secure Storage System for Confidential Virtual Machines [NDSS27]](https://arxiv.org/pdf/2610.34560)
+Confidential VMではData in useは守れるが、Data in Storeは守れていない。
+高スループットなユーザー空間I/OエンジンとCIF（機密性、完全性、鮮度）に基づくデータ保護を統合設計したストレージシステム「CVM-STORE」を提案
+筆者に味曽野さんがいる。
+github 
+https://github.com/TUM-DSE/CVM-Store-NDSS27
+
+*[Devlore: Device Interrupt Protection for Confidential VMs [RAID 26]](https://www.shwetashinde.com/publications/devlore_raid26.pdf)
+悪意のある割り込みを注入することでコンフィデンシャルVMの機密性や完全性を侵害できる。
+割り込み操作攻撃からコンフィデンシャルVMを保護するデバイス割り込み分離メカニズム「Devlore」を提案。Devloreは割り込み管理をハイパーバイザに委譲しつつ、信頼されたソフトウェア層でその正当性を検証するという「委譲と検証（delegate-but-check）」戦略を採用。
+Arm Confidential Computing Architecture (CCA) 上に実装し、Arm FVP（Fixed Virtual Platform）を用いて評価。
+ETHのShweta Shinde先生。
+
 ### 2026/10/31
 *[Confidential Computing Pipelines for Kubernetes Observability Data: An Attested Architecture for Logs, Metrics, Traces, and Audit Events [International Journal of Modern Computer Science and IT Innovations (IJMCSIT26)]](https://aimjournals.net/index.php/tpij/article/view/258/259)
 Kubernetesのオブザーバビリティパイプラインは各種のログを管理するが、そこに機密情報、プライバシーが含まれるため、TEEで対応するConfObs-TEEの提案。
