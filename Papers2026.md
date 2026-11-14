@@ -4,6 +4,21 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2026/11/07
+*[PIMROP: A Feasibility Study of Return-Oriented Programming on Commercial Processing-in-Memory Architectures [arXiv26]](https://arxiv.org/abs/2611.06036)
+商用のPIM (Processing-in-Memory)に対するReturn-Oriented Programming攻撃の論文。
+ターゲットはUPMEM DPU（Data Processing Unit）でそのSDKはもうないのでCMUで公開している。　https://github.com/CMU-SAFARI/UPMEM
+githubはまだ公開されていない。
+
+*[Enforcing Accountable Disclosure in Confidential AI [arXiv26]](https://arxiv.org/pdf/2611.05971)
+Intel TDX or SEV-SNPで実行されるconfidentail AI でのデータの非開示、開示の仕組み提案。
+原則としてCVM内に閉じ込める（Confine）が、必要な場合には『事前宣言（Declare）』を行うことで外部へデータを出すことができる。
+Microsoft CCF（Confidential Consortium Framework）を台帳として使っている。
+https://github.com/microsoft/ccf
+ACompanyさんの論文。
+
+
 ### 2026/11/07
 *[Janus: Practical Load Balancing for Confidential Cloud Services [ACM SIGOPS ATC26]](https://www.ruichuan.org/papers/janus-atc26.pdf)
 コンフィデンシャルクラウドサービスにおいて、負荷分散（ロードバランシング）構成にリモートアッテステーション（Remote Attestation）とTLSの結合メカニズムを適用する際の課題を解決する。
