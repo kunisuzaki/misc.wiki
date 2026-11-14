@@ -6,7 +6,7 @@
 
 
 ### 2026/11/07
-*[CARVE: Container-Aware Runtime Verification Evidence for Confidential VM Attestation [CloudCom26](https://www.comsys.rwth-aachen.de/publication/2026/2026_jeon_container-aware-runtime-verification-evidence/2026_jeon_container-aware-runtime-verification-evidence.pdf)
+*[CARVE: Container-Aware Runtime Verification Evidence for Confidential VM Attestation [CloudCom26]](https://www.comsys.rwth-aachen.de/publication/2026/2026_jeon_container-aware-runtime-verification-evidence/2026_jeon_container-aware-runtime-verification-evidence.pdf)
 CARVE (Container-Aware Runtime Verification Evidence) は、AMD SEV-SNP 方式の Confidential VM (CVM / 機密仮想マシン) において、起動時だけでなく実行時（ランタイム）まで信頼性を拡張するためのコンテナ固有の整合性検証メカニズム。
 vTPM を使わずに Linux カーネル（v6.16）の IMA 拡張と AMD SEV-SNP のアテストーション機能を直接連携させる。
 
