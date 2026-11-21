@@ -4,8 +4,30 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/11/21
+*[Oversharing: Exposing Double Fetch Vulnerabilities in Trusted Applications [NDSS27]](https://nebelwelt.net/files/27NDSS.pdf)
+Arm TrustZoneでノーマルワールドとTA (Trusted Application)が共有するメモリに対するTOCTTOU (Time-of-Check to Time-of-Use) 攻撃の脆弱性を自動検収するファザー「ScHMuzz」の提案。
+OP-TEEやApache TeaclaveのTAの脆弱性を見つけている。
 
-### 2026/11/07
+*[Bit to Boot: Automated Vulnerability Discovery and ExploitationAnalysis of Firmware [CCS26]](https://dl.acm.org/doi/abs/10.1145/3830454.3846921)
+EDK II DXE プロトコル インターフェイス用の初の自動ファザーであるFuzzUEr。
+
+*[Attest the Whole, Verify Incrementally: Whole-Program Integrity via Lazy Verification in Trusted Execution Environments [CCS26]](https://dl.acm.org/doi/abs/10.1145/3830454.3846804)
+TEEのCPUベースアテステーションではTEE起動時のみなので大規模なLLMなどには適さない。全体的な認証とブロックごとの検証を分離する遅延検証アーキテクチャを提案。
+Intel SGX と AMD SEV-SNP の両方で実装。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+### 2026/11/14
 *[CARVE: Container-Aware Runtime Verification Evidence for Confidential VM Attestation [CloudCom26]](https://www.comsys.rwth-aachen.de/publication/2026/2026_jeon_container-aware-runtime-verification-evidence/2026_jeon_container-aware-runtime-verification-evidence.pdf)
 CARVE (Container-Aware Runtime Verification Evidence) は、AMD SEV-SNP 方式の Confidential VM (CVM / 機密仮想マシン) において、起動時だけでなく実行時（ランタイム）まで信頼性を拡張するためのコンテナ固有の整合性検証メカニズム。
 vTPM を使わずに Linux カーネル（v6.16）の IMA 拡張と AMD SEV-SNP のアテストーション機能を直接連携させる。
