@@ -16,15 +16,53 @@ EDK II DXE プロトコル インターフェイス用の初の自動ファザ�
 TEEのCPUベースアテステーションではTEE起動時のみなので大規模なLLMなどには適さない。全体的な認証とブロックごとの検証を分離する遅延検証アーキテクチャを提案。
 Intel SGX と AMD SEV-SNP の両方で実装。
 
-*[
+*[DeepIvy: Toward Accelerator-Speed Secure Model Inference via CPU-Side TEEs [CCS26]](https://dl.acm.org/doi/abs/10.1145/3830454.3846808)
+深層ニューラルネットワーク(DNN)は知的財産(IP)保護が重要なのでTEEを使いたいが、信頼できないGPUなどのアクセラレータを使うと双方向通信による同期の遅延や、特徴量の秘匿に必要な複雑なマスキング処理のオーバーヘッドという課題がある。
+信頼できないアクセラレータ(GPU)に対して単方向プライベートアダプタ（UPA: Unidirectional Private Adapter）を採用し、一方向に限定することで解決するDeepIvyの提案。
+関連研究として TEESlice [IEEE S&P 2024, ACM TOSEM 2025]がある。差分プライバシーを含める研究としてはTEE-Certified DP [arXiv26]がある。
 
-*[
+*[Simple and Concretely Efficient Hierarchical Doubly ORAM [CCS26]](https://dl.acm.org/doi/abs/10.1145/3830454.3846710)
+TEEサイドチャネル脆弱性があるため、ORAM が求められてるが、メモリへのアクセス スループットを低下させる。
+オーバーヘッドを削減するために、順列 ORAM (Perm ORAM) と呼ばれる、シンプルで具体的に効率的な階層型 ORAM を提案。AMD SEVのConfidentail VMで評価。
+Line-Yahooの論文。
 
-*[
+*[An Efficient Unified Memory Security Model for CXL Memory-Expanded GPUs [ IEEE Trans. on Dependable and Secure Computing (TDSC26)]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11793191)
+GPUのメモリが足りないのでCompute Express Link (CXL)と組み合わせるが、そのセキュリティのオーバーヘッドが大きい。メモリごとに個別に定義するのではなく、メモリプール全体で統一的に管理する方法を提案。
+また、TEEの部分は多く触れられてないけど、これから来ると思う。
 
-*[
+*[ASM-Based Behavioral Attestation: Bridging Formal Specification and Runtime Conformance Checking of Security Properties [IEEE Formal Methods and Models for System Design (MEMOCODE26)]](https://ieeexplore.ieee.org/abstract/document/11774542)
+Runtime Attestationのために、アルゴリズムのクラス（逐次、並列、または並行）を特徴付け、対応する標準的なマシンモデルとして抽象状態機械 (ASM: Abstract State Machines)に分けて行う提案。
+Go言語による概念実証。
 
-*[
+*[RS-Infer: A Fast and Secure LLM Inference System for Mobile Devices with Recallable Resource Isolation [CCS26]](https://dl.acm.org/doi/pdf/10.1145/3828523.3857080)
+Arm TrustZoneを用いてLLMの推論を保護しようとすると「リソース分離の柔軟性の欠如」および「セキュアなリソース管理の非効率性」という2つの課題がある。
+「リコーラブル・リソース分離（Recallable Resource Isolation）」メカニズムを導入し、「リコーラブル・セキュア・メモリ（RS-Memory）」および「リコーラブル・セキュアNPU（RS-NPU）」を構築する。これらはセキュアワールドからのみアクセス可能だが、ノーマルワールドのOSによって効率的に割り当てや回収を行うことができる。この仕組みを基盤として、セキュアワールドでLLM推論を実行するための「RS-Infer」の提案。
+実装はOP-TEEを使っている
+
+*[Rethinking Virtual Machine Monitors for Better Security in Clouds [Middleware 26]](https://rusnikola.github.io/files/redwood-middleware26.pdf)
+ハードウェア支援による分離技術を用いてVMMおよび関連するアクセラレータコンポーネントをモジュール化・区画化することで、攻撃者の自由度を制限し、将来的な脅威に対する防御を強化する手法を提案。
+プロトタイプVMM「Redwood」。
+これ使ってみたい。
+
+*[Rethinking Virtual Machine Monitors for Better Security in Clouds [ACM SIGOPS ATC 26]](https://dl.acm.org/doi/pdf/10.1145/3828523.3857024)
+データがTEEに出入りする「共有チャネル」は制約や検証を行うことができない。
+TEE内のコードに対する信頼から機密性を切り離す
+拡張機能「Mica」を提案。
+Micaにより利用者はTEE間、あるいはTEEと信頼できないホストとの間におけるチャネル制約（パイプライン全体に及ぶ推移的な制約を含む）を明示的に定義、制限、および検証できるようになる。
+github ソースコード
+https://github.com/c3infer/c3infer/
+
+[FLASH: Fault-Led, Attested, Secure Hybrid-Key Checkpoint for Confidential GPU [CCS26]](https://dl.acm.org/doi/full/10.1145/3828523.3857076)
+GPU Confidential Computing 用のチェックポイント/リカバリ (C/R) システムであるFLASH。
+H100 で vLLM を実行すると、FLASH はチェックポイントの停止レイテンシを最新の GPU C/R システムと比較して最大 9.4 倍削減。
+ソースコード　https://zenodo.org/records/23199897
+
+[Flitter: Exploiting Voltage Glitches and Frequency Jitter to Create Cross-core Covert Channels on Modern CPUs [CCS26]](https://dl.acm.org/doi/pdf/10.1145/3828523.3857075)
+電力や周波数を悪用して機密情報を漏洩させる「ソフトウェアベースのアナログ攻撃」の一つであるFlitter。
+Intel SGX、AMD SEVで検証。
+
+[The Provenance–Privacy Paradox: Can Private Cloud Compute Prove That Apple Reference Images Are Not Used for Learning? [arXiv26]](https://arxiv.org/pdf/2611.21590)
+AppleのPCC (Private Cloud Compute)を調査し、「学習を行わないこと」および「情報を保持しないこと」を、それぞれ独立して検証可能な保証要件として定義すべきと主張。
 
 
 ### 2026/11/14
