@@ -5,6 +5,12 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/11/21
+
+*[AMD SEV-SNP: A Confidential Computing Primer [arXiv26]](https://arxiv.org/pdf/2608.04039)
+https://Confidential.AI 社のAMD SEV-SNP解説論文。46ページで詳しそう。
+github ページ
+https://github.com/confidential-dot-ai/
+
 *[Oversharing: Exposing Double Fetch Vulnerabilities in Trusted Applications [NDSS27]](https://nebelwelt.net/files/27NDSS.pdf)
 Arm TrustZoneでノーマルワールドとTA (Trusted Application)が共有するメモリに対するTOCTTOU (Time-of-Check to Time-of-Use) 攻撃の脆弱性を自動検収するファザー「ScHMuzz」の提案。
 OP-TEEやApache TeaclaveのTAの脆弱性を見つけている。
