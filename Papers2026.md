@@ -60,18 +60,6 @@ Performance Monitoring Unit (PMU)を使う所が面白い。
 GoogleのPixelでは、TPUはホスト側が侵害された場合であってもアクセスできないようにGoogle Tensor Security Core(GSC)がある。
 しかしkernel control interface (KCI) およびfault-log bufferの2つの正規のチャネルを利用することで、本来保証されるべき機密性を侵害できるフォールト・オラクル攻撃（fault-oracle attack）が可能。
 
-*[
-
-*[
-
-*[
-
-*[
-
-*[
-
-
-
 
 ### 2026/11/21
 
