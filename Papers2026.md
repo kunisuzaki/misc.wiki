@@ -4,6 +4,75 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/11/28
+
+*[DCRS: Isolated Dual-Core Redundant Security Processor [SOCC 2026]](https://ieeexplore.ieee.org/abstract/document/11773981)
+DCRS (Dual-Core Redundant Security) プロセッサ。
+メモリを一切共有しない物理的に分離されたデュアルコアRISC-VアーキテクチャベースのTEEの提案。ハードウェアベースの暗号処理の高速化と回路レベルでのフォールトインジェクション（故障注入）に対する耐性を備えており、TEE（Trusted Execution Environment）研究における重要な課題を解決。
+
+*[Towards Practical Oblivious Relational Analytics with Heterogeneous TEE [IEEE S&P 2027]](https://computer.org/csdl/proceedings-article/sp/2027/553600c288/2lvCVQn4LtK)
+まさに昨日のConfidential Computing勉強会の懇親会で盛り上がっていたCC + Oblivious RAM関連の話題。
+CC + Oblivious RAMにGPU TEEを活用する話。
+Oblivious Late Materialization（OLM）に基づいて構築された、CPUとGPUのヘテロジニアスなTEEデータベースであるVelODBを提案。VelODBはgithubにソースコードがあるが、
+[https://github.com/macromogic/velodb](https://t.co/cXbPMUOc4I)
+ハードウェア要件としてH100以上のGPU(500万以上)+
+Intel TDX or AMD SEV-SNPのConfidential VMとある。これが用意できる所は幾つあるのだろう？
+
+*[HoTEE: A Trusted Enclave Extension for Hopper GPU [IEEE S&P 2027]](https://www.computer.org/csdl/proceedings-article/sp/2027/553600a661/2lvCUFFMh3i)
+GPU-Confidential Computing はConfidential VMのセキュリティや機能の故障に耐えるように設計されておらず、GPUワークロードのセキュリティは、それを展開するCVMに完全に依存。
+CVMの故障や障害に対する必要な耐性を備え、GPU-CCを強化するシステムであるHoTEE。
+Intel TDXとNvidia Hopper GPUを搭載したサーバー上でHoTEEプロトタイプを実装。
+
+*[Skyfall: Microarchitectural Data Sampling on AMD [IEEE SP27]](https://www.shwetashinde.org/publications/skyfall_oakland27.pdf)
+ Transient Scheduler Attacks (TSA)により、悪意のあるハイパーバイザがSEV-SNPのConfidential VM（CVM）からレジスタの値や一部のメモリ内容を読み取れることを示したSkyfall。CVE-2026-40671。
+ゲストへの切り替えが途中で失敗した場合、復号済みのデータがL1データキャッシュに残り、読み出せるSpectre的な攻撃。
+
+*[A RISC-V Memory Encryption Framework for Confidential Computing [SOCC 26]](https://ieeexplore.ieee.org/abstract/document/11773954)
+機密コンピューティングではOS起動シーケンスが外部メモリから保護されていることが不可欠。
+2 段階の暗号化アプローチ。
+フェーズ 1 (ブート暗号化) では、外部メモリからの機密コンピューティングの認証済みセキュア ブートに AES-256 GCM を使用。
+フェーズ 2 (メモリ暗号化) では、実行時メモリの暗号化と復号化に CTR モードの PRINCE (PRINCE+CTR)を使用。
+github https://github.com/celuk/secure-soc
+
+*[SHIELDFS: Trustworthy Filesystems for Confidential Computing [IEEE SP27]](https://www.computer.org/csdl/proceedings-article/sp/2027/553600c875/2lvCWg0ErT2)
+Confidential Computingのための安全なファイルシステムの提案。
+SHIELDFS はTEE 内で維持され軽量の信頼できるレジストリに複製される簡潔な暗号化コミットメントを使用して、許可されたファイルシステムの状態を保持。
+github https://github.com/dgiantsidi/ShieldFS
+
+*[Daedalus: Symbolic Execution for Arm TrustZone Trusted Applications [IEEE SP27]](https://www.computer.org/csdl/proceedings-article/sp/2027/553600b224/2lvCV40shoc)
+TrustZone TAにおけるこれまで知られていなかったソフトウェアの脆弱性とそのトリガー条件を検出するためにシンボリック実行を適用するDaedalus。
+Daedalusは安全なTrustZoneメモリと安全でないTrustZoneメモリのモデリング、ステートフルな動作、TAの再入可能性など、TA固有の分析課題に対処。
+github https://github.com/ma-schulze/daedalus_release
+
+*[SwiftGuard: Efficient TEE-Shielded On-Device LLM Inference via Self-Deobfuscation [IEEE SP27]](https://www.computer.org/csdl/proceedings-article/sp/2027/553600b037/2lvCUVB19rG)
+大規模言語モデル (LLM) をTEEで実現するとTEE側とREE側のセキュリティと効率のバランスを取るのに苦労する。
+既存の手法のセキュリティ脆弱性を特定してTEE側で処理するSwiftGuard を提案。
+
+*[TEASan: Sanitizing Transient Execution Without Simulation  [IEEE SP27]](https://www.computer.org/csdl/proceedings-article/sp/2027/553600c554/2lvCW16ZID6)
+投機的な境界外アクセスと解放後使用読み取りを検出する一時的実行アドレスサニタイザーである TEASan。
+Performance Monitoring Unit (PMU)を使う所が面白い。
+
+*[Decoupled-DSM: A Scalable Secure Trusted Execution Environment for Multi-Host CXL Disaggregated Shared Memory [MICRO26]](https://yux20000304.github.io/uploads/MICRO_Decoupled_DSM_Camera_ready_.pdf)
+複数のホストがCXL（Compute Express Link）経由で共有する大規模メモリ(Disaggregated Shared Memory: DSM)において、スケーラブルかつ安全な高信頼実行環境（TEE）を実現する提案。
+デバイス側のメモリ管理とホスト側のアクセス制御を分離（デカップリング）するアーキテクチャを提案。AMD SEV-SNP使って実装。
+
+*[From Fault to Oracle: Breaking Google Pixel TPU Hardware Memory Isolation via Trusted Deserialization Faults [CCS26]](https://mainarke.github.io/assets/papers/ccs26_minghao.pdf)
+GoogleのPixelでは、TPUはホスト側が侵害された場合であってもアクセスできないようにGoogle Tensor Security Core(GSC)がある。
+しかしkernel control interface (KCI) およびfault-log bufferの2つの正規のチャネルを利用することで、本来保証されるべき機密性を侵害できるフォールト・オラクル攻撃（fault-oracle attack）が可能。
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
+
 ### 2026/11/21
 
 *[AMD SEV-SNP: A Confidential Computing Primer [arXiv26]](https://arxiv.org/pdf/2608.04039)
