@@ -5,7 +5,38 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 ### 2026/11/28
+*[Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection [arXiv26]
+https://arxiv.org/abs/2611.33262
+エッジデバイスでAIモデルを実行したいが、Arm TrustZoneはメモリサイズ制約がありフルモデルは難しい。Graph-Aware Model Partitioningにより、Open Neural Network Exchange (ONNX)を分割する提案。
+Open Neural Network Exchange (ONNX)を良くわかっていないが、面白そう。
+https://github.com/onnx/onnx
 
+*[ARMORY: Towards Secure Realms on Pre-CCA Platforms [IEEE Trans. on Information Forensics and Security (TIFS26)]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11814278)
+Armv9ハードウェア拡張（RME）を搭載していない既存のArmプラットフォーム（Pre-CCA環境）上で、Arm CCAの「Realm（レルム）」と同等の機密コンピューティング環境を実現するためのセキュリティアーキテクチャ・フレームワークに関する研究。
+既存のハードウェア機能を活用して後方互換的に再現。
+類似研究。
+virtCCA [arXiv26] https://arxiv.org/html/2306.11011v3
+OpenCCA [SysTex26] https://opencca.github.io/
+
+*[Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs [arXiv26]](https://arxiv.org/pdf/2611.36952)
+TEEとゼロ知識証明を通じて、ITウォレットの認証情報とサービスをSSI準拠環境で使用できるようにするアーキテクチャの提案。
+自己主権型アイデンティティ(Self-Sovereign Identity (SSI))とeIDAS 2.0の関係のアブストラクトが面白い。
+
+*[Attesting Build Execution under Non-Determinism across On-Premise and Cloud Confidential VMs [IEICE Trans. Information and Systems, 2026]](https://www.jstage.jst.go.jp/article/transinf/advpub/0/advpub_2026ICP0004/_pdf)
+Confidential Computing環境で信頼できるビルドしたことを証明する提案。
+ReproducibleBuildやTPMベースのRemote Attestationを活用して「信頼できるビルド手順」を証明する。
+
+*[AdaTEE: Adaptive Placement for TEE-Assisted Secure LLM Inference in the Cloud [IEEE Trans Services Computing 26]](https://ieeexplore.ieee.org/abstract/document/11821004)
+LLMにTEEを活用するのは増えているが、難読化戦略が主であり、不要な信頼できる計算と境界を越えた相互作用のオーバーヘッドが発生する。
+モデルの盗難や特徴の反転のリスクに最も関連性の高いコンポーネントと中間特徴を選択する適応型配置フレームワークである AdaTEE。
+
+*[WORLDCLAVE: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads [arXiv26]](https://arxiv.org/pdf/2612.00754)
+RISC-V WorldGuard上に構築されたTEEであり、ロボットの処理(ROS 2)とそのデータを同一の保護域(Enclave)に組み込む仕組み。
+QEMUでWorldGuard 0.4 が使えるのを知ったのが収穫。
+https://patchew.org/QEMU/20250415081231.21186-1-jim.shu@sifive.com/
+
+
+### 2026/11/28
 *[DCRS: Isolated Dual-Core Redundant Security Processor [SOCC 2026]](https://ieeexplore.ieee.org/abstract/document/11773981)
 DCRS (Dual-Core Redundant Security) プロセッサ。
 メモリを一切共有しない物理的に分離されたデュアルコアRISC-VアーキテクチャベースのTEEの提案。ハードウェアベースの暗号処理の高速化と回路レベルでのフォールトインジェクション（故障注入）に対する耐性を備えており、TEE（Trusted Execution Environment）研究における重要な課題を解決。
