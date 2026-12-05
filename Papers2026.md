@@ -4,7 +4,7 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
-### 2026/11/28
+### 2026/12/05
 *[Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection [arXiv26]](https://arxiv.org/abs/2611.33262)
 エッジデバイスでAIモデルを実行したいが、Arm TrustZoneはメモリサイズ制約がありフルモデルは難しい。Graph-Aware Model Partitioningにより、Open Neural Network Exchange (ONNX)を分割する提案。
 Open Neural Network Exchange (ONNX)を良くわかっていないが、面白そう。
