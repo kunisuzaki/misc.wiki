@@ -4,6 +4,42 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+### 2026/12/12
+*[Address Translation Service for Confidential Computing [ACSAC26]](https://www.shwetashinde.org/publications/moat_acsac26.pdf)
+PCIeの標準仕様のATS: Address Translation Serviceを介してデバイス側のTLBを有効にすると性能が出るが、メモリ分離の保証が損なわれるため、Confidential ComputingのTrusted IO (Intel TDX-Connect、AMD SEV-TIO、Arm RME-DA)ではATSが無効にされることが多い。
+IOMMU変換とデバイス側のATSアクセスとの間の新しい等価モデルを使用して、信頼できるI/Oに対するATSのセキュリティ要件をモデル化する。
+アクセス権限を暗号的に検証する機構（本論文のMOAT堀）をQMEUで評価。
+
+*[IRMA: Reducing I/O Tax in Confidential Computing with RDMA [ACSAC26]](https://www.shwetashinde.org/publications/irma_acsac26.pdf)
+RDMA対応ネットワークインターフェイスカード(RNIC)がVMメモリに直接アクセスすることで高速なメモリ転送ができるが、Confidential VMではセキュリティ的に使えない。
+厳密なメモリ分離を強制しながらRDMA通信のセマンティクスを維持するIRMAを提案。
+IRMAでは２つのViewで対応する。
+CVM View: 保護されたCVMメモリ内に存在し、アプリケーションが直接操作。
+RNIC View: 非保護の共有メモリ上に割り当てられ、RNICがアクセス。
+IRMA Managerが相互アテステーション付きTLS（Attested TLS）で通信を行う。AMD SEV-SNP および Intel TDX で動作検証
+
+*[LOCI: Enabling Shared Memory for Confidential Computing on AMD SEV-SNP [ACSAC26]](https://www.shwetashinde.org/publications/loci_acsac26.pdf)
+AMD SEV-SNPのVMPL(Virtual Machine Privielge Level)を使ってVM間の共有メモリを作る。
+VMPLのパーミッション階層における一方向の権限移行を活用し、ハードウェアの変更なしに単一のconfidential VM内で複数のSubVMを稼働させる。相互に不信な複数のSubVM間での強固な分離を維持しつつ、安全かつ効率的な機密共有メモリ領域の構築が可能となる。さらに、LOCIはAMD SEV-TIOとの統合により、ハードウェアアクセラレータをSubVMにネイティブに紐付けることも実現。
+
+*[SecMig: Efficient a nd S ecure M igration for SEV-SNP Confidential V Ms v ia VMPL-based SVSM [ACSAC26]](https://www.openconf.org/acsac2026/modules/request.php?module=oc_program&action=summary.php&id=452)
+AMD SEV-SNPのConfidential VMで効率的かつ安全なマイグレーションおよびスナップショット生成を実現するフレームワークSecMigの提案。
+VMPL(Virtual Machine Privielge Level)やSVSM (Secure VM Service Module)を活用して厳格なハードウェア コプロセッサ(ASP)をバイパスしながら、VMPL0をTCBとして、ゲスト OS をTCBから除外する。
+SecMigは「VMPL 0でゲストvCPUを活用することでASPの性能限界を打破する」と同時に「VMPLの強固なハードウェア境界によってゲストOSをTCBから除外する」という2つの要件をスマートに両立
+
+*[VECODI: Verifiable and Confidential DNN Inference on Low-End Edge Devices [ACSAC26]](https://www.openconf.org/acsac2026/modules/request.php?module=oc_program&action=summary.php&id=257)
+Arm Cortex-M TrustZoneのエッジデバイスにおいてディープラーニング（DNN）推論を安全かつ検証可能に実行するためのセキュリティフレームワーク VECODI。
+NUCLEO-L552ZE-Q開発ボード（ARM Cortex-M33）では
+SRAM（合計 256 KB）のうち、セキュアワールド（S RAM）: 64 KBでノーマルワールド（NS RAM）: 192 KBが割り当てられる。
+64 KBという厳しいS RAM制限を回避しつつ、192 KBのNS RAM領域を安全に活用してDNN推論を実行するためにSecure Worldのコード規模（TCB）を従来の約34,865行から1,523行へ95.64%削減するSecure Worldのコード規模（TCB）を従来の約34,865行から1,523行へ95.64%削減する。
+arXiv Paper https://arxiv.org/abs/2606.07470
+NUCLEO-L552ZE-Qに実装するためのソースコード
+https://github.com/kiri-style/VeCoDI/
+
+*[
+
+
+
 ### 2026/12/05
 *[Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection [arXiv26]](https://arxiv.org/abs/2611.33262)
 エッジデバイスでAIモデルを実行したいが、Arm TrustZoneはメモリサイズ制約がありフルモデルは難しい。Graph-Aware Model Partitioningにより、Open Neural Network Exchange (ONNX)を分割する提案。
