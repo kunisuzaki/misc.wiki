@@ -36,9 +36,28 @@ arXiv Paper https://arxiv.org/abs/2606.07470
 NUCLEO-L552ZE-Qに実装するためのソースコード
 https://github.com/kiri-style/VeCoDI/
 
-*[
+*[Ditto: Distributed Identity and Attestation for WebAssembly Workloads [ACM Workshop on WebAssembly, Cloud and Edge: Shaping the Future of Computing (WACE26)][(https://dl.acm.org/doi/10.1145/3861044.3862581)
+Attestationを単なるハッシュではなく、静的リンク、動的リンクに分け、且つそのコンポーネントによって一意にIDとするらしい。
+面白いが、計測(Measurement)をどうするかを知りたい。
 
+*[TEEObserver: A remote attestation scheme for ARM secure world based on secure virtualization [Computers & Security 2026]](https://www.sciencedirect.com/science/article/abs/pii/S0167404826004372)
+ARMv8.4-Aで導入されたSecure EL2（S-EL2）のハードウェア支援機能を使ったハイパーバイザーが入れられるセキュアワールドでのリモートアテステーションの論文。
+Hafniumベースらしい。
+Arm Total Compute Fixed Virtual Platform (FVP)のシミュレータで実装されているでAttestation KeyはeFUSEを想定している。
 
+*[ComTEE: Composite Trusted Execution Environments over FPGA Clusters [Electronic Information Engineering and Computer Science (EIECS26)]](https://ieeexplore.ieee.org/abstract/document/11805614)
+FPGAクラスタ上に動的に形成される複合トラステッド実行環境であるComTEE (composite trusted execution environment)。
+ベースとしているXilinx UltraScale+ MPSoCsなのでTrustZoneべーすかな。
+
+*[ConfPG Confidential Process Groups: Zero-Effort Configuration for Process-Based TEEs [Middleware26]](https://dl.acm.org/doi/abs/10.1145/3801927.3858640)
+プロセスグループを丸ごとSGXで実行する提案らしい。
+構成メカニズムが SCONE-LibOS execveやSCONE fork-execve などの比較している。
+
+*[Retrofitting CHERI Pure-Capability Hardware Security to Legacy x86-64 Binaries [arXiv26]](https://arxiv.org/pdf/2612.06491)
+レガシーバイナリにセキュリティを後付けするシステムXstacyの提案。
+x86-64 ELFバイナリをCHERI-RISC-VおよびArm Morelloにクロスコンパイルする。
+ELFバイナルをLLVMの中間コードLLVM IRに変換するらしい。ツールはMcsemaを使う？
+https://github.com/lifting-bits/mcsema
 
 ### 2026/12/05
 *[Onnx2TEE: Automated Graph-Aware Model Partitioning for TEE-based Edge AI Protection [arXiv26]](https://arxiv.org/abs/2611.33262)
