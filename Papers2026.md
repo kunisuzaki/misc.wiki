@@ -83,7 +83,7 @@ arXiv Paper https://arxiv.org/abs/2606.07470
 NUCLEO-L552ZE-Qに実装するためのソースコード
 https://github.com/kiri-style/VeCoDI/
 
-*[Ditto: Distributed Identity and Attestation for WebAssembly Workloads [ACM Workshop on WebAssembly, Cloud and Edge: Shaping the Future of Computing (WACE26)](https://dl.acm.org/doi/10.1145/3861044.3862581)
+*[Ditto: Distributed Identity and Attestation for WebAssembly Workloads [ACM Workshop on WebAssembly, Cloud and Edge: Shaping the Future of Computing (WACE26)]](https://dl.acm.org/doi/10.1145/3861044.3862581)
 Attestationを単なるハッシュではなく、静的リンク、動的リンクに分け、且つそのコンポーネントによって一意にIDとするらしい。
 面白いが、計測(Measurement)をどうするかを知りたい。
 
