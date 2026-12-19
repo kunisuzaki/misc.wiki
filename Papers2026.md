@@ -4,6 +4,39 @@
 
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
+
+### 2026/12/12
+*[Breaking Google Wallet For Fun and Profit [arXiv26]](https://arxiv.org/pdf/2612.12742)
+Google Walletのセキュリティアーキテクチャを分析。
+ウォレットの機密データを保護するデバイス暗号化キー（DEK）のライフサイクル全体にわたる保護を調査し、DEKの復元につながるいくつかの脆弱性を特定。
+TEEであるArm TrustZoneの言及はあるが、Secure Element (SE)の記述がないのが気になる。
+
+*[Nested Virtualization for Arm CCA [arXiv26]](https://arxiv.org/pdf/2612.14153)
+既存のArm 仮想化とCCAによる仮想化は、異なるハードウェアプリミティブに依存しているため、互換性がない。
+互換性のギャップを埋めるCCAnestを提案する。
+Arm の従来の VE ベースのハイパーバイザを新しい CCA ハードウェア上で直接実行できる。
+AttestationはDiscussionで。
+これは面白い。
+
+*[Proof of Geography: Attested Latency Bounds for Datacenter Location and Workload Verification [2026]](https://www.proofofgeography.com/paper.pdf)
+ネットワーク遅延（レイテンシ）計測とTEE（Trusted Execution Environment）等によるハードウェアベースのリモートアテステーションを組み合わせ、データセンターの物理的所在地およびワークロードの実行場所を暗号学的に検証する地理的証明（Proof of Geography）。
+ソースコードはまだない。
+https://github.com/jperla/proof-of-geography
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+*[
+
+
+
 ### 2026/12/12
 *[Address Translation Service for Confidential Computing [ACSAC26]](https://www.shwetashinde.org/publications/moat_acsac26.pdf)
 PCIeの標準仕様のATS: Address Translation Serviceを介してデバイス側のTLBを有効にすると性能が出るが、メモリ分離の保証が損なわれるため、Confidential ComputingのTrusted IO (Intel TDX-Connect、AMD SEV-TIO、Arm RME-DA)ではATSが無効にされることが多い。
