@@ -23,18 +23,32 @@ AttestationはDiscussionで。
 ソースコードはまだない。
 https://github.com/jperla/proof-of-geography
 
-*[
+*[Inter-TEE Communication Encryption: How Does Environment Change the Impact? [Middleware Poster26]](https://dl.acm.org/doi/pdf/10.1145/3801925.3862755)
+Intel SGX(1st Gen, Scalable), TDXの比較。
+暗号アルゴリズムの違い(CTR AES-XTS)、
+完全性検証アルゴリズムの違い(Merkle tree,  per-block hash)、
+Device ownershipがあるか(TDXはある)、
+Bounce bufferに必要性(TDXは不要)
 
-*[
+*[Battlefield 5G: Dual-PKI and TPM-Based UE Attestation for Tactical 5G Standalone Networks [IEEE Military Communications Conference (MILCOM26)]](https://ieeexplore.ieee.org/abstract/document/11820101)
+arXiv論文 
+https://arxiv.org/pdf/2608.11293 
+5G 認証ではUSIMの加入者資格情報を認証するが、資格情報を保持する物理デバイスや起動状態を検証しない。
+標準登録が受け入れられる前に、デュアル X.509 デバイス証明書チェックと Trusted Platform Module (TPM) ベースのブート証明を組み合わせた事前認証フレームワークである Battlefield 5G の提案。
+対象は商用スマートフォンではなく、軍用ネットワーク向けの特殊端末（UE）
 
-*[
+*[Hardware Attestation Based Secure Boot and Runtime IntegrityVerification for Connected Vehicle ECUs [JoWUA2026]](https://jowua.com/wp-content/uploads/2026/12/2026.I4.255.pdf)
+車のセキュリティを担保するハードウェアベースのSABRE（Secure Attestation-Based Boot and Runtime Enforcement）
+SABREは、物理的に複製不可能な機能（PUF）、デバイス認証、暗号化ハッシュチェーンによるセキュアブート、および車両セキュリティゲートウェイ（VSG）による継続的なRuntime Attestationを組み合わせる。
 
-*[
+*[Confidential Computing for AI Transparency [Oxford 2026]](https://aigi.ox.ac.uk/wp-content/uploads/2026/12/Confidential-Computing-for-AI-Transparency.pdf)
+AIの透明性を保つためのConfidential Computingを活用するオックスフォード大学から出された論文。
+これは読んどいたほうがよいかな。60ページ。
 
-*[
-
-*[
-
+*[AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs [arXiv26]](https://arxiv.org/pdf/2612.20456)
+Mixture-of-Experts LLMを実現するのに知財が重要。
+ウォーターマーク（電子透かし）検証を通じてベンダーの知的財産を保護する認証フレームワークAttestMoEの提案。
+AttestMoE はIntel SGX Gramine で実装。
 
 
 ### 2026/12/12
