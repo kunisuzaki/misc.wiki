@@ -5,7 +5,7 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 
-### 2026/12/12
+### 2026/12/19
 *[Breaking Google Wallet For Fun and Profit [arXiv26]](https://arxiv.org/pdf/2612.12742)
 Google Walletのセキュリティアーキテクチャを分析。
 ウォレットの機密データを保護するデバイス暗号化キー（DEK）のライフサイクル全体にわたる保護を調査し、DEKの復元につながるいくつかの脆弱性を特定。
@@ -83,7 +83,7 @@ arXiv Paper https://arxiv.org/abs/2606.07470
 NUCLEO-L552ZE-Qに実装するためのソースコード
 https://github.com/kiri-style/VeCoDI/
 
-*[Ditto: Distributed Identity and Attestation for WebAssembly Workloads [ACM Workshop on WebAssembly, Cloud and Edge: Shaping the Future of Computing (WACE26)][(https://dl.acm.org/doi/10.1145/3861044.3862581)
+*[Ditto: Distributed Identity and Attestation for WebAssembly Workloads [ACM Workshop on WebAssembly, Cloud and Edge: Shaping the Future of Computing (WACE26)](https://dl.acm.org/doi/10.1145/3861044.3862581)
 Attestationを単なるハッシュではなく、静的リンク、動的リンクに分け、且つそのコンポーネントによって一意にIDとするらしい。
 面白いが、計測(Measurement)をどうするかを知りたい。
 
