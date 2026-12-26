@@ -5,6 +5,74 @@
 2023 TEE Papers https://github.com/kunisuzaki/misc/wiki/Papers
 
 
+### 2026/12/23
+*[Trusted Execution Environment-Based Rollup Architecture for Secure Blockchain Scaling [IEEE  Networks and Cryptology (NETCRYPT26)]](https://ieeexplore.ieee.org/abstract/document/11822914)
+トランザクション実行をコンセンサスとデータ可用性から分離する、Trusted Execution Environment (TEE) 対応のロールアップアーキテクチャであるTRollup。SGXで実装。
+類似論文。こちらもSGX実装。
+TeeRollup: Efficient Rollup Design Using Heterogeneous TEE [arXiv25]
+https://arxiv.org/html/2409.14647v3
+
+*[NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane [IEEE Transactions on Dependable and Secure Computing 2026]](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11849573)
+クラウドからエッジにまたがる分散環境において、実行時の信頼性を継続的かつスケーラブルに検証するための階層型複合リモートアテステーションフレームワーク(Hierarchical Composite Attestation framework)「NESTOR」を提案。
+比較対象
+MarbleRun (Edgeless Systems) https://github.com/edgelesssys/marblerun
+SCRAPS: Scalable Collective Remote Attestation for Pub-Sub IoT Networks with Untrusted Proxy Verifier
+https://github.com/sss-wue/scraps
+Remote Attestationもどんどん進化している。
+
+*[Post-Step: Reviving TDX Single-Stepping using Posted Interrupts [NDSS27]](https://tugraz.elsevierpure.com/en/publications/post-step-reviving-tdx-single-stepping-using-posted-interrupts/)
+TEEであるSGX, TDXなどには外部割り込みを悪用して信頼性の高いシングルステップ実行による攻撃が提案されているが、ベンダーによる対策が行われている。
+この論文ではTDX のシングルステップ実行対策を完全に回避し、99.95% を超える精度で TDX 上でのシングルステップ実行を復活させる新しいシングルステップ実行手法である Post-Step の提案。グラーツ工科大学のDaniel Gruss研究室。
+
+*[TDXtracted: Systematic Analysis and Exploitation of In-Band and Out-of-Band Package-Scoped Performance Telemetry in TDX [ IEEE Trans. on Computer-Aided Design of Integrated Circuits and Systems 26]](https://ieeexplore.ieee.org/abstract/document/11848992)
+ハイパーバイザと TD が同じ論理コアで実行される場合、秘密情報に依存する漏洩が観測可能である。
+ハイパーバイザは TD のパフォーマンス監視カウンタ (PMC)に直接アクセスすることはできないが、共有マイクロアーキテクチャ リソースに対する TD の要求がハイパーバイザ自身の PMC を妨害し、ワークロードに関連した競合チャネルが発生。
+
+*[A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly [IEEE Transactions on Dependable and Secure Computing (TDSC26)]](https://ieeexplore.ieee.org/abstract/document/11844032)
+これもパフォーマンス監視ユニット (PMU) の解析。
+Intel、AMD、ARM の 12 個のプロセッサで多数の隠れたイベントを特定。
+収集されたイベントには繰り返しパターンが見られ、一部はエイリアスまたは冗長なエンコーディングである可能性を示唆。
+
+*[TEE-Backed Trust Anchors for Smart Home Devices: Reducing Lateral Movement in Residential IoT Networks [Global Conference on Consumer Electronics (GCCE26)]](https://ieeexplore.ieee.org/abstract/document/11819437)
+ドイツの研究プロジェクト「TRUST•FUTUR https://www.trustfutur-project.de/ 」の成果の一部。
+Arm TrustZone-MなどのTrusted Execution Environments（TEE）と、保護された環境で実装されたDevice Identifier Composition Engine（DICE）、DICE Protection Environment（DPE）、Trusted Platform Module（TPM）機能を含むTrusted Computing Group（TCG）テクノロジーに基づいた軽量なトラストアンカーアーキテクチャを提案。
+
+*[Bring Your Own IdP: Delegated Attestation for OpenID Connect [Security Standardisation Research (SSR ‘26)]](https://link.springer.com/chapter/10.1007/978-3-032-47240-3_16)
+複数の認証・検証手段を標準のOpenID Connect（OIDC）フローに統合し、信頼当事者（RP）側へアテステーション（証明・保証）を委譲するアーキテクチャ。
+ソースコード。デモあり。
+https://github.com/cloudflareresearch/byoidp
+
+*[Beyond Physical SIMs: Forensic Insights into eSIM-Based SIM-Swap Attacks [International Conference on Converging Intelligence (CICON 2026)]](https://ieeexplore.ieee.org/abstract/document/11822298)
+物理的なSIMカードが存在しないeSIM環境におけるSIMスワップ攻撃（不正なプロファイル移行）のデジタルフォレンジック手法と攻撃タイムラインの再構築を扱った研究。
+
+*[virtCCA: Virtualizing Arm CCA with TrustZone [ IEEE Transactions on Computers 2026]](https://ieeexplore.ieee.org/abstract/document/11859753)
+以前にもTweetしたvirtCCAのJournal論文。
+すでに普及しているTrustZone機能だけを使い、アプリケーションやエコシステムを書き換えることなくCCAのプログラミングモデルとセキュリティ保証。
+ソースコードはこれ？
+https://gitcode.com/openeuler/virtCCA_sdk
+
+*[Secure and Efficient Monitoring of IoT Devices Using a RISC-V TEE [IEICE Trans Infromation and Systems 2027]](https://www.jstage.jst.go.jp/article/transinf/advpub/0/advpub_2026ICP0002/_pdf)
+るRISC-Vプロセッサにおいて、TEEを活用し、IDSを安全かつ効率的に実行するためのシステム「Keyspector」を提案する。
+九工大の光来研究室。
+
+*[ uDDS: Universal Distributed Data Sealing for TEE [arXiv2026]](https://arxiv.org/pdf/2612.36196)
+異種TEE(SGX, AWS Nitroなど)間で統一されたシーリングインターフェイスを提供するuDDS。
+類似研究
+MarbleRun (Edgeless Systems)
+Loose SEAL [VEE 2023]  この論文はWeb Archiveで見つけた。
+https://web.archive.org/web/20251103204226/https://collective.flashbots.net/t/loose-seal-enabling-crash-tolerant-tdx-applications-by-utilizing-sgx-sealing-provider-sidecar/4243
+
+
+*[Machine-Checked Security and Correctness Verification of the pKVM Hypervisor [arXiv26]](https://arxiv.org/pdf/2612.35739)
+pKVMのCコードを機械的にRocq仕様に変換し、AIエージェントを使用して、より高レベルの抽象化と、何十万行にも及ぶ洗練、セキュリティ、および等価性の証明を生成。
+コロンビア大学のJason Nieh先生
+
+*[SoK: In-Process Isolation in the Era of Spectre Attacks [CHES2027]](https://tches.iacr.org/index.php/TCHES/article/view/13597)
+3つのSpectre攻撃シナリオクラスを特定し、それに対応する3つの緩和メカニズム（セキュアアクセス、遷移のシリアル化、実行防止）を特定。
+ERIM(Intel MPKベース [USENIX Sec2019])、TME-Box(Intel TME-MKベース [NDSS25])、SGXという3つのプロセス内分離フレームワークを評価し、必要に応じて不足しているメカニズムを追加
+
+
+
 ### 2026/12/19
 *[Breaking Google Wallet For Fun and Profit [arXiv26]](https://arxiv.org/pdf/2612.12742)
 Google Walletのセキュリティアーキテクチャを分析。
